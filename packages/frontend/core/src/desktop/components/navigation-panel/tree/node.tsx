@@ -12,22 +12,22 @@ import {
   MenuItem,
   useDraggable,
   useDropTarget,
-} from '@affine/component';
-import { Guard } from '@affine/core/components/guard';
-import { AppSidebarService } from '@affine/core/modules/app-sidebar';
-import { ExplorerIconService } from '@affine/core/modules/explorer-icon/services/explorer-icon';
-import type { ExplorerType } from '@affine/core/modules/explorer-icon/store/explorer-icon';
-import type { DocPermissionActions } from '@affine/core/modules/permissions';
-import { WorkbenchLink } from '@affine/core/modules/workbench';
-import type { AffineDNDData } from '@affine/core/types/dnd';
-import { useI18n } from '@affine/i18n';
+} from '@omnigraph/component';
+import { Guard } from '@omnigraph/core/components/guard';
+import { AppSidebarService } from '@omnigraph/core/modules/app-sidebar';
+import { ExplorerIconService } from '@omnigraph/core/modules/explorer-icon/services/explorer-icon';
+import type { ExplorerType } from '@omnigraph/core/modules/explorer-icon/store/explorer-icon';
+import type { DocPermissionActions } from '@omnigraph/core/modules/permissions';
+import { WorkbenchLink } from '@omnigraph/core/modules/workbench';
+import type { AffineDNDData } from '@omnigraph/core/types/dnd';
+import { useI18n } from '@omnigraph/i18n';
 import {
   ArrowDownSmallIcon,
   EditIcon,
   MoreHorizontalIcon,
 } from '@blocksuite/icons/rc';
 import * as Collapsible from '@radix-ui/react-collapsible';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { assignInlineVars } from '@vanilla-extract/dynamic';
 import clsx from 'clsx';
 import type { To } from 'history';

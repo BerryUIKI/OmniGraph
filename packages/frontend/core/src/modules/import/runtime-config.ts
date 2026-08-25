@@ -1,10 +1,10 @@
-import type { NativeImportSessionHandlers } from '@affine/electron-api';
+import type { NativeImportSessionHandlers } from '@omnigraph/electron-api';
 
 export type {
   NativeImportBrowserSource,
   NativeImportFormat,
   NativeImportSessionHandlers,
-} from '@affine/electron-api';
+} from '@omnigraph/electron-api';
 
 let nativeImportSessionHandlers: NativeImportSessionHandlers | null = null;
 

@@ -1,10 +1,10 @@
-import { notify, useConfirmModal } from '@affine/component';
-import { AuthService, ServersService } from '@affine/core/modules/cloud';
-import { GlobalDialogService } from '@affine/core/modules/dialogs';
-import type { Workspace } from '@affine/core/modules/workspace';
-import { WorkspacesService } from '@affine/core/modules/workspace';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+import { notify, useConfirmModal } from '@omnigraph/component';
+import { AuthService, ServersService } from '@omnigraph/core/modules/cloud';
+import { GlobalDialogService } from '@omnigraph/core/modules/dialogs';
+import type { Workspace } from '@omnigraph/core/modules/workspace';
+import { WorkspacesService } from '@omnigraph/core/modules/workspace';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback } from 'react';
 
 import { useNavigateHelper } from '../use-navigate-helper';

@@ -1,14 +1,14 @@
 import {
   PreconditionStrategy,
   registerAffineCommand,
-} from '@affine/core/commands';
-import { useSharingUrl } from '@affine/core/components/hooks/affine/use-share-url';
-import { getDefaultShareMode } from '@affine/core/components/hooks/affine/use-share-url.utils';
-import { EditorService } from '@affine/core/modules/editor';
-import { useIsActiveView } from '@affine/core/modules/workbench';
-import type { WorkspaceMetadata } from '@affine/core/modules/workspace';
-import { track } from '@affine/track';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/core/commands';
+import { useSharingUrl } from '@omnigraph/core/components/hooks/affine/use-share-url';
+import { getDefaultShareMode } from '@omnigraph/core/components/hooks/affine/use-share-url.utils';
+import { EditorService } from '@omnigraph/core/modules/editor';
+import { useIsActiveView } from '@omnigraph/core/modules/workbench';
+import type { WorkspaceMetadata } from '@omnigraph/core/modules/workspace';
+import { track } from '@omnigraph/track';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useEffect } from 'react';
 
 export function useRegisterCopyLinkCommands({

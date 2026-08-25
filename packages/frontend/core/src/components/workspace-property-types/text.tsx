@@ -1,9 +1,9 @@
-import { Input, PropertyValue } from '@affine/component';
-import type { FilterParams } from '@affine/core/modules/collection-rules';
-import { useI18n } from '@affine/i18n';
+import { Input, PropertyValue } from '@omnigraph/component';
+import type { FilterParams } from '@omnigraph/core/modules/collection-rules';
+import { useI18n } from '@omnigraph/i18n';
 import { TextIcon, TextTypeIcon } from '@blocksuite/icons/rc';
-import { cssVar } from '@toeverything/theme';
-import { cssVarV2 } from '@toeverything/theme/v2';
+import { cssVar } from '@omnigraph/theme';
+import { cssVarV2 } from '@omnigraph/theme/v2';
 import {
   type ChangeEventHandler,
   useCallback,

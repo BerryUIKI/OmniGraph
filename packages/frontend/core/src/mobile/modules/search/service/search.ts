@@ -3,8 +3,8 @@ import {
   DocsQuickSearchSession,
   RecentDocsQuickSearchSession,
   TagsQuickSearchSession,
-} from '@affine/core/modules/quicksearch';
-import { LiveData, Service } from '@toeverything/infra';
+} from '@omnigraph/core/modules/quicksearch';
+import { LiveData, Service } from '@omnigraph/infra';
 
 export class MobileSearchService extends Service {
   readonly query$ = new LiveData('');

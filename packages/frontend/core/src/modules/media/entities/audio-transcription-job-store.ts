@@ -2,8 +2,8 @@ import {
   settleTranscriptTaskMutation,
   submitTranscriptTaskMutation,
   type TranscriptionResultType,
-} from '@affine/graphql';
-import { Entity } from '@toeverything/infra';
+} from '@omnigraph/graphql';
+import { Entity } from '@omnigraph/infra';
 
 import type { DefaultServerService, WorkspaceServerService } from '../../cloud';
 import { GraphQLService } from '../../cloud/services/graphql';

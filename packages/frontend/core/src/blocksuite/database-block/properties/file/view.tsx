@@ -1,7 +1,7 @@
-import { Popover, uniReactRoot } from '@affine/component';
-import { Button } from '@affine/component/ui/button';
-import { Menu, MenuItem } from '@affine/component/ui/menu';
-import { PeekViewService } from '@affine/core/modules/peek-view/services/peek-view';
+import { Popover, uniReactRoot } from '@omnigraph/component';
+import { Button } from '@omnigraph/component/ui/button';
+import { Menu, MenuItem } from '@omnigraph/component/ui/menu';
+import { PeekViewService } from '@omnigraph/core/modules/peek-view/services/peek-view';
 import {
   type Cell,
   type CellRenderProps,
@@ -27,7 +27,7 @@ import {
 import {
   generateFractionalIndexingKeyBetween,
   useService,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import { fileTypeFromBuffer, type FileTypeResult } from 'file-type';
 import { nanoid } from 'nanoid';
 import type { ForwardRefRenderFunction, MouseEvent, ReactNode } from 'react';

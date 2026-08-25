@@ -1,8 +1,8 @@
 import {
   type WorkspaceMetadata,
   WorkspacesService,
-} from '@affine/core/modules/workspace';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/core/modules/workspace';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useEffect } from 'react';
 
 export function useWorkspaceInfo(meta?: WorkspaceMetadata) {

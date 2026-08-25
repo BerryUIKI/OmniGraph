@@ -1,23 +1,23 @@
-import { AffineContext } from '@affine/core/components/context';
-import { AppContainer } from '@affine/core/desktop/components/app-container';
-import { router } from '@affine/core/desktop/router';
-import { configureCommonModules } from '@affine/core/modules';
-import { I18nProvider } from '@affine/core/modules/i18n';
-import { LifecycleService } from '@affine/core/modules/lifecycle';
+import { AffineContext } from '@omnigraph/core/components/context';
+import { AppContainer } from '@omnigraph/core/desktop/components/app-container';
+import { router } from '@omnigraph/core/desktop/router';
+import { configureCommonModules } from '@omnigraph/core/modules';
+import { I18nProvider } from '@omnigraph/core/modules/i18n';
+import { LifecycleService } from '@omnigraph/core/modules/lifecycle';
 import {
   configureLocalStorageStateStorageImpls,
   NbstoreProvider,
-} from '@affine/core/modules/storage';
-import { PopupWindowProvider } from '@affine/core/modules/url';
-import { configureBrowserWorkbenchModule } from '@affine/core/modules/workbench';
-import { configureBrowserWorkspaceFlavours } from '@affine/core/modules/workspace-engine';
-import createEmotionCache from '@affine/core/utils/create-emotion-cache';
-import { getWorkerUrl } from '@affine/env/worker';
-import { StoreManagerClient } from '@affine/nbstore/worker/client';
-import { setTelemetryTransport } from '@affine/track';
+} from '@omnigraph/core/modules/storage';
+import { PopupWindowProvider } from '@omnigraph/core/modules/url';
+import { configureBrowserWorkbenchModule } from '@omnigraph/core/modules/workbench';
+import { configureBrowserWorkspaceFlavours } from '@omnigraph/core/modules/workspace-engine';
+import createEmotionCache from '@omnigraph/core/utils/create-emotion-cache';
+import { getWorkerUrl } from '@omnigraph/env/worker';
+import { StoreManagerClient } from '@omnigraph/nbstore/worker/client';
+import { setTelemetryTransport } from '@omnigraph/track';
 import { CacheProvider } from '@emotion/react';
-import { Framework, FrameworkRoot, getCurrentStore } from '@toeverything/infra';
-import { OpClient } from '@toeverything/infra/op';
+import { Framework, FrameworkRoot, getCurrentStore } from '@omnigraph/infra';
+import { OpClient } from '@omnigraph/infra/op';
 import { Suspense } from 'react';
 import { RouterProvider } from 'react-router-dom';
 

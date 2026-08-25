@@ -1,4 +1,4 @@
-import { toast } from '@affine/component';
+import { toast } from '@omnigraph/component';
 
 import type { ChatChip } from './type';
 

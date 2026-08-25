@@ -1,13 +1,13 @@
-import { Skeleton } from '@affine/component';
-import { useGuard } from '@affine/core/components/guard';
-import { DocService } from '@affine/core/modules/doc';
+import { Skeleton } from '@omnigraph/component';
+import { useGuard } from '@omnigraph/core/components/guard';
+import { DocService } from '@omnigraph/core/modules/doc';
 import {
   DocGrantedUsersService,
   type GrantedUser,
-} from '@affine/core/modules/permissions';
-import { useI18n } from '@affine/i18n';
+} from '@omnigraph/core/modules/permissions';
+import { useI18n } from '@omnigraph/i18n';
 import { ArrowLeftBigIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useEffect } from 'react';
 import { Virtuoso } from 'react-virtuoso';
 

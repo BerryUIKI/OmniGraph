@@ -1,9 +1,9 @@
 import {
   type UpdateUserSettingsInput,
   updateUserSettingsMutation,
-} from '@affine/graphql';
-import type { UserSettingsSnapshot } from '@affine/realtime';
-import { Store } from '@toeverything/infra';
+} from '@omnigraph/graphql';
+import type { UserSettingsSnapshot } from '@omnigraph/realtime';
+import { Store } from '@omnigraph/infra';
 
 import type { NbstoreService } from '../../storage';
 import type { GraphQLService } from '../services/graphql';

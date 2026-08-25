@@ -1,25 +1,25 @@
-import { notify } from '@affine/component';
+import { notify } from '@omnigraph/component';
 import {
   AuthContainer,
   AuthContent,
   AuthFooter,
   AuthHeader,
   AuthInput,
-} from '@affine/component/auth-components';
-import { Button } from '@affine/component/ui/button';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
+} from '@omnigraph/component/auth-components';
+import { Button } from '@omnigraph/component/ui/button';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
 import {
   AuthService,
   CaptchaService,
   getSelfHostedServerName,
   ServerService,
-} from '@affine/core/modules/cloud';
-import type { AuthSessionStatus } from '@affine/core/modules/cloud/entities/session';
-import { Unreachable } from '@affine/env/constant';
-import { UserFriendlyError } from '@affine/error';
-import { ServerDeploymentType } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/core/modules/cloud';
+import type { AuthSessionStatus } from '@omnigraph/core/modules/cloud/entities/session';
+import { Unreachable } from '@omnigraph/env/constant';
+import { UserFriendlyError } from '@omnigraph/error';
+import { ServerDeploymentType } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 import type { Dispatch, SetStateAction } from 'react';
 import { useCallback, useEffect, useState } from 'react';
 

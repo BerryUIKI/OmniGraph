@@ -1,10 +1,10 @@
-import { DebugLogger } from '@affine/debug';
+import { DebugLogger } from '@omnigraph/debug';
 import {
   effect,
   exhaustMapWithTrailing,
   fromPromise,
   Service,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import { catchError, distinctUntilChanged, EMPTY, throttleTime } from 'rxjs';
 
 import type { AIButtonProvider } from '../provider/ai-button';

@@ -1,1 +1,1 @@
-import '@affine/core/bootstrap/browser';
+import '@omnigraph/core/bootstrap/browser';

@@ -2,8 +2,8 @@ import {
   type Workspace,
   type WorkspaceMetadata,
   WorkspacesService,
-} from '@affine/core/modules/workspace';
-import { useService } from '@toeverything/infra';
+} from '@omnigraph/core/modules/workspace';
+import { useService } from '@omnigraph/infra';
 import { useEffect, useState } from 'react';
 
 /**

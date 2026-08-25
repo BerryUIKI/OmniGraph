@@ -1,5 +1,5 @@
 import type { EditorHost } from '@blocksuite/std';
-import { baseTheme } from '@toeverything/theme';
+import { baseTheme } from '@omnigraph/theme';
 import { html } from 'lit';
 
 import { createToastContainer } from './create.js';

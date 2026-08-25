@@ -1,21 +1,21 @@
-import { Button, Modal, notify } from '@affine/component';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { useNavigateHelper } from '@affine/core/components/hooks/use-navigate-helper';
-import { ServerSelector } from '@affine/core/components/server-selector';
+import { Button, Modal, notify } from '@omnigraph/component';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { useNavigateHelper } from '@omnigraph/core/components/hooks/use-navigate-helper';
+import { ServerSelector } from '@omnigraph/core/components/server-selector';
 import {
   AuthService,
   type Server,
   ServersService,
-} from '@affine/core/modules/cloud';
+} from '@omnigraph/core/modules/cloud';
 import {
   type DialogComponentProps,
   type GLOBAL_DIALOG_SCHEMA,
   GlobalDialogService,
-} from '@affine/core/modules/dialogs';
-import { WorkspacesService } from '@affine/core/modules/workspace';
-import { useI18n } from '@affine/i18n';
+} from '@omnigraph/core/modules/dialogs';
+import { WorkspacesService } from '@omnigraph/core/modules/workspace';
+import { useI18n } from '@omnigraph/i18n';
 import { CloudWorkspaceIcon } from '@blocksuite/icons/rc';
-import { FrameworkScope, useLiveData, useService } from '@toeverything/infra';
+import { FrameworkScope, useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useState } from 'react';
 
 import * as styles from './dialog.css';

@@ -1,10 +1,10 @@
-import { IconButton } from '@affine/component';
-import { DocService } from '@affine/core/modules/doc';
-import { EditorService } from '@affine/core/modules/editor';
-import { useInsidePeekView } from '@affine/core/modules/peek-view/view/modal-container';
-import { extractEmojiIcon } from '@affine/core/utils';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
+import { IconButton } from '@omnigraph/component';
+import { DocService } from '@omnigraph/core/modules/doc';
+import { EditorService } from '@omnigraph/core/modules/editor';
+import { useInsidePeekView } from '@omnigraph/core/modules/peek-view/view/modal-container';
+import { extractEmojiIcon } from '@omnigraph/core/utils';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import { Bound } from '@blocksuite/affine/global/gfx';
 import { type NoteBlockModel } from '@blocksuite/affine/model';
 import { GfxControllerIdentifier } from '@blocksuite/affine/std/gfx';
@@ -13,7 +13,7 @@ import {
   ToggleDownIcon,
   ToggleRightIcon,
 } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 
 import { CopyLinkButton, DocInfoButton } from './common';

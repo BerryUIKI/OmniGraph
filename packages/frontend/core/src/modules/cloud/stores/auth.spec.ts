@@ -1,10 +1,10 @@
-import { AuthProvider } from '@affine/core/modules/cloud/provider/auth';
-import { FetchService } from '@affine/core/modules/cloud/services/fetch';
-import { GraphQLService } from '@affine/core/modules/cloud/services/graphql';
-import { ServerService } from '@affine/core/modules/cloud/services/server';
-import { AuthStore } from '@affine/core/modules/cloud/stores/auth';
-import { GlobalState, NbstoreService } from '@affine/core/modules/storage';
-import { Framework } from '@toeverything/infra';
+import { AuthProvider } from '@omnigraph/core/modules/cloud/provider/auth';
+import { FetchService } from '@omnigraph/core/modules/cloud/services/fetch';
+import { GraphQLService } from '@omnigraph/core/modules/cloud/services/graphql';
+import { ServerService } from '@omnigraph/core/modules/cloud/services/server';
+import { AuthStore } from '@omnigraph/core/modules/cloud/stores/auth';
+import { GlobalState, NbstoreService } from '@omnigraph/core/modules/storage';
+import { Framework } from '@omnigraph/infra';
 import { describe, expect, test, vi } from 'vitest';
 
 function createStore({

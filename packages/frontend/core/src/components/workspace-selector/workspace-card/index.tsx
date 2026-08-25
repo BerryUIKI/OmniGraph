@@ -1,20 +1,20 @@
-import { Button, notify, Skeleton, Tooltip } from '@affine/component';
-import { Loading } from '@affine/component/ui/loading';
-import { useSystemOnline } from '@affine/core/components/hooks/use-system-online';
-import { useWorkspace } from '@affine/core/components/hooks/use-workspace';
-import { useWorkspaceInfo } from '@affine/core/components/hooks/use-workspace-info';
+import { Button, notify, Skeleton, Tooltip } from '@omnigraph/component';
+import { Loading } from '@omnigraph/component/ui/loading';
+import { useSystemOnline } from '@omnigraph/core/components/hooks/use-system-online';
+import { useWorkspace } from '@omnigraph/core/components/hooks/use-workspace';
+import { useWorkspaceInfo } from '@omnigraph/core/components/hooks/use-workspace-info';
 import {
   getSelfHostedServerName,
   ServersService,
-} from '@affine/core/modules/cloud';
+} from '@omnigraph/core/modules/cloud';
 import {
   type WorkspaceMetadata,
   type WorkspaceProfileInfo,
   WorkspacesService,
-} from '@affine/core/modules/workspace';
-import { UNTITLED_WORKSPACE_NAME } from '@affine/env/constant';
-import { ServerDeploymentType } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
+} from '@omnigraph/core/modules/workspace';
+import { UNTITLED_WORKSPACE_NAME } from '@omnigraph/env/constant';
+import { ServerDeploymentType } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
 import {
   ArrowDownSmallIcon,
   CloudWorkspaceIcon,
@@ -28,8 +28,8 @@ import {
   TeamWorkspaceIcon,
   UnsyncIcon,
 } from '@blocksuite/icons/rc';
-import { LiveData, useLiveData, useService } from '@toeverything/infra';
-import { cssVar } from '@toeverything/theme';
+import { LiveData, useLiveData, useService } from '@omnigraph/infra';
+import { cssVar } from '@omnigraph/theme';
 import clsx from 'clsx';
 import type { HTMLAttributes } from 'react';
 import { forwardRef, useCallback, useEffect, useMemo, useState } from 'react';

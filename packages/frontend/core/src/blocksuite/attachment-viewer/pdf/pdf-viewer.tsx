@@ -1,7 +1,7 @@
-import { IconButton, Menu, observeResize } from '@affine/component';
-import type { PDF, PDFMeta, PDFRendererState } from '@affine/core/modules/pdf';
-import { PDFService, PDFStatus } from '@affine/core/modules/pdf';
-import { cacheBitmap } from '@affine/core/modules/pdf/cache/bitmap-cache';
+import { IconButton, Menu, observeResize } from '@omnigraph/component';
+import type { PDF, PDFMeta, PDFRendererState } from '@omnigraph/core/modules/pdf';
+import { PDFService, PDFStatus } from '@omnigraph/core/modules/pdf';
+import { cacheBitmap } from '@omnigraph/core/modules/pdf/cache/bitmap-cache';
 import {
   Item,
   List,
@@ -13,15 +13,15 @@ import {
   type PDFVirtuosoProps,
   Scroller,
   ScrollSeekPlaceholder,
-} from '@affine/core/modules/pdf/views';
-import track from '@affine/track';
+} from '@omnigraph/core/modules/pdf/views';
+import track from '@omnigraph/track';
 import {
   CollapseIcon,
   ExpandIcon,
   InformationIcon,
 } from '@blocksuite/icons/rc';
-import { LiveData, useLiveData, useService } from '@toeverything/infra';
-import { cssVar } from '@toeverything/theme';
+import { LiveData, useLiveData, useService } from '@omnigraph/infra';
+import { cssVar } from '@omnigraph/theme';
 import clsx from 'clsx';
 import { nanoid } from 'nanoid';
 import {

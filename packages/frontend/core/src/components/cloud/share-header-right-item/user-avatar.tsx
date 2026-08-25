@@ -1,9 +1,9 @@
-import { Avatar } from '@affine/component/ui/avatar';
-import { Menu, MenuItem, MenuSeparator } from '@affine/component/ui/menu';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { useI18n } from '@affine/i18n';
+import { Avatar } from '@omnigraph/component/ui/avatar';
+import { Menu, MenuItem, MenuSeparator } from '@omnigraph/component/ui/menu';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { useI18n } from '@omnigraph/i18n';
 import { SignOutIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useEffect, useMemo } from 'react';
 
 import { AuthService, SubscriptionService } from '../../../modules/cloud';

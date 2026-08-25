@@ -1,29 +1,29 @@
-import { Scrollable } from '@affine/component';
-import { PageDetailLoading } from '@affine/component/page-detail-skeleton';
-import { AIAppEvents, type AIChatParams } from '@affine/core/blocksuite/ai';
-import type { AffineEditorContainer } from '@affine/core/blocksuite/block-suite-editor';
-import { EditorOutlineViewer } from '@affine/core/blocksuite/outline-viewer';
-import { AffineErrorBoundary } from '@affine/core/components/affine/affine-error-boundary';
-// import { PageAIOnboarding } from '@affine/core/components/affine/ai-onboarding';
-import { GlobalPageHistoryModal } from '@affine/core/components/affine/page-history-modal';
-import { CommentSidebar } from '@affine/core/components/comment/sidebar';
-import { useGuard } from '@affine/core/components/guard';
-import { useAppSettingHelper } from '@affine/core/components/hooks/affine/use-app-setting-helper';
-import { useEnableAI } from '@affine/core/components/hooks/affine/use-enable-ai';
-import { useRegisterBlocksuiteEditorCommands } from '@affine/core/components/hooks/affine/use-register-blocksuite-editor-commands';
-import { useActiveBlocksuiteEditor } from '@affine/core/components/hooks/use-block-suite-editor';
-import { PageDetailEditor } from '@affine/core/components/page-detail-editor';
-import { WorkspacePropertySidebar } from '@affine/core/components/properties/sidebar';
-import { TrashPageFooter } from '@affine/core/components/pure/trash-page-footer';
-import { TopTip } from '@affine/core/components/top-tip';
-import { ServerService } from '@affine/core/modules/cloud';
-import { DocService } from '@affine/core/modules/doc';
-import { EditorService } from '@affine/core/modules/editor';
-import { FeatureFlagService } from '@affine/core/modules/feature-flag';
-import { GlobalContextService } from '@affine/core/modules/global-context';
-import { JournalService } from '@affine/core/modules/journal';
-import { PeekViewService } from '@affine/core/modules/peek-view';
-import { RecentDocsService } from '@affine/core/modules/quicksearch';
+import { Scrollable } from '@omnigraph/component';
+import { PageDetailLoading } from '@omnigraph/component/page-detail-skeleton';
+import { AIAppEvents, type AIChatParams } from '@omnigraph/core/blocksuite/ai';
+import type { AffineEditorContainer } from '@omnigraph/core/blocksuite/block-suite-editor';
+import { EditorOutlineViewer } from '@omnigraph/core/blocksuite/outline-viewer';
+import { AffineErrorBoundary } from '@omnigraph/core/components/affine/affine-error-boundary';
+// import { PageAIOnboarding } from '@omnigraph/core/components/affine/ai-onboarding';
+import { GlobalPageHistoryModal } from '@omnigraph/core/components/affine/page-history-modal';
+import { CommentSidebar } from '@omnigraph/core/components/comment/sidebar';
+import { useGuard } from '@omnigraph/core/components/guard';
+import { useAppSettingHelper } from '@omnigraph/core/components/hooks/affine/use-app-setting-helper';
+import { useEnableAI } from '@omnigraph/core/components/hooks/affine/use-enable-ai';
+import { useRegisterBlocksuiteEditorCommands } from '@omnigraph/core/components/hooks/affine/use-register-blocksuite-editor-commands';
+import { useActiveBlocksuiteEditor } from '@omnigraph/core/components/hooks/use-block-suite-editor';
+import { PageDetailEditor } from '@omnigraph/core/components/page-detail-editor';
+import { WorkspacePropertySidebar } from '@omnigraph/core/components/properties/sidebar';
+import { TrashPageFooter } from '@omnigraph/core/components/pure/trash-page-footer';
+import { TopTip } from '@omnigraph/core/components/top-tip';
+import { ServerService } from '@omnigraph/core/modules/cloud';
+import { DocService } from '@omnigraph/core/modules/doc';
+import { EditorService } from '@omnigraph/core/modules/editor';
+import { FeatureFlagService } from '@omnigraph/core/modules/feature-flag';
+import { GlobalContextService } from '@omnigraph/core/modules/global-context';
+import { JournalService } from '@omnigraph/core/modules/journal';
+import { PeekViewService } from '@omnigraph/core/modules/peek-view';
+import { RecentDocsService } from '@omnigraph/core/modules/quicksearch';
 import {
   useIsActiveView,
   ViewBody,
@@ -31,11 +31,11 @@ import {
   ViewService,
   ViewSidebarTab,
   WorkbenchService,
-} from '@affine/core/modules/workbench';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { isNewTabTrigger } from '@affine/core/utils';
-import { ServerFeature } from '@affine/graphql';
-import track from '@affine/track';
+} from '@omnigraph/core/modules/workbench';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { isNewTabTrigger } from '@omnigraph/core/utils';
+import { ServerFeature } from '@omnigraph/graphql';
+import track from '@omnigraph/track';
 import { DisposableGroup } from '@blocksuite/affine/global/disposable';
 import { RefNodeSlotsProvider } from '@blocksuite/affine/inlines/reference';
 import { focusBlockEnd } from '@blocksuite/affine/shared/commands';
@@ -55,7 +55,7 @@ import {
   useLiveData,
   useService,
   useServices,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import clsx from 'clsx';
 import { nanoid } from 'nanoid';
 import { memo, useCallback, useEffect, useRef, useState } from 'react';

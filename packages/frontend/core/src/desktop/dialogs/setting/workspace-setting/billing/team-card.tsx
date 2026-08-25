@@ -1,13 +1,13 @@
-import { Button } from '@affine/component';
-import { SettingRow } from '@affine/component/setting-components';
+import { Button } from '@omnigraph/component';
+import { SettingRow } from '@omnigraph/component/setting-components';
 import {
   SubscriptionService,
   WorkspaceSubscriptionService,
-} from '@affine/core/modules/cloud';
-import { WorkspaceQuotaService } from '@affine/core/modules/quota';
-import { SubscriptionRecurring } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/core/modules/cloud';
+import { WorkspaceQuotaService } from '@omnigraph/core/modules/quota';
+import { SubscriptionRecurring } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 
 import { CancelTeamAction } from '../../general-setting/plans/actions';

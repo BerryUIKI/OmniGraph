@@ -1,7 +1,7 @@
-import { showAILoginRequiredAtom } from '@affine/core/components/affine/auth/ai-login-required';
-import type { AIToolsConfig } from '@affine/core/modules/ai-button';
-import type { NbstoreService } from '@affine/core/modules/storage';
-import { UserFriendlyError } from '@affine/error';
+import { showAILoginRequiredAtom } from '@omnigraph/core/components/affine/auth/ai-login-required';
+import type { AIToolsConfig } from '@omnigraph/core/modules/ai-button';
+import type { NbstoreService } from '@omnigraph/core/modules/storage';
+import { UserFriendlyError } from '@omnigraph/error';
 import {
   cleanupCopilotSessionMutation,
   createCopilotMessageMutation,
@@ -19,8 +19,8 @@ import {
   type QueryResponse,
   type RequestOptions,
   updateCopilotSessionMutation,
-} from '@affine/graphql';
-import { getCurrentStore } from '@toeverything/infra';
+} from '@omnigraph/graphql';
+import { getCurrentStore } from '@omnigraph/infra';
 
 import {
   GeneralNetworkError,

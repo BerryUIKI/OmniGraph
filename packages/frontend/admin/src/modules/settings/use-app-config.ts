@@ -1,12 +1,12 @@
-import { useMutation } from '@affine/admin/use-mutation';
-import { useQuery } from '@affine/admin/use-query';
-import { notify } from '@affine/component';
-import { UserFriendlyError } from '@affine/error';
+import { useMutation } from '@omnigraph/admin/use-mutation';
+import { useQuery } from '@omnigraph/admin/use-query';
+import { notify } from '@omnigraph/component';
+import { UserFriendlyError } from '@omnigraph/error';
 import {
   appConfigQuery,
   type UpdateAppConfigInput,
   updateAppConfigMutation,
-} from '@affine/graphql';
+} from '@omnigraph/graphql';
 import { cloneDeep, get, merge, set } from 'lodash-es';
 import { useCallback, useEffect, useState } from 'react';
 

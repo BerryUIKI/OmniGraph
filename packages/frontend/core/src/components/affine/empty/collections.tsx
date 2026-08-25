@@ -1,10 +1,10 @@
-import { usePromptModal } from '@affine/component';
-import { useNavigateHelper } from '@affine/core/components/hooks/use-navigate-helper';
-import { CollectionService } from '@affine/core/modules/collection';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { useI18n } from '@affine/i18n';
+import { usePromptModal } from '@omnigraph/component';
+import { useNavigateHelper } from '@omnigraph/core/components/hooks/use-navigate-helper';
+import { CollectionService } from '@omnigraph/core/modules/collection';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { useI18n } from '@omnigraph/i18n';
 import { ViewLayersIcon } from '@blocksuite/icons/rc';
-import { useService } from '@toeverything/infra';
+import { useService } from '@omnigraph/infra';
 import { useCallback } from 'react';
 
 import { ActionButton } from './action-button';

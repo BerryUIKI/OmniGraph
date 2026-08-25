@@ -3,9 +3,9 @@ import {
   AffineCommandRegistry,
   type CommandCategory,
   PreconditionStrategy,
-} from '@affine/core/commands';
+} from '@omnigraph/core/commands';
 import type { DocMode } from '@blocksuite/affine/model';
-import { Entity, LiveData } from '@toeverything/infra';
+import { Entity, LiveData } from '@omnigraph/infra';
 import Fuse from 'fuse.js';
 
 import type { GlobalContextService } from '../../global-context';

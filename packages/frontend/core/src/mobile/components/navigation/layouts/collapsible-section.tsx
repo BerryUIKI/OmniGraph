@@ -1,6 +1,6 @@
-import { NavigationPanelService } from '@affine/core/modules/navigation-panel';
+import { NavigationPanelService } from '@omnigraph/core/modules/navigation-panel';
 import { ToggleRightIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import clsx from 'clsx';
 import {
   forwardRef,

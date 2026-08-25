@@ -3,15 +3,15 @@ import {
   toast,
   useConfirmModal,
   useDropTarget,
-} from '@affine/component';
-import { MenuLinkItem } from '@affine/core/modules/app-sidebar/views';
-import { DocsService } from '@affine/core/modules/doc';
-import { GlobalContextService } from '@affine/core/modules/global-context';
-import { GuardService } from '@affine/core/modules/permissions';
-import type { AffineDNDData } from '@affine/core/types/dnd';
-import { UserFriendlyError } from '@affine/error';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/component';
+import { MenuLinkItem } from '@omnigraph/core/modules/app-sidebar/views';
+import { DocsService } from '@omnigraph/core/modules/doc';
+import { GlobalContextService } from '@omnigraph/core/modules/global-context';
+import { GuardService } from '@omnigraph/core/modules/permissions';
+import type { AffineDNDData } from '@omnigraph/core/types/dnd';
+import { UserFriendlyError } from '@omnigraph/error';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 
 export const TrashButton = () => {
   const t = useI18n();

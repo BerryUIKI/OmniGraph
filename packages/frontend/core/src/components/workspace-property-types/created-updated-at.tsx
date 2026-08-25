@@ -1,7 +1,7 @@
-import { PropertyValue, Tooltip } from '@affine/component';
-import { type DocRecord, DocService } from '@affine/core/modules/doc';
-import { i18nTime, useI18n } from '@affine/i18n';
-import { useLiveData, useServices } from '@toeverything/infra';
+import { PropertyValue, Tooltip } from '@omnigraph/component';
+import { type DocRecord, DocService } from '@omnigraph/core/modules/doc';
+import { i18nTime, useI18n } from '@omnigraph/i18n';
+import { useLiveData, useServices } from '@omnigraph/infra';
 
 import { PlainTextDocGroupHeader } from '../explorer/docs-view/group-header';
 import type { GroupHeaderProps } from '../explorer/types';

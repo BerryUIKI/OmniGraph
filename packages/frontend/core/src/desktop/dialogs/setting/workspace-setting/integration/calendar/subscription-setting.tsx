@@ -1,6 +1,6 @@
-import { Checkbox } from '@affine/component';
-import type { CalendarAccountsQuery } from '@affine/graphql';
-import { cssVarV2 } from '@toeverything/theme/v2';
+import { Checkbox } from '@omnigraph/component';
+import type { CalendarAccountsQuery } from '@omnigraph/graphql';
+import { cssVarV2 } from '@omnigraph/theme/v2';
 import { useCallback } from 'react';
 
 import * as styles from './subscription-setting.css';

@@ -1,25 +1,25 @@
-import { Button, IconButton, Modal } from '@affine/component';
-import { getStoreManager } from '@affine/core/blocksuite/manager/store';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { useNavigateHelper } from '@affine/core/components/hooks/use-navigate-helper';
+import { Button, IconButton, Modal } from '@omnigraph/component';
+import { getStoreManager } from '@omnigraph/core/blocksuite/manager/store';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { useNavigateHelper } from '@omnigraph/core/components/hooks/use-navigate-helper';
 import {
   type DialogComponentProps,
   GlobalDialogService,
   type WORKSPACE_DIALOG_SCHEMA,
-} from '@affine/core/modules/dialogs';
+} from '@omnigraph/core/modules/dialogs';
 import {
   type ImportRunContext,
   ImportService,
-} from '@affine/core/modules/import';
-import { UrlService } from '@affine/core/modules/url';
+} from '@omnigraph/core/modules/import';
+import { UrlService } from '@omnigraph/core/modules/url';
 import {
   getAFFiNEWorkspaceSchema,
   type WorkspaceMetadata,
   WorkspaceService,
-} from '@affine/core/modules/workspace';
-import { DebugLogger } from '@affine/debug';
-import { useI18n } from '@affine/i18n';
-import track from '@affine/track';
+} from '@omnigraph/core/modules/workspace';
+import { DebugLogger } from '@omnigraph/debug';
+import { useI18n } from '@omnigraph/i18n';
+import track from '@omnigraph/track';
 import { openDirectory, openFilesWith } from '@blocksuite/affine/shared/utils';
 import type { Workspace } from '@blocksuite/affine/store';
 import {
@@ -39,9 +39,9 @@ import {
   SaveIcon,
   ZipIcon,
 } from '@blocksuite/icons/rc';
-import { useService } from '@toeverything/infra';
-import { cssVar } from '@toeverything/theme';
-import { cssVarV2 } from '@toeverything/theme/v2';
+import { useService } from '@omnigraph/infra';
+import { cssVar } from '@omnigraph/theme';
+import { cssVarV2 } from '@omnigraph/theme/v2';
 import {
   type ReactElement,
   type SVGAttributes,

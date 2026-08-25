@@ -1,4 +1,4 @@
-import { Modal, toast } from '@affine/component';
+import { Modal, toast } from '@omnigraph/component';
 import {
   FavoriteTag,
   type ListItem,
@@ -7,18 +7,18 @@ import {
   TagListItemRenderer,
   type TagMeta,
   VirtualizedList,
-} from '@affine/core/components/page-list';
-import { SelectorLayout } from '@affine/core/components/page-list/selector/selector-layout';
+} from '@omnigraph/core/components/page-list';
+import { SelectorLayout } from '@omnigraph/core/components/page-list/selector/selector-layout';
 import type {
   DialogComponentProps,
   WORKSPACE_DIALOG_SCHEMA,
-} from '@affine/core/modules/dialogs';
-import { FavoriteService } from '@affine/core/modules/favorite';
-import { TagService } from '@affine/core/modules/tag';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
-import { cssVar } from '@toeverything/theme';
+} from '@omnigraph/core/modules/dialogs';
+import { FavoriteService } from '@omnigraph/core/modules/favorite';
+import { TagService } from '@omnigraph/core/modules/tag';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
+import { cssVar } from '@omnigraph/theme';
 import { useCallback, useMemo, useState } from 'react';
 
 const FavoriteOperation = ({ tag }: { tag: ListItem }) => {

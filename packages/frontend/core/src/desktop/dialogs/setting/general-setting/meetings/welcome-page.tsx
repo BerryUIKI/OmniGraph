@@ -1,8 +1,8 @@
-import { Button } from '@affine/component';
-import { MeetingSettingsService } from '@affine/core/modules/media/services/meeting-settings';
-import { Trans, useI18n } from '@affine/i18n';
+import { Button } from '@omnigraph/component';
+import { MeetingSettingsService } from '@omnigraph/core/modules/media/services/meeting-settings';
+import { Trans, useI18n } from '@omnigraph/i18n';
 import { DualLinkIcon } from '@blocksuite/icons/rc';
-import { useService } from '@toeverything/infra';
+import { useService } from '@omnigraph/infra';
 import { useTheme } from 'next-themes';
 import { useCallback } from 'react';
 

@@ -1,6 +1,6 @@
-import { I18nService } from '@affine/core/modules/i18n';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+import { I18nService } from '@omnigraph/core/modules/i18n';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useMemo } from 'react';
 
 import { SettingDropdownSelect } from '../dropdown-select';

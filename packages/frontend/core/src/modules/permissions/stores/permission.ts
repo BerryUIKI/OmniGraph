@@ -1,6 +1,6 @@
-import type { WorkspaceServerService } from '@affine/core/modules/cloud';
-import { leaveWorkspaceMutation } from '@affine/graphql';
-import { Store } from '@toeverything/infra';
+import type { WorkspaceServerService } from '@omnigraph/core/modules/cloud';
+import { leaveWorkspaceMutation } from '@omnigraph/graphql';
+import { Store } from '@omnigraph/infra';
 
 import type { NbstoreService } from '../../storage';
 import type { WorkspaceLocalState } from '../../workspace';

@@ -1,5 +1,5 @@
-import { DebugLogger } from '@affine/debug';
-import { isAllowedRedirectTarget } from '@toeverything/infra';
+import { DebugLogger } from '@omnigraph/debug';
+import { isAllowedRedirectTarget } from '@omnigraph/infra';
 import { type LoaderFunction, Navigate, useLoaderData } from 'react-router-dom';
 
 const logger = new DebugLogger('redirect_proxy');

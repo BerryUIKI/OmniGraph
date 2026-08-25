@@ -1,21 +1,21 @@
-import { IconButton, notify, toast, useConfirmModal } from '@affine/component';
+import { IconButton, notify, toast, useConfirmModal } from '@omnigraph/component';
 import {
   MenuSeparator,
   MenuSub,
   MobileMenu,
   MobileMenuItem,
-} from '@affine/component/ui/menu';
-import { useFavorite } from '@affine/core/blocksuite/block-suite-header/favorite';
-import { Guard, useGuard } from '@affine/core/components/guard';
-import { IsFavoriteIcon } from '@affine/core/components/pure/icons';
-import { DocInfoSheet } from '@affine/core/mobile/components';
-import { MobileTocMenu } from '@affine/core/mobile/components/toc-menu';
-import { DocService } from '@affine/core/modules/doc';
-import { EditorService } from '@affine/core/modules/editor';
-import { ViewService } from '@affine/core/modules/workbench/services/view';
-import { preventDefault } from '@affine/core/utils';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
+} from '@omnigraph/component/ui/menu';
+import { useFavorite } from '@omnigraph/core/blocksuite/block-suite-header/favorite';
+import { Guard, useGuard } from '@omnigraph/core/components/guard';
+import { IsFavoriteIcon } from '@omnigraph/core/components/pure/icons';
+import { DocInfoSheet } from '@omnigraph/core/mobile/components';
+import { MobileTocMenu } from '@omnigraph/core/mobile/components/toc-menu';
+import { DocService } from '@omnigraph/core/modules/doc';
+import { EditorService } from '@omnigraph/core/modules/editor';
+import { ViewService } from '@omnigraph/core/modules/workbench/services/view';
+import { preventDefault } from '@omnigraph/core/utils';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import {
   DeleteIcon,
   EdgelessIcon,
@@ -24,7 +24,7 @@ import {
   PageIcon,
   TocIcon,
 } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { truncate } from 'lodash-es';
 import { useCallback, useEffect, useState } from 'react';
 

@@ -1,9 +1,9 @@
-import { getBuildConfig } from '@affine-tools/utils/build-config';
-import { Package } from '@affine-tools/utils/workspace';
+import { getBuildConfig } from '@omnigraph-tools/utils/build-config';
+import { Package } from '@omnigraph-tools/utils/workspace';
 
 import { createApp } from './create-app';
 
-globalThis.BUILD_CONFIG = getBuildConfig(new Package('@affine/web'), {
+globalThis.BUILD_CONFIG = getBuildConfig(new Package('@omnigraph/web'), {
   mode: 'development',
   channel: 'canary',
 });

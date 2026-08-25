@@ -1,6 +1,6 @@
-import { Avatar } from '@affine/component';
-import { AuthService } from '@affine/core/modules/cloud';
-import { useLiveData, useService } from '@toeverything/infra';
+import { Avatar } from '@omnigraph/component';
+import { AuthService } from '@omnigraph/core/modules/cloud';
+import { useLiveData, useService } from '@omnigraph/infra';
 
 import * as styles from './index.css';
 

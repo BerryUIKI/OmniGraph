@@ -1,4 +1,4 @@
-import type { MediaStats } from '@toeverything/infra';
+import type { MediaStats } from '@omnigraph/infra';
 import { app } from 'electron';
 
 import { logger } from './logger';

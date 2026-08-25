@@ -1,6 +1,6 @@
-import { type CreateCheckoutSessionInput } from '@affine/graphql';
-import { tracker } from '@affine/track';
-import { OnEvent, Service } from '@toeverything/infra';
+import { type CreateCheckoutSessionInput } from '@omnigraph/graphql';
+import { tracker } from '@omnigraph/track';
+import { OnEvent, Service } from '@omnigraph/infra';
 
 import { Subscription } from '../entities/subscription';
 import { SubscriptionPrices } from '../entities/subscription-prices';

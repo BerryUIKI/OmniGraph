@@ -1,8 +1,8 @@
-import { DatePicker, Menu } from '@affine/component';
-import type { DialogComponentProps } from '@affine/core/modules/dialogs';
-import type { WORKSPACE_DIALOG_SCHEMA } from '@affine/core/modules/dialogs/constant';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+import { DatePicker, Menu } from '@omnigraph/component';
+import type { DialogComponentProps } from '@omnigraph/core/modules/dialogs';
+import type { WORKSPACE_DIALOG_SCHEMA } from '@omnigraph/core/modules/dialogs/constant';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useState } from 'react';
 
 import { VirtualKeyboardService } from '../../modules/virtual-keyboard';

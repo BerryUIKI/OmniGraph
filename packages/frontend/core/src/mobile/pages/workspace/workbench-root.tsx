@@ -1,10 +1,10 @@
 import {
   useBindWorkbenchToBrowserRouter,
   WorkbenchService,
-} from '@affine/core/modules/workbench';
-import { ViewRoot } from '@affine/core/modules/workbench/view/view-root';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { FrameworkScope, useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/core/modules/workbench';
+import { ViewRoot } from '@omnigraph/core/modules/workbench/view/view-root';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { FrameworkScope, useLiveData, useService } from '@omnigraph/infra';
 import {
   type PropsWithChildren,
   useEffect,

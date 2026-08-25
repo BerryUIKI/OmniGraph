@@ -1,9 +1,9 @@
-import { RadioGroup, type RadioItem } from '@affine/component';
-import type { AllPageFilterOption } from '@affine/core/components/atoms';
-import { allPageFilterSelectAtom } from '@affine/core/components/atoms';
-import { WorkbenchService } from '@affine/core/modules/workbench';
-import { useI18n } from '@affine/i18n';
-import { useService } from '@toeverything/infra';
+import { RadioGroup, type RadioItem } from '@omnigraph/component';
+import type { AllPageFilterOption } from '@omnigraph/core/components/atoms';
+import { allPageFilterSelectAtom } from '@omnigraph/core/components/atoms';
+import { WorkbenchService } from '@omnigraph/core/modules/workbench';
+import { useI18n } from '@omnigraph/i18n';
+import { useService } from '@omnigraph/infra';
 import { useAtom } from 'jotai';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 

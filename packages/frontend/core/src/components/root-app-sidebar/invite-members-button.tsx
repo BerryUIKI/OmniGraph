@@ -1,9 +1,9 @@
-import { MenuItem } from '@affine/core/modules/app-sidebar/views';
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { useI18n } from '@affine/i18n';
+import { MenuItem } from '@omnigraph/core/modules/app-sidebar/views';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { useI18n } from '@omnigraph/i18n';
 import { CollaborationIcon } from '@blocksuite/icons/rc';
-import { useService } from '@toeverything/infra';
+import { useService } from '@omnigraph/infra';
 import { useCallback } from 'react';
 
 export const InviteMembersButton = () => {

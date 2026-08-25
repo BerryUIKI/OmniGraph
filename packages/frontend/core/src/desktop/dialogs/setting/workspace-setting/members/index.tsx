@@ -1,10 +1,10 @@
-import { Button, Tooltip } from '@affine/component';
-import { SettingRow } from '@affine/component/setting-components';
-import { AffineErrorBoundary } from '@affine/core/components/affine/affine-error-boundary';
-import { useWorkspaceInfo } from '@affine/core/components/hooks/use-workspace-info';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { useI18n } from '@affine/i18n';
-import { useService } from '@toeverything/infra';
+import { Button, Tooltip } from '@omnigraph/component';
+import { SettingRow } from '@omnigraph/component/setting-components';
+import { AffineErrorBoundary } from '@omnigraph/core/components/affine/affine-error-boundary';
+import { useWorkspaceInfo } from '@omnigraph/core/components/hooks/use-workspace-info';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { useI18n } from '@omnigraph/i18n';
+import { useService } from '@omnigraph/infra';
 import type { ReactElement } from 'react';
 
 import type { SettingState } from '../../types';

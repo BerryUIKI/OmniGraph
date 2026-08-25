@@ -1,4 +1,4 @@
-import { cssVar } from '@toeverything/theme';
+import { cssVar } from '@omnigraph/theme';
 import { createVar, globalStyle, style } from '@vanilla-extract/css';
 
 export const cardColor = createVar();

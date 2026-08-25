@@ -1,9 +1,9 @@
-import { Button, notify } from '@affine/component';
-import { WorkspaceServerService } from '@affine/core/modules/cloud';
-import { IntegrationService } from '@affine/core/modules/integration';
-import { useI18n } from '@affine/i18n';
+import { Button, notify } from '@omnigraph/component';
+import { WorkspaceServerService } from '@omnigraph/core/modules/cloud';
+import { IntegrationService } from '@omnigraph/core/modules/integration';
+import { useI18n } from '@omnigraph/i18n';
 import { TodayIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 
 import { IntegrationSettingHeader } from '../setting';

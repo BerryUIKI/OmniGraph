@@ -1,5 +1,5 @@
-import { Button, RowInput } from '@affine/component';
-import { useI18n } from '@affine/i18n';
+import { Button, RowInput } from '@omnigraph/component';
+import { useI18n } from '@omnigraph/i18n';
 import clsx from 'clsx';
 import { useCallback, useState } from 'react';
 

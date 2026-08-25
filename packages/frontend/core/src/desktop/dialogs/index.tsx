@@ -3,9 +3,9 @@ import {
   type GLOBAL_DIALOG_SCHEMA,
   GlobalDialogService,
   WorkspaceDialogService,
-} from '@affine/core/modules/dialogs';
-import type { WORKSPACE_DIALOG_SCHEMA } from '@affine/core/modules/dialogs/constant';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/core/modules/dialogs';
+import type { WORKSPACE_DIALOG_SCHEMA } from '@omnigraph/core/modules/dialogs/constant';
+import { useLiveData, useService } from '@omnigraph/infra';
 
 import { ChangePasswordDialog } from './change-password';
 import { CollectionEditorDialog } from './collection-editor';

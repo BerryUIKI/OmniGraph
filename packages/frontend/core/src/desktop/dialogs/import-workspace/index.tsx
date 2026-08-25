@@ -1,14 +1,14 @@
-import { toast } from '@affine/component';
+import { toast } from '@omnigraph/component';
 import {
   type DialogComponentProps,
   type GLOBAL_DIALOG_SCHEMA,
-} from '@affine/core/modules/dialogs';
-import { WorkspacesService } from '@affine/core/modules/workspace';
-import { _addLocalWorkspace } from '@affine/core/modules/workspace-engine';
-import { DebugLogger } from '@affine/debug';
-import { apis } from '@affine/electron-api';
-import { useI18n } from '@affine/i18n';
-import { useService } from '@toeverything/infra';
+} from '@omnigraph/core/modules/dialogs';
+import { WorkspacesService } from '@omnigraph/core/modules/workspace';
+import { _addLocalWorkspace } from '@omnigraph/core/modules/workspace-engine';
+import { DebugLogger } from '@omnigraph/debug';
+import { apis } from '@omnigraph/electron-api';
+import { useI18n } from '@omnigraph/i18n';
+import { useService } from '@omnigraph/infra';
 import { useLayoutEffect, useRef } from 'react';
 
 const logger = new DebugLogger('ImportWorkspaceDialog');

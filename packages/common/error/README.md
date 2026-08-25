@@ -1,3 +1,3 @@
-# @affine/error
+# @omnigraph/error
 
 AFFiNE error handler utilities

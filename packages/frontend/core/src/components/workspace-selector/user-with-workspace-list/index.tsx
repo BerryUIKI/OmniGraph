@@ -1,13 +1,13 @@
-import { ScrollableContainer } from '@affine/component';
-import { MenuItem } from '@affine/component/ui/menu';
-import { AuthService, DefaultServerService } from '@affine/core/modules/cloud';
-import { GlobalDialogService } from '@affine/core/modules/dialogs';
-import { type WorkspaceMetadata } from '@affine/core/modules/workspace';
-import { ServerFeature } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
+import { ScrollableContainer } from '@omnigraph/component';
+import { MenuItem } from '@omnigraph/component/ui/menu';
+import { AuthService, DefaultServerService } from '@omnigraph/core/modules/cloud';
+import { GlobalDialogService } from '@omnigraph/core/modules/dialogs';
+import { type WorkspaceMetadata } from '@omnigraph/core/modules/workspace';
+import { ServerFeature } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import { Logo1Icon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback } from 'react';
 
 import { AddWorkspace } from './add-workspace';

@@ -1,5 +1,5 @@
-import type { DocsService } from '@affine/core/modules/doc';
-import { Service } from '@toeverything/infra';
+import type { DocsService } from '@omnigraph/core/modules/doc';
+import { Service } from '@omnigraph/infra';
 import { combineLatest, map, type Observable } from 'rxjs';
 
 import type { FilterProvider } from '../../provider';

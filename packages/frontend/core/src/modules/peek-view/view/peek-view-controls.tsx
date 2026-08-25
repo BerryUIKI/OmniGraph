@@ -1,7 +1,7 @@
-import { IconButton, notify } from '@affine/component';
-import { copyTextToClipboard } from '@affine/core/utils/clipboard';
-import { useI18n } from '@affine/i18n';
-import track from '@affine/track';
+import { IconButton, notify } from '@omnigraph/component';
+import { copyTextToClipboard } from '@omnigraph/core/utils/clipboard';
+import { useI18n } from '@omnigraph/i18n';
+import track from '@omnigraph/track';
 import type { DocMode } from '@blocksuite/affine/model';
 import {
   CloseIcon,
@@ -11,7 +11,7 @@ import {
   OpenInNewIcon,
   SplitViewIcon,
 } from '@blocksuite/icons/rc';
-import { useService } from '@toeverything/infra';
+import { useService } from '@omnigraph/infra';
 import { clsx } from 'clsx';
 import {
   type HTMLAttributes,

@@ -1,4 +1,4 @@
-import { test } from '@affine-test/kit/playwright';
+import { test } from '@omnigraph-test/kit/playwright';
 import {
   clickEdgelessModeButton,
   clickPageModeButton,
@@ -9,26 +9,26 @@ import {
   getViewportCenter,
   locateToolbar,
   setViewportCenter,
-} from '@affine-test/kit/utils/editor';
+} from '@omnigraph-test/kit/utils/editor';
 import {
   pressBackspace,
   pressEnter,
   pressEscape,
   selectAllByKeyboard,
-} from '@affine-test/kit/utils/keyboard';
-import { openHomePage } from '@affine-test/kit/utils/load-page';
+} from '@omnigraph-test/kit/utils/keyboard';
+import { openHomePage } from '@omnigraph-test/kit/utils/load-page';
 import {
   clickNewPageButton,
   type,
   waitForEditorLoad,
-} from '@affine-test/kit/utils/page-logic';
+} from '@omnigraph-test/kit/utils/page-logic';
 import {
   closeSettingModal,
   confirmExperimentalPrompt,
   openExperimentalFeaturesPanel,
   openSettingModal,
-} from '@affine-test/kit/utils/setting';
-import { openRightSideBar } from '@affine-test/kit/utils/sidebar';
+} from '@omnigraph-test/kit/utils/setting';
+import { openRightSideBar } from '@omnigraph-test/kit/utils/sidebar';
 import { expect, type Locator, type Page } from '@playwright/test';
 
 import {

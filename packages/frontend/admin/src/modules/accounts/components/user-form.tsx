@@ -1,8 +1,8 @@
-import { Button } from '@affine/admin/components/ui/button';
-import { Input } from '@affine/admin/components/ui/input';
-import { Label } from '@affine/admin/components/ui/label';
-import { Separator } from '@affine/admin/components/ui/separator';
-import type { FeatureType } from '@affine/graphql';
+import { Button } from '@omnigraph/admin/components/ui/button';
+import { Input } from '@omnigraph/admin/components/ui/input';
+import { Label } from '@omnigraph/admin/components/ui/label';
+import { Separator } from '@omnigraph/admin/components/ui/separator';
+import type { FeatureType } from '@omnigraph/graphql';
 import { ChevronRightIcon } from 'lucide-react';
 import type { ChangeEvent } from 'react';
 import { useCallback, useEffect, useMemo, useState } from 'react';

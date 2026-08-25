@@ -1,10 +1,10 @@
-import { IconButton, notify, toast } from '@affine/component';
-import { LitDocEditor, type PageEditor } from '@affine/core/blocksuite/editors';
-import { SnapshotHelper } from '@affine/core/modules/comment/services/snapshot-helper';
-import type { CommentAttachment } from '@affine/core/modules/comment/types';
-import { PeekViewService } from '@affine/core/modules/peek-view';
-import { downloadResourceWithUrl } from '@affine/core/utils/resource';
-import { DebugLogger } from '@affine/debug';
+import { IconButton, notify, toast } from '@omnigraph/component';
+import { LitDocEditor, type PageEditor } from '@omnigraph/core/blocksuite/editors';
+import { SnapshotHelper } from '@omnigraph/core/modules/comment/services/snapshot-helper';
+import type { CommentAttachment } from '@omnigraph/core/modules/comment/types';
+import { PeekViewService } from '@omnigraph/core/modules/peek-view';
+import { downloadResourceWithUrl } from '@omnigraph/core/utils/resource';
+import { DebugLogger } from '@omnigraph/debug';
 import { getAttachmentFileIconRC } from '@blocksuite/affine/components/icons';
 import { type RichText, selectTextModel } from '@blocksuite/affine/rich-text';
 import { ViewportElementExtension } from '@blocksuite/affine/shared/services';
@@ -16,7 +16,7 @@ import {
   CloseIcon,
 } from '@blocksuite/icons/rc';
 import type { TextSelection } from '@blocksuite/std';
-import { useFramework, useService } from '@toeverything/infra';
+import { useFramework, useService } from '@omnigraph/infra';
 import bytes from 'bytes';
 import clsx from 'clsx';
 import {

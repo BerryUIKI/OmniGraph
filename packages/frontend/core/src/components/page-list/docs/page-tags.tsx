@@ -1,6 +1,6 @@
-import { TagItem as TagItemComponent } from '@affine/core/components/tags';
-import type { Tag } from '@affine/core/modules/tag';
-import { useLiveData } from '@toeverything/infra';
+import { TagItem as TagItemComponent } from '@omnigraph/core/components/tags';
+import type { Tag } from '@omnigraph/core/modules/tag';
+import { useLiveData } from '@omnigraph/infra';
 
 export interface PageTagsProps {
   tags: Tag[];

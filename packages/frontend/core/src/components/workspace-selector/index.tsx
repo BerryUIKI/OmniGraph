@@ -1,17 +1,17 @@
-import { Menu, type MenuProps } from '@affine/component';
-import { useNavigateHelper } from '@affine/core/components/hooks/use-navigate-helper';
-import { GlobalContextService } from '@affine/core/modules/global-context';
-import { WorkbenchService } from '@affine/core/modules/workbench';
+import { Menu, type MenuProps } from '@omnigraph/component';
+import { useNavigateHelper } from '@omnigraph/core/components/hooks/use-navigate-helper';
+import { GlobalContextService } from '@omnigraph/core/modules/global-context';
+import { WorkbenchService } from '@omnigraph/core/modules/workbench';
 import {
   type WorkspaceMetadata,
   WorkspacesService,
-} from '@affine/core/modules/workspace';
-import { track } from '@affine/track';
+} from '@omnigraph/core/modules/workspace';
+import { track } from '@omnigraph/track';
 import {
   useLiveData,
   useServiceOptional,
   useServices,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import { useCallback, useEffect, useState } from 'react';
 
 import { UserWithWorkspaceList } from './user-with-workspace-list';

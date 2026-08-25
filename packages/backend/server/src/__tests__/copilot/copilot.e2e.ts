@@ -2,7 +2,7 @@ import '../../plugins/copilot';
 
 import { randomUUID } from 'node:crypto';
 
-import { createCopilotMessageMutation } from '@affine/graphql';
+import { createCopilotMessageMutation } from '@omnigraph/graphql';
 import { McpAccessMode, PrismaClient } from '@prisma/client';
 import type { TestFn } from 'ava';
 import ava from 'ava';

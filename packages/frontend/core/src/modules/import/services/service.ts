@@ -1,11 +1,11 @@
-import { getStoreManager } from '@affine/core/blocksuite/manager/store';
-import { ImportCommitService } from '@affine/core/desktop/dialogs/import/commit-service';
-import { commitNativeImport } from '@affine/core/desktop/dialogs/import/native-backend';
+import { getStoreManager } from '@omnigraph/core/blocksuite/manager/store';
+import { ImportCommitService } from '@omnigraph/core/desktop/dialogs/import/commit-service';
+import { commitNativeImport } from '@omnigraph/core/desktop/dialogs/import/native-backend';
 import {
   preflightWebFilesImport,
   preflightWebZipImport,
-} from '@affine/core/desktop/dialogs/import/web-limits';
-import { DebugLogger } from '@affine/debug';
+} from '@omnigraph/core/desktop/dialogs/import/web-limits';
+import { DebugLogger } from '@omnigraph/debug';
 import { snapshotFile } from '@blocksuite/affine/shared/utils';
 import {
   BearTransformer,
@@ -15,7 +15,7 @@ import {
   ObsidianTransformer,
   Unzip,
 } from '@blocksuite/affine/widgets/linked-doc';
-import { Service } from '@toeverything/infra';
+import { Service } from '@omnigraph/infra';
 
 import type { ExplorerIconService } from '../../explorer-icon/services/explorer-icon';
 import type { OrganizeService } from '../../organize';

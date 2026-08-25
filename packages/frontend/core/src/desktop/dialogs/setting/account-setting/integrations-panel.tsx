@@ -6,15 +6,15 @@ import {
   MenuItem,
   Modal,
   notify,
-} from '@affine/component';
-import { buildWorkspaceSettingsRedirectUri } from '@affine/core/components/hooks/use-navigate-helper';
+} from '@omnigraph/component';
+import { buildWorkspaceSettingsRedirectUri } from '@omnigraph/core/components/hooks/use-navigate-helper';
 import {
   useQuery,
   type UseQueryConfig,
-} from '@affine/core/components/hooks/use-query';
-import { GraphQLService } from '@affine/core/modules/cloud';
-import { UrlService } from '@affine/core/modules/url';
-import { UserFriendlyError } from '@affine/error';
+} from '@omnigraph/core/components/hooks/use-query';
+import { GraphQLService } from '@omnigraph/core/modules/cloud';
+import { UrlService } from '@omnigraph/core/modules/url';
+import { UserFriendlyError } from '@omnigraph/error';
 import {
   type CalendarAccountsQuery,
   calendarAccountsQuery,
@@ -25,10 +25,10 @@ import {
   linkCalDavAccountMutation,
   linkCalendarAccountMutation,
   unlinkCalendarAccountMutation,
-} from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
+} from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
 import { GoogleIcon, LinkIcon, TodayIcon } from '@blocksuite/icons/rc';
-import { useService } from '@toeverything/infra';
+import { useService } from '@omnigraph/infra';
 import {
   type FormEvent,
   type KeyboardEvent,

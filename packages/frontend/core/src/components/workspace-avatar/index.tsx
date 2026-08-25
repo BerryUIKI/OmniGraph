@@ -1,9 +1,9 @@
-import { Avatar, type AvatarProps } from '@affine/component';
+import { Avatar, type AvatarProps } from '@omnigraph/component';
 import {
   type WorkspaceMetadata,
   WorkspacesService,
-} from '@affine/core/modules/workspace';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/core/modules/workspace';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useEffect, useLayoutEffect, useState } from 'react';
 
 const cache = new Map<string, { imageBitmap: ImageBitmap; key: string }>();

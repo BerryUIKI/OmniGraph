@@ -5,19 +5,19 @@ import {
   toast,
   useConfirmModal,
   usePromptModal,
-} from '@affine/component';
-import { useBlockSuiteMetaHelper } from '@affine/core/components/hooks/affine/use-block-suite-meta-helper';
-import { useCatchEventCallback } from '@affine/core/components/hooks/use-catch-event-hook';
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
-import { DocsService } from '@affine/core/modules/doc';
+} from '@omnigraph/component';
+import { useBlockSuiteMetaHelper } from '@omnigraph/core/components/hooks/affine/use-block-suite-meta-helper';
+import { useCatchEventCallback } from '@omnigraph/core/components/hooks/use-catch-event-hook';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
+import { DocsService } from '@omnigraph/core/modules/doc';
 import {
   CompatibleFavoriteItemsAdapter,
   FavoriteService,
-} from '@affine/core/modules/favorite';
-import { WorkbenchService } from '@affine/core/modules/workbench';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
+} from '@omnigraph/core/modules/favorite';
+import { WorkbenchService } from '@omnigraph/core/modules/workbench';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import type { DocMeta } from '@blocksuite/affine/store';
 import {
   DeleteIcon,
@@ -33,7 +33,7 @@ import {
   ResetIcon,
   SplitViewIcon,
 } from '@blocksuite/icons/rc';
-import { useLiveData, useService, useServices } from '@toeverything/infra';
+import { useLiveData, useService, useServices } from '@omnigraph/infra';
 import type { MouseEvent } from 'react';
 import { useCallback, useState } from 'react';
 

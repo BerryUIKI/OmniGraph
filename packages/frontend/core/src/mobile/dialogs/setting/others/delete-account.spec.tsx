@@ -9,7 +9,7 @@ import {
   screen,
   waitFor,
 } from '@testing-library/react';
-import type * as Infra from '@toeverything/infra';
+import type * as Infra from '@omnigraph/infra';
 import type { ReactNode } from 'react';
 import { afterEach, beforeEach, describe, expect, test, vi } from 'vitest';
 
@@ -45,7 +45,7 @@ const AuthServiceToken = vi.hoisted(() => class AuthService {});
 const ServerServiceToken = vi.hoisted(() => class ServerService {});
 const WorkspacesServiceToken = vi.hoisted(() => class WorkspacesService {});
 
-vi.mock('@affine/component', () => ({
+vi.mock('@omnigraph/component', () => ({
   ConfirmModal: ({
     open,
     title,
@@ -111,22 +111,22 @@ vi.mock('@affine/component', () => ({
   },
 }));
 
-vi.mock('@affine/core/modules/cloud', () => ({
+vi.mock('@omnigraph/core/modules/cloud', () => ({
   AuthService: AuthServiceToken,
   ServerService: ServerServiceToken,
 }));
 
-vi.mock('@affine/core/modules/workspace', () => ({
+vi.mock('@omnigraph/core/modules/workspace', () => ({
   WorkspacesService: WorkspacesServiceToken,
 }));
 
-vi.mock('@affine/error', () => ({
+vi.mock('@omnigraph/error', () => ({
   UserFriendlyError: {
     fromAny: (error: unknown) => error,
   },
 }));
 
-vi.mock('@affine/i18n', () => ({
+vi.mock('@omnigraph/i18n', () => ({
   Trans: ({ i18nKey }: { i18nKey: string }) => <span>{i18nKey}</span>,
   useI18n: () =>
     new Proxy(
@@ -137,7 +137,7 @@ vi.mock('@affine/i18n', () => ({
     ),
 }));
 
-vi.mock('@affine/track', () => ({
+vi.mock('@omnigraph/track', () => ({
   track: {
     ['$']: {
       ['$']: {
@@ -149,8 +149,8 @@ vi.mock('@affine/track', () => ({
   },
 }));
 
-vi.mock('@toeverything/infra', async () => {
-  const actual = await vi.importActual<typeof Infra>('@toeverything/infra');
+vi.mock('@omnigraph/infra', async () => {
+  const actual = await vi.importActual<typeof Infra>('@omnigraph/infra');
   const { BehaviorSubject } = await import('rxjs');
 
   const workspaces$ = new BehaviorSubject<unknown[]>([]);

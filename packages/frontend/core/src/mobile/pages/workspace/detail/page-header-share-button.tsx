@@ -1,10 +1,10 @@
-import { IconButton, MobileMenu } from '@affine/component';
-import { useEnableCloud } from '@affine/core/components/hooks/affine/use-enable-cloud';
-import { DocService } from '@affine/core/modules/doc';
-import { ShareMenuContent } from '@affine/core/modules/share-menu';
-import { WorkspaceService } from '@affine/core/modules/workspace';
+import { IconButton, MobileMenu } from '@omnigraph/component';
+import { useEnableCloud } from '@omnigraph/core/components/hooks/affine/use-enable-cloud';
+import { DocService } from '@omnigraph/core/modules/doc';
+import { ShareMenuContent } from '@omnigraph/core/modules/share-menu';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
 import { ShareiOsIcon } from '@blocksuite/icons/rc';
-import { useServices } from '@toeverything/infra';
+import { useServices } from '@omnigraph/infra';
 
 import * as styles from './page-header-share-button.css';
 

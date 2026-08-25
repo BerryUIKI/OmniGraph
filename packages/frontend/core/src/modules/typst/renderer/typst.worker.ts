@@ -1,5 +1,5 @@
-import type { MessageCommunicapable } from '@toeverything/infra/op';
-import { OpConsumer } from '@toeverything/infra/op';
+import type { MessageCommunicapable } from '@omnigraph/infra/op';
+import { OpConsumer } from '@omnigraph/infra/op';
 
 import {
   DEFAULT_TYPST_RENDER_OPTIONS,

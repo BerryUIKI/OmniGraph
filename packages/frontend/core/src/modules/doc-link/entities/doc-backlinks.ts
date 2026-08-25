@@ -1,4 +1,4 @@
-import { UserFriendlyError } from '@affine/error';
+import { UserFriendlyError } from '@omnigraph/error';
 import {
   catchErrorInto,
   effect,
@@ -8,7 +8,7 @@ import {
   LiveData,
   onComplete,
   onStart,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import { tap } from 'rxjs';
 
 import type { DocService, DocsService } from '../../doc';

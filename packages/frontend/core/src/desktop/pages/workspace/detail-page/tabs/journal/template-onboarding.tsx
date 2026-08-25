@@ -1,10 +1,10 @@
-import { Button, IconButton, Menu } from '@affine/component';
-import { GlobalStateService } from '@affine/core/modules/storage';
-import { TemplateDocService } from '@affine/core/modules/template-doc';
-import { TemplateListMenuContentScrollable } from '@affine/core/modules/template-doc/view/template-list-menu';
-import { useI18n } from '@affine/i18n';
+import { Button, IconButton, Menu } from '@omnigraph/component';
+import { GlobalStateService } from '@omnigraph/core/modules/storage';
+import { TemplateDocService } from '@omnigraph/core/modules/template-doc';
+import { TemplateListMenuContentScrollable } from '@omnigraph/core/modules/template-doc/view/template-list-menu';
+import { useI18n } from '@omnigraph/i18n';
 import { CloseIcon, TemplateIcon } from '@blocksuite/icons/rc';
-import { LiveData, useLiveData, useService } from '@toeverything/infra';
+import { LiveData, useLiveData, useService } from '@omnigraph/infra';
 import { useTheme } from 'next-themes';
 import { memo, useCallback, useEffect, useMemo, useRef } from 'react';
 

@@ -1,7 +1,7 @@
-import type { IconData } from '@affine/component';
-import type { ExplorerIconService } from '@affine/core/modules/explorer-icon/services/explorer-icon';
-import type { OrganizeService } from '@affine/core/modules/organize';
-import type { TagService } from '@affine/core/modules/tag';
+import type { IconData } from '@omnigraph/component';
+import type { ExplorerIconService } from '@omnigraph/core/modules/explorer-icon/services/explorer-icon';
+import type { OrganizeService } from '@omnigraph/core/modules/organize';
+import type { TagService } from '@omnigraph/core/modules/tag';
 import {
   type ExtensionType,
   type Schema,

@@ -1,4 +1,4 @@
-import type { CopilotChatHistoryFragment } from '@affine/graphql';
+import type { CopilotChatHistoryFragment } from '@omnigraph/graphql';
 import type { NotificationService } from '@blocksuite/affine/shared/services';
 
 import type { AIChatRuntime, AIChatSnapshot } from '../../runtime/chat';

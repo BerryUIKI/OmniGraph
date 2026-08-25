@@ -1,13 +1,13 @@
-import { type Notification, notify } from '@affine/component';
+import { type Notification, notify } from '@omnigraph/component';
 import {
   RouteLogic,
   useNavigateHelper,
-} from '@affine/core/components/hooks/use-navigate-helper';
-import { AuthService } from '@affine/core/modules/cloud';
-import { useI18n } from '@affine/i18n';
+} from '@omnigraph/core/components/hooks/use-navigate-helper';
+import { AuthService } from '@omnigraph/core/modules/cloud';
+import { useI18n } from '@omnigraph/i18n';
 import { AiIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
-import { cssVar } from '@toeverything/theme';
+import { useLiveData, useService } from '@omnigraph/infra';
+import { cssVar } from '@omnigraph/theme';
 import { useEffect, useMemo, useRef } from 'react';
 
 import { toggleLocalAIOnboarding } from './apis';

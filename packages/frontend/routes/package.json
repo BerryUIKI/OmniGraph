@@ -1,5 +1,5 @@
 {
-  "name": "@affine/routes",
+  "name": "@omnigraph/routes",
   "version": "0.27.0",
   "private": true,
   "type": "module",
@@ -10,8 +10,8 @@
     "build": "r build.ts"
   },
   "devDependencies": {
-    "@affine-tools/cli": "workspace:*",
-    "@affine-tools/utils": "workspace:*",
+    "@omnigraph-tools/cli": "workspace:*",
+    "@omnigraph-tools/utils": "workspace:*",
     "path-to-regexp": "^8.4.2",
     "vitest": "^4.1.8"
   },

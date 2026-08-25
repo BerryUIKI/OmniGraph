@@ -1,11 +1,11 @@
-import { toArrayBuffer } from '@affine/core/utils/array-buffer';
-import { DebugLogger } from '@affine/debug';
+import { toArrayBuffer } from '@omnigraph/core/utils/array-buffer';
+import { DebugLogger } from '@omnigraph/debug';
 import {
   type BlobStorage,
   type DocStorage,
   type ListedBlobRecord,
   universalId,
-} from '@affine/nbstore';
+} from '@omnigraph/nbstore';
 import {
   IndexedDBBlobStorage,
   IndexedDBBlobSyncStorage,
@@ -13,11 +13,11 @@ import {
   IndexedDBDocSyncStorage,
   IndexedDBIndexerStorage,
   IndexedDBIndexerSyncStorage,
-} from '@affine/nbstore/idb';
+} from '@omnigraph/nbstore/idb';
 import {
   IndexedDBV1BlobStorage,
   IndexedDBV1DocStorage,
-} from '@affine/nbstore/idb/v1';
+} from '@omnigraph/nbstore/idb/v1';
 import {
   SqliteBlobStorage,
   SqliteBlobSyncStorage,
@@ -25,14 +25,14 @@ import {
   SqliteDocSyncStorage,
   SqliteIndexerStorage,
   SqliteIndexerSyncStorage,
-} from '@affine/nbstore/sqlite';
+} from '@omnigraph/nbstore/sqlite';
 import {
   SqliteV1BlobStorage,
   SqliteV1DocStorage,
-} from '@affine/nbstore/sqlite/v1';
-import type { WorkerInitOptions } from '@affine/nbstore/worker/client';
-import type { FrameworkProvider } from '@toeverything/infra';
-import { LiveData, Service } from '@toeverything/infra';
+} from '@omnigraph/nbstore/sqlite/v1';
+import type { WorkerInitOptions } from '@omnigraph/nbstore/worker/client';
+import type { FrameworkProvider } from '@omnigraph/infra';
+import { LiveData, Service } from '@omnigraph/infra';
 import { isEqual } from 'lodash-es';
 import { nanoid } from 'nanoid';
 import { Observable } from 'rxjs';

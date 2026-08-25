@@ -1,4 +1,4 @@
-import { createIdentifier } from '@toeverything/infra';
+import { createIdentifier } from '@omnigraph/infra';
 import type { Observable } from 'rxjs';
 
 export interface EditorSettingProvider {

@@ -1,5 +1,5 @@
-import { getDocCreatedByUpdatedByListQuery } from '@affine/graphql';
-import { Store, yjsGetPath } from '@toeverything/infra';
+import { getDocCreatedByUpdatedByListQuery } from '@omnigraph/graphql';
+import { Store, yjsGetPath } from '@omnigraph/infra';
 import type { Observable } from 'rxjs';
 
 import type { WorkspaceService } from '../../workspace';

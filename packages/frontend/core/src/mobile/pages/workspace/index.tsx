@@ -1,11 +1,11 @@
-import { AffineErrorBoundary } from '@affine/core/components/affine/affine-error-boundary';
-import { AffineErrorComponent } from '@affine/core/components/affine/affine-error-boundary/affine-error-fallback';
-import { PageNotFound } from '@affine/core/desktop/pages/404';
-import { SharePage } from '@affine/core/desktop/pages/workspace/share/share-page';
-import { workbenchRoutes } from '@affine/core/mobile/workbench-router';
-import { ServersService } from '@affine/core/modules/cloud';
-import { WorkspacesService } from '@affine/core/modules/workspace';
-import { FrameworkScope, useLiveData, useServices } from '@toeverything/infra';
+import { AffineErrorBoundary } from '@omnigraph/core/components/affine/affine-error-boundary';
+import { AffineErrorComponent } from '@omnigraph/core/components/affine/affine-error-boundary/affine-error-fallback';
+import { PageNotFound } from '@omnigraph/core/desktop/pages/404';
+import { SharePage } from '@omnigraph/core/desktop/pages/workspace/share/share-page';
+import { workbenchRoutes } from '@omnigraph/core/mobile/workbench-router';
+import { ServersService } from '@omnigraph/core/modules/cloud';
+import { WorkspacesService } from '@omnigraph/core/modules/workspace';
+import { FrameworkScope, useLiveData, useServices } from '@omnigraph/infra';
 import {
   lazy as reactLazy,
   Suspense,

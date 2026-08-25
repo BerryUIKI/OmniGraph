@@ -1,16 +1,16 @@
-import { Button } from '@affine/component';
-import { SettingRow } from '@affine/component/setting-components';
-import { DesktopApiService } from '@affine/core/modules/desktop-api';
-import { ThemeEditorService } from '@affine/core/modules/theme-editor';
-import { UrlService } from '@affine/core/modules/url';
-import { useI18n } from '@affine/i18n';
+import { Button } from '@omnigraph/component';
+import { SettingRow } from '@omnigraph/component/setting-components';
+import { DesktopApiService } from '@omnigraph/core/modules/desktop-api';
+import { ThemeEditorService } from '@omnigraph/core/modules/theme-editor';
+import { UrlService } from '@omnigraph/core/modules/url';
+import { useI18n } from '@omnigraph/i18n';
 import { DeleteIcon } from '@blocksuite/icons/rc';
 import {
   useLiveData,
   useService,
   useServiceOptional,
-} from '@toeverything/infra';
-import { cssVar } from '@toeverything/theme';
+} from '@omnigraph/infra';
+import { cssVar } from '@omnigraph/theme';
 import { useCallback } from 'react';
 
 export const ThemeEditorSetting = () => {

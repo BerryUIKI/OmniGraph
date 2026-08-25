@@ -1,7 +1,7 @@
-import { Button, ErrorMessage, Skeleton, Tooltip } from '@affine/component';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
-import { cssVar } from '@toeverything/theme';
+import { Button, ErrorMessage, Skeleton, Tooltip } from '@omnigraph/component';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
+import { cssVar } from '@omnigraph/theme';
 import { useEffect, useMemo } from 'react';
 
 import {

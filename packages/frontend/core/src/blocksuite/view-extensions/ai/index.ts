@@ -1,22 +1,22 @@
-import { toolbarAIEntryConfig } from '@affine/core/blocksuite/ai';
-import { AIChatBlockSpec } from '@affine/core/blocksuite/ai/blocks';
-import { AITranscriptionBlockSpec } from '@affine/core/blocksuite/ai/blocks/ai-chat-block/ai-transcription-block';
-import { edgelessToolbarAIEntryConfig } from '@affine/core/blocksuite/ai/entries/edgeless';
-import { imageToolbarAIEntryConfig } from '@affine/core/blocksuite/ai/entries/image-toolbar/setup-image-toolbar';
-import { AICodeBlockWatcher } from '@affine/core/blocksuite/ai/extensions/ai-code';
-import { getAIEdgelessRootWatcher } from '@affine/core/blocksuite/ai/extensions/ai-edgeless-root';
-import { getAIPageRootWatcher } from '@affine/core/blocksuite/ai/extensions/ai-page-root';
-import { AiSlashMenuConfigExtension } from '@affine/core/blocksuite/ai/extensions/ai-slash-menu';
-import { CopilotTool } from '@affine/core/blocksuite/ai/tool/copilot-tool';
-import { aiPanelWidget } from '@affine/core/blocksuite/ai/widgets/ai-panel/ai-panel';
-import { edgelessCopilotWidget } from '@affine/core/blocksuite/ai/widgets/edgeless-copilot';
+import { toolbarAIEntryConfig } from '@omnigraph/core/blocksuite/ai';
+import { AIChatBlockSpec } from '@omnigraph/core/blocksuite/ai/blocks';
+import { AITranscriptionBlockSpec } from '@omnigraph/core/blocksuite/ai/blocks/ai-chat-block/ai-transcription-block';
+import { edgelessToolbarAIEntryConfig } from '@omnigraph/core/blocksuite/ai/entries/edgeless';
+import { imageToolbarAIEntryConfig } from '@omnigraph/core/blocksuite/ai/entries/image-toolbar/setup-image-toolbar';
+import { AICodeBlockWatcher } from '@omnigraph/core/blocksuite/ai/extensions/ai-code';
+import { getAIEdgelessRootWatcher } from '@omnigraph/core/blocksuite/ai/extensions/ai-edgeless-root';
+import { getAIPageRootWatcher } from '@omnigraph/core/blocksuite/ai/extensions/ai-page-root';
+import { AiSlashMenuConfigExtension } from '@omnigraph/core/blocksuite/ai/extensions/ai-slash-menu';
+import { CopilotTool } from '@omnigraph/core/blocksuite/ai/tool/copilot-tool';
+import { aiPanelWidget } from '@omnigraph/core/blocksuite/ai/widgets/ai-panel/ai-panel';
+import { edgelessCopilotWidget } from '@omnigraph/core/blocksuite/ai/widgets/edgeless-copilot';
 import {
   type ViewExtensionContext,
   ViewExtensionProvider,
 } from '@blocksuite/affine/ext-loader';
 import { ToolbarModuleExtension } from '@blocksuite/affine/shared/services';
 import { BlockFlavourIdentifier } from '@blocksuite/affine/std';
-import { FrameworkProvider } from '@toeverything/infra';
+import { FrameworkProvider } from '@omnigraph/infra';
 import { z } from 'zod';
 
 import {

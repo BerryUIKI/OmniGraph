@@ -1,7 +1,7 @@
-import type { AIToolsConfigService } from '@affine/core/modules/ai-button';
-import type { PeekViewService } from '@affine/core/modules/peek-view';
-import type { AppThemeService } from '@affine/core/modules/theme';
-import type { CopilotChatHistoryFragment } from '@affine/graphql';
+import type { AIToolsConfigService } from '@omnigraph/core/modules/ai-button';
+import type { PeekViewService } from '@omnigraph/core/modules/peek-view';
+import type { AppThemeService } from '@omnigraph/core/modules/theme';
+import type { CopilotChatHistoryFragment } from '@omnigraph/graphql';
 import { WithDisposable } from '@blocksuite/affine/global/lit';
 import {
   DocModeProvider,

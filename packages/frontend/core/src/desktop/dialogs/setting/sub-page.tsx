@@ -1,8 +1,8 @@
-import { Button, Scrollable } from '@affine/component';
-import { FeatureFlagService } from '@affine/core/modules/feature-flag';
-import { type Island } from '@affine/core/utils/island';
+import { Button, Scrollable } from '@omnigraph/component';
+import { FeatureFlagService } from '@omnigraph/core/modules/feature-flag';
+import { type Island } from '@omnigraph/core/utils/island';
 import { ArrowLeftBigIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { eases, waapi } from 'animejs';
 import clsx from 'clsx';
 import {

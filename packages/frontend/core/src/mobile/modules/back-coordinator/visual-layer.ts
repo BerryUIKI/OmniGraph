@@ -1,4 +1,4 @@
-import { useService } from '@toeverything/infra';
+import { useService } from '@omnigraph/infra';
 import { useEffect, useMemo } from 'react';
 
 import { MobileBackCoordinator } from './back-coordinator';

@@ -2,7 +2,7 @@ import {
   createSignalFromObservable,
   type Signal,
 } from '@blocksuite/affine/shared/utils';
-import { LiveData, Service } from '@toeverything/infra';
+import { LiveData, Service } from '@omnigraph/infra';
 import { map } from 'rxjs';
 
 import type { GlobalStateService } from '../../storage';

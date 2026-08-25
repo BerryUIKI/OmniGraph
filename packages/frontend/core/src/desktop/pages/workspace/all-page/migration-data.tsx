@@ -1,8 +1,8 @@
-import { Button } from '@affine/component';
-import { DocCreatedByUpdatedBySyncService } from '@affine/core/modules/cloud';
-import { UserFriendlyError } from '@affine/error';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+import { Button } from '@omnigraph/component';
+import { DocCreatedByUpdatedBySyncService } from '@omnigraph/core/modules/cloud';
+import { UserFriendlyError } from '@omnigraph/error';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useTheme } from 'next-themes';
 import { useCallback, useMemo } from 'react';
 

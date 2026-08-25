@@ -1,10 +1,10 @@
-import { Button, type ButtonProps, Skeleton } from '@affine/component';
-import { generateSubscriptionCallbackLink } from '@affine/core/components/hooks/affine/use-subscription-notify';
-import { AuthService, SubscriptionService } from '@affine/core/modules/cloud';
-import { SubscriptionPlan, SubscriptionRecurring } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
-import { useLiveData, useService } from '@toeverything/infra';
+import { Button, type ButtonProps, Skeleton } from '@omnigraph/component';
+import { generateSubscriptionCallbackLink } from '@omnigraph/core/components/hooks/affine/use-subscription-notify';
+import { AuthService, SubscriptionService } from '@omnigraph/core/modules/cloud';
+import { SubscriptionPlan, SubscriptionRecurring } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useMemo } from 'react';
 
 import { CheckoutSlot } from '../../checkout-slot';

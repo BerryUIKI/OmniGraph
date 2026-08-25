@@ -1,6 +1,6 @@
-import { DebugLogger } from '@affine/debug';
-import { UserFriendlyError } from '@affine/error';
-import { fromPromise, Service } from '@toeverything/infra';
+import { DebugLogger } from '@omnigraph/debug';
+import { UserFriendlyError } from '@omnigraph/error';
+import { fromPromise, Service } from '@omnigraph/infra';
 
 import type { ServerService } from './server';
 

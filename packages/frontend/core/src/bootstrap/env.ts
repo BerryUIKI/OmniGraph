@@ -1,6 +1,6 @@
-import '@affine/env/constant';
+import '@omnigraph/env/constant';
 import '../types/types.d.ts';
 
-import { setupGlobal } from '@affine/env/global';
+import { setupGlobal } from '@omnigraph/env/global';
 
 setupGlobal();

@@ -1,6 +1,6 @@
 [package]
 edition = "2024"
-name    = "affine_native"
+name    = "omnigraph_native"
 publish = false
 version = "0.0.0"
 
@@ -8,11 +8,11 @@ version = "0.0.0"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-affine_common = { workspace = true, features = ["hashcash"] }
+omnigraph_common = { workspace = true, features = ["hashcash"] }
 affine_doc_loader = { workspace = true }
 affine_importer = { workspace = true }
 affine_media_capture = { path = "./media_capture" }
-affine_nbstore = { workspace = true, features = ["napi"] }
+omnigraph_nbstore = { workspace = true, features = ["napi"] }
 affine_sqlite_v1 = { path = "./sqlite_v1" }
 hex = { workspace = true }
 infer = { workspace = true }

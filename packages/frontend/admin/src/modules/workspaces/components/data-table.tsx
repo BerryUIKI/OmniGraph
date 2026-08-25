@@ -1,4 +1,4 @@
-import type { AdminWorkspaceSort } from '@affine/graphql';
+import type { AdminWorkspaceSort } from '@omnigraph/graphql';
 import type { ColumnDef, PaginationState } from '@tanstack/react-table';
 import type { Dispatch, SetStateAction } from 'react';
 

@@ -1,6 +1,6 @@
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import type { WorkspaceQuotaStateSnapshot } from '@affine/realtime';
-import { Framework } from '@toeverything/infra';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import type { WorkspaceQuotaStateSnapshot } from '@omnigraph/realtime';
+import { Framework } from '@omnigraph/infra';
 import { Subject } from 'rxjs';
 import { describe, expect, test, vi } from 'vitest';
 

@@ -4,16 +4,16 @@ import {
   MenuTrigger,
   notify,
   Tooltip,
-} from '@affine/component';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { DocGrantedUsersService } from '@affine/core/modules/permissions';
-import { ShareInfoService } from '@affine/core/modules/share-doc';
-import { UserFriendlyError } from '@affine/error';
-import { DocRole } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
+} from '@omnigraph/component';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { DocGrantedUsersService } from '@omnigraph/core/modules/permissions';
+import { ShareInfoService } from '@omnigraph/core/modules/share-doc';
+import { UserFriendlyError } from '@omnigraph/error';
+import { DocRole } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import { InformationIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import clsx from 'clsx';
 import { useCallback, useMemo } from 'react';
 

@@ -1,9 +1,9 @@
-import { FlexWrapper } from '@affine/component';
-import { ExplorerDisplayMenuButton } from '@affine/core/components/explorer/display-menu';
-import { ViewToggle } from '@affine/core/components/explorer/display-menu/view-toggle';
-import { ExplorerNavigation } from '@affine/core/components/explorer/header/navigation';
-import type { ExplorerDisplayPreference } from '@affine/core/components/explorer/types';
-import { Header } from '@affine/core/components/pure/header';
+import { FlexWrapper } from '@omnigraph/component';
+import { ExplorerDisplayMenuButton } from '@omnigraph/core/components/explorer/display-menu';
+import { ViewToggle } from '@omnigraph/core/components/explorer/display-menu/view-toggle';
+import { ExplorerNavigation } from '@omnigraph/core/components/explorer/header/navigation';
+import type { ExplorerDisplayPreference } from '@omnigraph/core/components/explorer/types';
+import { Header } from '@omnigraph/core/components/pure/header';
 
 export const CollectionDetailHeader = ({
   displayPreference,

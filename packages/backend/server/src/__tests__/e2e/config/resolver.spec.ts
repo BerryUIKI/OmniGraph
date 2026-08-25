@@ -1,4 +1,4 @@
-import { serverConfigQuery, ServerFeature } from '@affine/graphql';
+import { serverConfigQuery, ServerFeature } from '@omnigraph/graphql';
 
 import { Config } from '../../../base';
 import { BackendRuntimeProvider } from '../../../core/backend-runtime';

@@ -1,9 +1,9 @@
-import { Checkbox, notify, useDndMonitor } from '@affine/component';
-import { useAppSettingHelper } from '@affine/core/components/hooks/affine/use-app-setting-helper';
-import type { AffineDNDData } from '@affine/core/types/dnd';
-import { useI18n } from '@affine/i18n';
-import track from '@affine/track';
-import { useService } from '@toeverything/infra';
+import { Checkbox, notify, useDndMonitor } from '@omnigraph/component';
+import { useAppSettingHelper } from '@omnigraph/core/components/hooks/affine/use-app-setting-helper';
+import type { AffineDNDData } from '@omnigraph/core/types/dnd';
+import { useI18n } from '@omnigraph/i18n';
+import track from '@omnigraph/track';
+import { useService } from '@omnigraph/infra';
 import clsx from 'clsx';
 import { useSetAtom } from 'jotai';
 import { nanoid } from 'nanoid';

@@ -1,11 +1,11 @@
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
 import {
   SubscriptionService,
   UserQuotaService,
-} from '@affine/core/modules/cloud';
-import { UrlService } from '@affine/core/modules/url';
-import type { CreateCheckoutSessionInput } from '@affine/graphql';
-import { useService } from '@toeverything/infra';
+} from '@omnigraph/core/modules/cloud';
+import { UrlService } from '@omnigraph/core/modules/url';
+import type { CreateCheckoutSessionInput } from '@omnigraph/graphql';
+import { useService } from '@omnigraph/infra';
 import { nanoid } from 'nanoid';
 import {
   type PropsWithChildren,

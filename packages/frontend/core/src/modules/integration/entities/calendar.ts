@@ -3,8 +3,8 @@ import type {
   CalendarEventsQuery,
   WorkspaceCalendarItemInput,
   WorkspaceCalendarsQuery,
-} from '@affine/graphql';
-import { Entity, LiveData } from '@toeverything/infra';
+} from '@omnigraph/graphql';
+import { Entity, LiveData } from '@omnigraph/infra';
 import dayjs, { type Dayjs } from 'dayjs';
 
 import type { CalendarStore } from '../store/calendar';

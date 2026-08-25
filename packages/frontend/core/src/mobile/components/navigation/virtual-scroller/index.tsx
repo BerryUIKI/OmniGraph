@@ -1,16 +1,16 @@
-import { MenuItem, SafeArea, usePromptModal } from '@affine/component';
-import { usePageHelper } from '@affine/core/blocksuite/block-suite-page-list/utils';
-import { NavigationPanelTreeRoot } from '@affine/core/desktop/components/navigation-panel';
-import { CollectionService } from '@affine/core/modules/collection';
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
-import { FavoriteService } from '@affine/core/modules/favorite';
-import { NavigationPanelService } from '@affine/core/modules/navigation-panel';
-import { OrganizeService } from '@affine/core/modules/organize';
-import { TagService } from '@affine/core/modules/tag';
-import { WorkbenchService } from '@affine/core/modules/workbench';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
+import { MenuItem, SafeArea, usePromptModal } from '@omnigraph/component';
+import { usePageHelper } from '@omnigraph/core/blocksuite/block-suite-page-list/utils';
+import { NavigationPanelTreeRoot } from '@omnigraph/core/desktop/components/navigation-panel';
+import { CollectionService } from '@omnigraph/core/modules/collection';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
+import { FavoriteService } from '@omnigraph/core/modules/favorite';
+import { NavigationPanelService } from '@omnigraph/core/modules/navigation-panel';
+import { OrganizeService } from '@omnigraph/core/modules/organize';
+import { TagService } from '@omnigraph/core/modules/tag';
+import { WorkbenchService } from '@omnigraph/core/modules/workbench';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import {
   AddCollectionIcon,
   AddOrganizeIcon,
@@ -21,7 +21,7 @@ import {
   ToggleRightIcon,
   ViewLayersIcon,
 } from '@blocksuite/icons/rc';
-import { useLiveData, useService, useServices } from '@toeverything/infra';
+import { useLiveData, useService, useServices } from '@omnigraph/infra';
 import {
   forwardRef,
   type HTMLAttributes,

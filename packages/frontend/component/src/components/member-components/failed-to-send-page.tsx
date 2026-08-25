@@ -1,9 +1,9 @@
 import {
   AuthPageContainer,
   type User,
-} from '@affine/component/auth-components';
-import type { GetInviteInfoQuery } from '@affine/graphql';
-import { Trans, useI18n } from '@affine/i18n';
+} from '@omnigraph/component/auth-components';
+import type { GetInviteInfoQuery } from '@omnigraph/graphql';
+import { Trans, useI18n } from '@omnigraph/i18n';
 
 import { Avatar } from '../../ui/avatar';
 import * as styles from './styles.css';

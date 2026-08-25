@@ -1,9 +1,9 @@
-import type { DocRole, PublicDocMode } from '@affine/graphql';
+import type { DocRole, PublicDocMode } from '@omnigraph/graphql';
 import type {
   DocShareStateSnapshot,
   RealtimeTopicEventOf,
-} from '@affine/realtime';
-import { Entity, LiveData } from '@toeverything/infra';
+} from '@omnigraph/realtime';
+import { Entity, LiveData } from '@omnigraph/infra';
 
 import { RealtimeLiveQuery } from '../../cloud/realtime/live-query';
 import type { DocService } from '../../doc';

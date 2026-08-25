@@ -1,3 +1,3 @@
-# @affine/debug
+# @omnigraph/debug
 
 A common debug interface for packages in this repository.

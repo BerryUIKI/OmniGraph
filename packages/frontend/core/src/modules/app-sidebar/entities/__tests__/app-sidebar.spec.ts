@@ -1,4 +1,4 @@
-import { Framework, MemoryMemento } from '@toeverything/infra';
+import { Framework, MemoryMemento } from '@omnigraph/infra';
 import { beforeEach, describe, expect, test } from 'vitest';
 
 import { AppSidebarState } from '../../providers/storage';

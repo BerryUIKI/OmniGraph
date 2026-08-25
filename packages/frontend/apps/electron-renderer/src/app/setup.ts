@@ -1,12 +1,12 @@
-import '@affine/core/bootstrap/electron';
-import '@affine/core/bootstrap/cleanup';
-import '@affine/component/theme';
+import '@omnigraph/core/bootstrap/electron';
+import '@omnigraph/core/bootstrap/cleanup';
+import '@omnigraph/component/theme';
 import './global.css';
 import './native-import';
 
-import { apis } from '@affine/electron-api';
-import { bindNativeDBApis } from '@affine/nbstore/sqlite';
-import { bindNativeDBV1Apis } from '@affine/nbstore/sqlite/v1';
+import { apis } from '@omnigraph/electron-api';
+import { bindNativeDBApis } from '@omnigraph/nbstore/sqlite';
+import { bindNativeDBV1Apis } from '@omnigraph/nbstore/sqlite/v1';
 
 // oxlint-disable-next-line no-non-null-assertion
 bindNativeDBApis(apis!.nbstore);

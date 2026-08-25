@@ -1,8 +1,8 @@
 import {
   useMutateQueryResource,
   useMutation,
-} from '@affine/admin/use-mutation';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
+} from '@omnigraph/admin/use-mutation';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
 import {
   createChangePasswordUrlMutation,
   createUserMutation,
@@ -15,7 +15,7 @@ import {
   listUsersQuery,
   updateAccountFeaturesMutation,
   updateAccountMutation,
-} from '@affine/graphql';
+} from '@omnigraph/graphql';
 import { useCallback, useMemo, useState } from 'react';
 import { toast } from 'sonner';
 

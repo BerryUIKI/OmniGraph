@@ -1,6 +1,6 @@
-import { Button } from '@affine/admin/components/ui/button';
-import { Input } from '@affine/admin/components/ui/input';
-import { AdminWorkspaceSort } from '@affine/graphql';
+import { Button } from '@omnigraph/admin/components/ui/button';
+import { Input } from '@omnigraph/admin/components/ui/input';
+import { AdminWorkspaceSort } from '@omnigraph/graphql';
 import type { Table } from '@tanstack/react-table';
 import {
   type ChangeEvent,

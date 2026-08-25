@@ -1,8 +1,8 @@
-import { ServersService } from '@affine/core/modules/cloud';
-import { FeatureFlagService } from '@affine/core/modules/feature-flag';
-import { GlobalContextService } from '@affine/core/modules/global-context';
-import { WorkspacesService } from '@affine/core/modules/workspace';
-import type { FrameworkProvider } from '@toeverything/infra';
+import { ServersService } from '@omnigraph/core/modules/cloud';
+import { FeatureFlagService } from '@omnigraph/core/modules/feature-flag';
+import { GlobalContextService } from '@omnigraph/core/modules/global-context';
+import { WorkspacesService } from '@omnigraph/core/modules/workspace';
+import type { FrameworkProvider } from '@omnigraph/infra';
 
 export function getCurrentWorkspace(frameworkProvider: FrameworkProvider) {
   const currentWorkspaceId = frameworkProvider

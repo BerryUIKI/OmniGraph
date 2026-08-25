@@ -1,10 +1,10 @@
-import { notify } from '@affine/component';
+import { notify } from '@omnigraph/component';
 import {
   AuthService,
   type DeviceAuthSession,
-} from '@affine/core/modules/cloud';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/core/modules/cloud';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useEffect, useRef, useState } from 'react';
 
 import { SettingGroup } from '../group';

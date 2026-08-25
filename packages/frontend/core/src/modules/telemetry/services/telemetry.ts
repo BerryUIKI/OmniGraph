@@ -1,8 +1,8 @@
-import { shallowEqual } from '@affine/component';
-import { DebugLogger } from '@affine/debug';
-import { ServerDeploymentType } from '@affine/graphql';
-import { flushTelemetry, setTelemetryContext, tracker } from '@affine/track';
-import { LiveData, OnEvent, Service } from '@toeverything/infra';
+import { shallowEqual } from '@omnigraph/component';
+import { DebugLogger } from '@omnigraph/debug';
+import { ServerDeploymentType } from '@omnigraph/graphql';
+import { flushTelemetry, setTelemetryContext, tracker } from '@omnigraph/track';
+import { LiveData, OnEvent, Service } from '@omnigraph/infra';
 
 import type { AuthAccountInfo, Server, ServersService } from '../../cloud';
 import { getOfficialTelemetryEndpoint } from '../../cloud/constant';

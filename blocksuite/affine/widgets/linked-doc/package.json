@@ -7,7 +7,7 @@
   },
   "sideEffects": false,
   "keywords": [],
-  "author": "toeverything",
+  "author": "BerryUIKI",
   "license": "MIT",
   "dependencies": {
     "@blocksuite/affine-components": "workspace:*",
@@ -21,7 +21,7 @@
     "@blocksuite/std": "workspace:*",
     "@blocksuite/store": "workspace:*",
     "@preact/signals-core": "^1.8.0",
-    "@toeverything/theme": "^1.1.23",
+    "@omnigraph/theme": "^1.1.23",
     "@types/lodash-es": "^4.17.12",
     "fflate": "^0.8.2",
     "js-yaml": "^5.0.0",

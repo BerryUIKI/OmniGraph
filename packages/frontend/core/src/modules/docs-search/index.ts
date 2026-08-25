@@ -3,7 +3,7 @@ export {
   type IndexedDocReference,
 } from './services/docs-search';
 
-import { type Framework } from '@toeverything/infra';
+import { type Framework } from '@omnigraph/infra';
 
 import { DocsService } from '../doc';
 import { WorkspaceScope, WorkspaceService } from '../workspace';

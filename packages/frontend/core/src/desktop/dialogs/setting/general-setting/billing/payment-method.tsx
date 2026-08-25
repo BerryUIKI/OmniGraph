@@ -1,18 +1,18 @@
-import { notify } from '@affine/component';
-import { SettingRow } from '@affine/component/setting-components';
+import { notify } from '@omnigraph/component';
+import { SettingRow } from '@omnigraph/component/setting-components';
 import {
   Button,
   type ButtonProps,
   IconButton,
-} from '@affine/component/ui/button';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { SubscriptionService } from '@affine/core/modules/cloud';
-import { UrlService } from '@affine/core/modules/url';
-import { UserFriendlyError } from '@affine/error';
-import { createCustomerPortalMutation } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
+} from '@omnigraph/component/ui/button';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { SubscriptionService } from '@omnigraph/core/modules/cloud';
+import { UrlService } from '@omnigraph/core/modules/url';
+import { UserFriendlyError } from '@omnigraph/error';
+import { createCustomerPortalMutation } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
 import { ArrowRightSmallIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useEffect, useState } from 'react';
 
 import { useMutation } from '../../../../../components/hooks/use-mutation';

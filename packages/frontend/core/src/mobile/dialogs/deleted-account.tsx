@@ -1,13 +1,13 @@
-import { ConfirmModal } from '@affine/component';
+import { ConfirmModal } from '@omnigraph/component';
 import {
   RouteLogic,
   useNavigateHelper,
-} from '@affine/core/components/hooks/use-navigate-helper';
+} from '@omnigraph/core/components/hooks/use-navigate-helper';
 import type {
   DialogComponentProps,
   GLOBAL_DIALOG_SCHEMA,
-} from '@affine/core/modules/dialogs';
-import { useI18n } from '@affine/i18n';
+} from '@omnigraph/core/modules/dialogs';
+import { useI18n } from '@omnigraph/i18n';
 import { useCallback } from 'react';
 
 export const DeletedAccountDialog = ({

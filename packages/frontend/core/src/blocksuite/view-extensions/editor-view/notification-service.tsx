@@ -7,7 +7,7 @@ import {
   type ToastOptions,
   toReactNode,
   type useConfirmModal,
-} from '@affine/component';
+} from '@omnigraph/component';
 import {
   NotificationExtension,
   type NotificationService,

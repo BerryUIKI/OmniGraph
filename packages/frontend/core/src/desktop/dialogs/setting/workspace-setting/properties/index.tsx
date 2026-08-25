@@ -1,13 +1,13 @@
-import { Button, Menu } from '@affine/component';
-import { SettingHeader } from '@affine/component/setting-components';
-import { useWorkspaceInfo } from '@affine/core/components/hooks/use-workspace-info';
-import { WorkspacePropertyManager } from '@affine/core/components/properties/manager';
-import { CreatePropertyMenuItems } from '@affine/core/components/properties/menu/create-doc-property';
-import type { DocCustomPropertyInfo } from '@affine/core/modules/db';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { Trans, useI18n } from '@affine/i18n';
-import track from '@affine/track';
-import { FrameworkScope, useService } from '@toeverything/infra';
+import { Button, Menu } from '@omnigraph/component';
+import { SettingHeader } from '@omnigraph/component/setting-components';
+import { useWorkspaceInfo } from '@omnigraph/core/components/hooks/use-workspace-info';
+import { WorkspacePropertyManager } from '@omnigraph/core/components/properties/manager';
+import { CreatePropertyMenuItems } from '@omnigraph/core/components/properties/menu/create-doc-property';
+import type { DocCustomPropertyInfo } from '@omnigraph/core/modules/db';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { Trans, useI18n } from '@omnigraph/i18n';
+import track from '@omnigraph/track';
+import { FrameworkScope, useService } from '@omnigraph/infra';
 import { useCallback } from 'react';
 
 import * as styles from './styles.css';

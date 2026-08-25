@@ -1,4 +1,4 @@
-import { indexerSearchDocsQuery } from '@affine/graphql';
+import { indexerSearchDocsQuery } from '@omnigraph/graphql';
 
 import { Config } from '../../../base';
 import { BackendRuntimeProvider } from '../../../core/backend-runtime';

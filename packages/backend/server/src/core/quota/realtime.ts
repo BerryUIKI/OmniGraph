@@ -12,11 +12,11 @@ import {
 } from '../realtime/rooms';
 import { QuotaStateService } from './state';
 
-type UserQuotaStateSnapshot = import('@affine/realtime').UserQuotaStateSnapshot;
+type UserQuotaStateSnapshot = import('@omnigraph/realtime').UserQuotaStateSnapshot;
 type WorkspaceQuotaStateSnapshot =
-  import('@affine/realtime').WorkspaceQuotaStateSnapshot;
+  import('@omnigraph/realtime').WorkspaceQuotaStateSnapshot;
 
-declare module '@affine/realtime' {
+declare module '@omnigraph/realtime' {
   interface RealtimeRequestMap {
     'user.quota-state.get': {
       input: Record<string, never>;

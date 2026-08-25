@@ -1,5 +1,5 @@
-import { track } from '@affine/track';
-import { Service } from '@toeverything/infra';
+import { track } from '@omnigraph/track';
+import { Service } from '@omnigraph/infra';
 
 import type { DocsService } from '../../doc';
 import type { WorkbenchService } from '../../workbench';

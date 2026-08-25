@@ -1,6 +1,6 @@
 import { unsafeCSSVarV2 } from '@blocksuite/affine-shared/theme';
 import { SignalWatcher, WithDisposable } from '@blocksuite/global/lit';
-import { baseTheme } from '@toeverything/theme';
+import { baseTheme } from '@omnigraph/theme';
 import {
   css,
   html,

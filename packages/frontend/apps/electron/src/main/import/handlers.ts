@@ -1,10 +1,10 @@
-import type { CreateImportSessionOptions } from '@affine/native';
+import type { CreateImportSessionOptions } from '@omnigraph/native';
 import {
   cancelImportSession,
   createImportSession,
   disposeImportSession,
   nextImportBatch,
-} from '@affine/native';
+} from '@omnigraph/native';
 
 export const importHandlers = {
   createImportSession: (

@@ -1,6 +1,6 @@
 import { cssVarV2 } from '@blocksuite/affine-shared/theme';
 import { css } from '@emotion/css';
-import { baseTheme } from '@toeverything/theme';
+import { baseTheme } from '@omnigraph/theme';
 
 export const linkCellStyle = css({
   width: '100%',

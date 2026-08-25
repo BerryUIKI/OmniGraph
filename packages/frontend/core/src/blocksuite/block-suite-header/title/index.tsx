@@ -1,11 +1,11 @@
-import type { InlineEditProps } from '@affine/component';
-import { InlineEdit } from '@affine/component';
-import { useGuard } from '@affine/core/components/guard';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { DocService, DocsService } from '@affine/core/modules/doc';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { track } from '@affine/track';
-import { useLiveData, useService } from '@toeverything/infra';
+import type { InlineEditProps } from '@omnigraph/component';
+import { InlineEdit } from '@omnigraph/component';
+import { useGuard } from '@omnigraph/core/components/guard';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { DocService, DocsService } from '@omnigraph/core/modules/doc';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { track } from '@omnigraph/track';
+import { useLiveData, useService } from '@omnigraph/infra';
 import clsx from 'clsx';
 import type { HTMLAttributes } from 'react';
 

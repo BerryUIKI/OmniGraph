@@ -1,19 +1,19 @@
-import { Button, useConfirmModal } from '@affine/component';
-import { usePageHelper } from '@affine/core/blocksuite/block-suite-page-list/utils';
-import { PageListNewPageButton } from '@affine/core/components/page-list';
+import { Button, useConfirmModal } from '@omnigraph/component';
+import { usePageHelper } from '@omnigraph/core/blocksuite/block-suite-page-list/utils';
+import { PageListNewPageButton } from '@omnigraph/core/components/page-list';
 import {
   type Collection,
   CollectionService,
-} from '@affine/core/modules/collection';
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
-import type { DocRecord } from '@affine/core/modules/doc';
-import { WorkbenchLink } from '@affine/core/modules/workbench';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { useI18n } from '@affine/i18n';
-import track from '@affine/track';
+} from '@omnigraph/core/modules/collection';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
+import type { DocRecord } from '@omnigraph/core/modules/doc';
+import { WorkbenchLink } from '@omnigraph/core/modules/workbench';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { useI18n } from '@omnigraph/i18n';
+import track from '@omnigraph/track';
 import type { DocMode } from '@blocksuite/affine/model';
 import { ViewLayersIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useServices } from '@toeverything/infra';
+import { useLiveData, useServices } from '@omnigraph/infra';
 import { useCallback } from 'react';
 
 import * as styles from './index.css';

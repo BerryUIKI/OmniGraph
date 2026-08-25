@@ -1,8 +1,8 @@
 import {
   WorkbenchLink,
   WorkbenchService,
-} from '@affine/core/modules/workbench';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/core/modules/workbench';
+import { useLiveData, useService } from '@omnigraph/infra';
 
 import * as styles from './style.css';
 

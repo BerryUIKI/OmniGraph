@@ -1,10 +1,10 @@
-import { WorkspaceServerService } from '@affine/core/modules/cloud';
-import { NbstoreService } from '@affine/core/modules/storage';
+import { WorkspaceServerService } from '@omnigraph/core/modules/cloud';
+import { NbstoreService } from '@omnigraph/core/modules/storage';
 import {
   WorkspaceScope,
   WorkspaceService,
-} from '@affine/core/modules/workspace';
-import { type Framework } from '@toeverything/infra';
+} from '@omnigraph/core/modules/workspace';
+import { type Framework } from '@omnigraph/infra';
 
 import { AdditionalAttachments } from './entities/additional-attachments';
 import { EmbeddingEnabled } from './entities/embedding-enabled';

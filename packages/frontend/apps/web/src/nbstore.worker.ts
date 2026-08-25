@@ -1,14 +1,14 @@
-import '@affine/core/bootstrap/browser';
+import '@omnigraph/core/bootstrap/browser';
 
-import { broadcastChannelStorages } from '@affine/nbstore/broadcast-channel';
-import { cloudStorages } from '@affine/nbstore/cloud';
-import { idbStorages } from '@affine/nbstore/idb';
-import { idbV1Storages } from '@affine/nbstore/idb/v1';
+import { broadcastChannelStorages } from '@omnigraph/nbstore/broadcast-channel';
+import { cloudStorages } from '@omnigraph/nbstore/cloud';
+import { idbStorages } from '@omnigraph/nbstore/idb';
+import { idbV1Storages } from '@omnigraph/nbstore/idb/v1';
 import {
   StoreManagerConsumer,
   type WorkerManagerOps,
-} from '@affine/nbstore/worker/consumer';
-import { type MessageCommunicapable, OpConsumer } from '@toeverything/infra/op';
+} from '@omnigraph/nbstore/worker/consumer';
+import { type MessageCommunicapable, OpConsumer } from '@omnigraph/infra/op';
 
 const consumer = new StoreManagerConsumer([
   ...idbStorages,

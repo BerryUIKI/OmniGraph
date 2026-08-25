@@ -1,12 +1,12 @@
-import { usePageHelper } from '@affine/core/blocksuite/block-suite-page-list/utils';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { DocsService } from '@affine/core/modules/doc';
-import { TemplateDocService } from '@affine/core/modules/template-doc';
-import { WorkbenchService } from '@affine/core/modules/workbench';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import track from '@affine/track';
+import { usePageHelper } from '@omnigraph/core/blocksuite/block-suite-page-list/utils';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { DocsService } from '@omnigraph/core/modules/doc';
+import { TemplateDocService } from '@omnigraph/core/modules/template-doc';
+import { WorkbenchService } from '@omnigraph/core/modules/workbench';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import track from '@omnigraph/track';
 import { EditIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 
 import { TabItem } from './tab-item';
 import type { AppTabCustomFCProps } from './type';

@@ -1,5 +1,5 @@
 import { unsafeCSSVar, unsafeCSSVarV2 } from '@blocksuite/affine-shared/theme';
-import { baseTheme } from '@toeverything/theme';
+import { baseTheme } from '@omnigraph/theme';
 import { css, unsafeCSS } from 'lit';
 
 export const styles = css`

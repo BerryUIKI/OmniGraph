@@ -1,10 +1,10 @@
-import { AuthService, PublicUserService } from '@affine/core/modules/cloud';
-import { MemberSearchService } from '@affine/core/modules/permissions';
+import { AuthService, PublicUserService } from '@omnigraph/core/modules/cloud';
+import { MemberSearchService } from '@omnigraph/core/modules/permissions';
 import {
   type ViewExtensionContext,
   ViewExtensionProvider,
 } from '@blocksuite/affine/ext-loader';
-import { FrameworkProvider } from '@toeverything/infra';
+import { FrameworkProvider } from '@omnigraph/infra';
 import { z } from 'zod';
 
 import { patchUserExtensions } from './user';

@@ -1,5 +1,5 @@
-import { DebugLogger } from '@affine/debug';
-import { Entity, LiveData } from '@toeverything/infra';
+import { DebugLogger } from '@omnigraph/debug';
+import { Entity, LiveData } from '@omnigraph/infra';
 import {
   debounceTime,
   distinctUntilChanged,

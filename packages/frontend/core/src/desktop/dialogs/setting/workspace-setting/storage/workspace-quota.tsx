@@ -1,9 +1,9 @@
-import { ErrorMessage, Skeleton } from '@affine/component';
-import { SettingRow } from '@affine/component/setting-components';
-import { WorkspaceQuotaService } from '@affine/core/modules/quota';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
-import { cssVarV2 } from '@toeverything/theme/v2';
+import { ErrorMessage, Skeleton } from '@omnigraph/component';
+import { SettingRow } from '@omnigraph/component/setting-components';
+import { WorkspaceQuotaService } from '@omnigraph/core/modules/quota';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
+import { cssVarV2 } from '@omnigraph/theme/v2';
 import { useEffect } from 'react';
 
 import * as styles from './style.css';

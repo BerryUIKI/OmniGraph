@@ -1,5 +1,5 @@
-import { generateLicenseKeyMutation } from '@affine/graphql';
-import { Store } from '@toeverything/infra';
+import { generateLicenseKeyMutation } from '@omnigraph/graphql';
+import { Store } from '@omnigraph/infra';
 
 import type { GraphQLService } from '../services/graphql';
 

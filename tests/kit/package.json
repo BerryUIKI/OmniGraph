@@ -1,5 +1,5 @@
 {
-  "name": "@affine-test/kit",
+  "name": "@omnigraph-test/kit",
   "private": true,
   "type": "module",
   "version": "0.27.0",
@@ -11,11 +11,11 @@
     "./bs/*": "./src/bs/*.ts"
   },
   "devDependencies": {
-    "@affine-tools/utils": "workspace:*",
+    "@omnigraph-tools/utils": "workspace:*",
     "@blocksuite/affine": "workspace:*",
     "@node-rs/argon2": "^2.0.2",
     "@playwright/test": "=1.58.2",
-    "@toeverything/infra": "workspace:*",
+    "@omnigraph/infra": "workspace:*",
     "express": "^5.1.0",
     "http-proxy-middleware": "^3.0.5"
   },

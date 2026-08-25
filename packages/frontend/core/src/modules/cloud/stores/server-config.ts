@@ -1,4 +1,4 @@
-import { UserFriendlyError } from '@affine/error';
+import { UserFriendlyError } from '@omnigraph/error';
 import {
   gqlFetcherFactory,
   type OauthProvidersQuery,
@@ -6,8 +6,8 @@ import {
   type ServerConfigQuery,
   serverConfigQuery,
   ServerFeature,
-} from '@affine/graphql';
-import { Store } from '@toeverything/infra';
+} from '@omnigraph/graphql';
+import { Store } from '@omnigraph/infra';
 import semver from 'semver';
 
 export type ServerConfigType = ServerConfigQuery['serverConfig'] &

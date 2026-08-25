@@ -2,14 +2,14 @@ import {
   SettingHeader,
   SettingRow,
   SettingWrapper,
-} from '@affine/component/setting-components';
-import { useWorkspaceInfo } from '@affine/core/components/hooks/use-workspace-info';
-import { WorkspaceServerService } from '@affine/core/modules/cloud';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { UNTITLED_WORKSPACE_NAME } from '@affine/env/constant';
-import { useI18n } from '@affine/i18n';
+} from '@omnigraph/component/setting-components';
+import { useWorkspaceInfo } from '@omnigraph/core/components/hooks/use-workspace-info';
+import { WorkspaceServerService } from '@omnigraph/core/modules/cloud';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { UNTITLED_WORKSPACE_NAME } from '@omnigraph/env/constant';
+import { useI18n } from '@omnigraph/i18n';
 import { ArrowRightSmallIcon } from '@blocksuite/icons/rc';
-import { FrameworkScope, useService } from '@toeverything/infra';
+import { FrameworkScope, useService } from '@omnigraph/infra';
 import { useCallback } from 'react';
 
 import { DeleteLeaveWorkspace } from './delete-leave-workspace';

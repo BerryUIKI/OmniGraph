@@ -1,5 +1,5 @@
-import { cssVar } from '@toeverything/theme';
-import { cssVarV2 } from '@toeverything/theme/v2';
+import { cssVar } from '@omnigraph/theme';
+import { cssVarV2 } from '@omnigraph/theme/v2';
 import { style } from '@vanilla-extract/css';
 
 export const workspaceServer = style({

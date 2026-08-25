@@ -1,9 +1,9 @@
-import { Button, Loading } from '@affine/component';
-import { UrlService } from '@affine/core/modules/url';
-import { UserFriendlyError } from '@affine/error';
-import { SubscriptionPlan, SubscriptionRecurring } from '@affine/graphql';
-import { track } from '@affine/track';
-import { effect, fromPromise, useServices } from '@toeverything/infra';
+import { Button, Loading } from '@omnigraph/component';
+import { UrlService } from '@omnigraph/core/modules/url';
+import { UserFriendlyError } from '@omnigraph/error';
+import { SubscriptionPlan, SubscriptionRecurring } from '@omnigraph/graphql';
+import { track } from '@omnigraph/track';
+import { effect, fromPromise, useServices } from '@omnigraph/infra';
 import { nanoid } from 'nanoid';
 import { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';

@@ -1,6 +1,6 @@
-import { MobileBackCoordinator } from '@affine/core/mobile/modules/back-coordinator';
+import { MobileBackCoordinator } from '@omnigraph/core/mobile/modules/back-coordinator';
 import { onMenuOpen } from '@blocksuite/affine/components/context-menu';
-import { useService } from '@toeverything/infra';
+import { useService } from '@omnigraph/infra';
 import { type PropsWithChildren, useEffect } from 'react';
 
 export const BlocksuiteMenuConfigProvider = ({

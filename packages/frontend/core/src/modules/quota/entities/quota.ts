@@ -1,10 +1,10 @@
-import { DebugLogger } from '@affine/debug';
+import { DebugLogger } from '@omnigraph/debug';
 import type {
   RealtimeTopicEventOf,
   WorkspaceQuotaStateSnapshot,
-} from '@affine/realtime';
-import { Entity, LiveData } from '@toeverything/infra';
-import { cssVarV2 } from '@toeverything/theme/v2';
+} from '@omnigraph/realtime';
+import { Entity, LiveData } from '@omnigraph/infra';
+import { cssVarV2 } from '@omnigraph/theme/v2';
 import bytes from 'bytes';
 
 import { RealtimeLiveQuery } from '../../cloud/realtime/live-query';

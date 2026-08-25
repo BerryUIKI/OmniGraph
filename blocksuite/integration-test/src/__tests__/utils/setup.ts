@@ -1,5 +1,5 @@
-import '@toeverything/theme/style.css';
-import '@toeverything/theme/fonts.css';
+import '@omnigraph/theme/style.css';
+import '@omnigraph/theme/fonts.css';
 
 import type { DocMode } from '@blocksuite/affine/model';
 import { AffineSchemas } from '@blocksuite/affine/schemas';

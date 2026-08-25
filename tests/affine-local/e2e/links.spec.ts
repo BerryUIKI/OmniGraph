@@ -1,10 +1,10 @@
-import { toolbarButtons } from '@affine-test/kit/bs/linked-toolbar';
-import { waitNextFrame } from '@affine-test/kit/bs/misc';
-import { test } from '@affine-test/kit/playwright';
+import { toolbarButtons } from '@omnigraph-test/kit/bs/linked-toolbar';
+import { waitNextFrame } from '@omnigraph-test/kit/bs/misc';
+import { test } from '@omnigraph-test/kit/playwright';
 import {
   clickEdgelessModeButton,
   locateToolbar,
-} from '@affine-test/kit/utils/editor';
+} from '@omnigraph-test/kit/utils/editor';
 import {
   pasteByKeyboard,
   pressArrowUp,
@@ -12,8 +12,8 @@ import {
   pressEnter,
   selectAllByKeyboard,
   writeTextToClipboard,
-} from '@affine-test/kit/utils/keyboard';
-import { coreUrl, openHomePage } from '@affine-test/kit/utils/load-page';
+} from '@omnigraph-test/kit/utils/keyboard';
+import { coreUrl, openHomePage } from '@omnigraph-test/kit/utils/load-page';
 import {
   clickNewPageButton,
   createLinkedPage,
@@ -21,12 +21,12 @@ import {
   getBlockSuiteEditorTitle,
   type,
   waitForEmptyEditor,
-} from '@affine-test/kit/utils/page-logic';
+} from '@omnigraph-test/kit/utils/page-logic';
 import {
   confirmExperimentalPrompt,
   openEditorSetting,
   openExperimentalFeaturesPanel,
-} from '@affine-test/kit/utils/setting';
+} from '@omnigraph-test/kit/utils/setting';
 import { expect, type Locator, type Page } from '@playwright/test';
 
 test.beforeEach(async ({ page }) => {

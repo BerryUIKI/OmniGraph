@@ -4,20 +4,20 @@ import {
   MenuSeparator,
   toast,
   useConfirmModal,
-} from '@affine/component';
-import { usePageHelper } from '@affine/core/blocksuite/block-suite-page-list/utils';
-import { Guard } from '@affine/core/components/guard';
-import { useAppSettingHelper } from '@affine/core/components/hooks/affine/use-app-setting-helper';
-import { useBlockSuiteMetaHelper } from '@affine/core/components/hooks/affine/use-block-suite-meta-helper';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { IsFavoriteIcon } from '@affine/core/components/pure/icons';
-import { DocsService } from '@affine/core/modules/doc';
-import { CompatibleFavoriteItemsAdapter } from '@affine/core/modules/favorite';
-import { GuardService } from '@affine/core/modules/permissions';
-import { WorkbenchService } from '@affine/core/modules/workbench';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
+} from '@omnigraph/component';
+import { usePageHelper } from '@omnigraph/core/blocksuite/block-suite-page-list/utils';
+import { Guard } from '@omnigraph/core/components/guard';
+import { useAppSettingHelper } from '@omnigraph/core/components/hooks/affine/use-app-setting-helper';
+import { useBlockSuiteMetaHelper } from '@omnigraph/core/components/hooks/affine/use-block-suite-meta-helper';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { IsFavoriteIcon } from '@omnigraph/core/components/pure/icons';
+import { DocsService } from '@omnigraph/core/modules/doc';
+import { CompatibleFavoriteItemsAdapter } from '@omnigraph/core/modules/favorite';
+import { GuardService } from '@omnigraph/core/modules/permissions';
+import { WorkbenchService } from '@omnigraph/core/modules/workbench';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import {
   DeleteIcon,
   DuplicateIcon,
@@ -27,7 +27,7 @@ import {
   PlusIcon,
   SplitViewIcon,
 } from '@blocksuite/icons/rc';
-import { useLiveData, useServices } from '@toeverything/infra';
+import { useLiveData, useServices } from '@omnigraph/infra';
 import { useCallback, useMemo, useState } from 'react';
 
 import type { NodeOperation } from '../../tree/types';

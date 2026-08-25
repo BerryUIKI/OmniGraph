@@ -1,11 +1,11 @@
-import { usePageHelper } from '@affine/core/blocksuite/block-suite-page-list/utils';
-import { NavigationPanelTreeRoot } from '@affine/core/desktop/components/navigation-panel';
-import type { FavoriteSupportTypeUnion } from '@affine/core/modules/favorite';
-import { FavoriteService } from '@affine/core/modules/favorite';
-import { NavigationPanelService } from '@affine/core/modules/navigation-panel';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useServices } from '@toeverything/infra';
+import { usePageHelper } from '@omnigraph/core/blocksuite/block-suite-page-list/utils';
+import { NavigationPanelTreeRoot } from '@omnigraph/core/desktop/components/navigation-panel';
+import type { FavoriteSupportTypeUnion } from '@omnigraph/core/modules/favorite';
+import { FavoriteService } from '@omnigraph/core/modules/favorite';
+import { NavigationPanelService } from '@omnigraph/core/modules/navigation-panel';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useServices } from '@omnigraph/infra';
 import { useCallback, useMemo } from 'react';
 
 import { AddItemPlaceholder } from '../../layouts/add-item-placeholder';

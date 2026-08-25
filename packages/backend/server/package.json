@@ -1,11 +1,11 @@
 {
-  "name": "@affine/server",
+  "name": "@omnigraph/server",
   "private": true,
   "version": "0.27.0",
   "description": "Affine Node.js server",
   "type": "module",
   "scripts": {
-    "build": "affine bundle -p @affine/server",
+    "build": "affine bundle -p @omnigraph/server",
     "dev": "nodemon ./src/index.ts",
     "dev:mail": "email dev -d src/mails",
     "test": "vitest run",
@@ -23,8 +23,8 @@
     "postinstall": "prisma generate"
   },
   "dependencies": {
-    "@affine/s3-compat": "workspace:*",
-    "@affine/server-native": "workspace:*",
+    "@omnigraph/s3-compat": "workspace:*",
+    "@omnigraph/server-native": "workspace:*",
     "@apollo/server": "^5.5.1",
     "@as-integrations/express5": "^1.1.2",
     "@google-cloud/opentelemetry-cloud-trace-exporter": "^3.0.0",
@@ -120,10 +120,10 @@
     "zod-to-json-schema": "^3.20.0"
   },
   "devDependencies": {
-    "@affine-tools/cli": "workspace:*",
-    "@affine-tools/utils": "workspace:*",
-    "@affine/graphql": "workspace:*",
-    "@affine/realtime": "workspace:*",
+    "@omnigraph-tools/cli": "workspace:*",
+    "@omnigraph-tools/utils": "workspace:*",
+    "@omnigraph/graphql": "workspace:*",
+    "@omnigraph/realtime": "workspace:*",
     "@faker-js/faker": "^10.1.0",
     "@nestjs/swagger": "^11.2.7",
     "@nestjs/testing": "patch:@nestjs/testing@npm%3A11.1.18#~/.yarn/patches/@nestjs-testing-npm-11.1.18-32c0f6af12.patch",

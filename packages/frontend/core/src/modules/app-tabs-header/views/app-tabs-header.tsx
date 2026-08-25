@@ -6,18 +6,18 @@ import {
   Loading,
   useDraggable,
   useDropTarget,
-} from '@affine/component';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { useCatchEventCallback } from '@affine/core/components/hooks/use-catch-event-hook';
-import type { AffineDNDData } from '@affine/core/types/dnd';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
+} from '@omnigraph/component';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { useCatchEventCallback } from '@omnigraph/core/components/hooks/use-catch-event-hook';
+import type { AffineDNDData } from '@omnigraph/core/types/dnd';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import { CloseIcon, PlusIcon, RightSidebarIcon } from '@blocksuite/icons/rc';
 import {
   useLiveData,
   useService,
   useServiceOptional,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import { assignInlineVars } from '@vanilla-extract/dynamic';
 import clsx from 'clsx';
 import { partition } from 'lodash-es';

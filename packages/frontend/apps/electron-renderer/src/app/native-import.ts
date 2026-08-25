@@ -1,5 +1,5 @@
-import { registerNativeImportSessionHandlers } from '@affine/core/modules/import';
-import { apis } from '@affine/electron-api';
+import { registerNativeImportSessionHandlers } from '@omnigraph/core/modules/import';
+import { apis } from '@omnigraph/electron-api';
 
 const importApis = apis?.import;
 

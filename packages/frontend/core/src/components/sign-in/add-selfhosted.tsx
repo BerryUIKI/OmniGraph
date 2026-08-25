@@ -1,16 +1,16 @@
-import { Button, notify } from '@affine/component';
+import { Button, notify } from '@omnigraph/component';
 import {
   AuthContainer,
   AuthContent,
   AuthFooter,
   AuthHeader,
   AuthInput,
-} from '@affine/component/auth-components';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { ServersService } from '@affine/core/modules/cloud';
-import { UserFriendlyError } from '@affine/error';
-import { Trans, useI18n } from '@affine/i18n';
-import { useService } from '@toeverything/infra';
+} from '@omnigraph/component/auth-components';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { ServersService } from '@omnigraph/core/modules/cloud';
+import { UserFriendlyError } from '@omnigraph/error';
+import { Trans, useI18n } from '@omnigraph/i18n';
+import { useService } from '@omnigraph/infra';
 import {
   type Dispatch,
   type SetStateAction,

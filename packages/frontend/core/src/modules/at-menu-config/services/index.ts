@@ -1,12 +1,12 @@
-import { notify } from '@affine/component';
-import { UserFriendlyError } from '@affine/error';
+import { notify } from '@omnigraph/component';
+import { UserFriendlyError } from '@omnigraph/error';
 import {
   type DocMode as GraphqlDocMode,
   DocRole,
   ErrorNames,
-} from '@affine/graphql';
-import { I18n, i18nTime } from '@affine/i18n';
-import track from '@affine/track';
+} from '@omnigraph/graphql';
+import { I18n, i18nTime } from '@omnigraph/i18n';
+import track from '@omnigraph/track';
 import type { DocMode } from '@blocksuite/affine/model';
 import { DocModeProvider } from '@blocksuite/affine/shared/services';
 import type { AffineInlineEditor } from '@blocksuite/affine/shared/types';
@@ -30,8 +30,8 @@ import {
   UserIcon,
 } from '@blocksuite/icons/lit';
 import { computed, Signal } from '@preact/signals-core';
-import { Service } from '@toeverything/infra';
-import { cssVarV2 } from '@toeverything/theme/v2';
+import { Service } from '@omnigraph/infra';
+import { cssVarV2 } from '@omnigraph/theme/v2';
 import type { FuseResultMatch } from 'fuse.js';
 import Fuse from 'fuse.js';
 import { html } from 'lit';

@@ -1,10 +1,10 @@
-import { CompatibleFavoriteItemsAdapter } from '@affine/core/modules/favorite';
-import type { Tag } from '@affine/core/modules/tag';
-import { TagService } from '@affine/core/modules/tag';
-import { useI18n } from '@affine/i18n';
+import { CompatibleFavoriteItemsAdapter } from '@omnigraph/core/modules/favorite';
+import type { Tag } from '@omnigraph/core/modules/tag';
+import { TagService } from '@omnigraph/core/modules/tag';
+import { useI18n } from '@omnigraph/i18n';
 import type { DocMeta } from '@blocksuite/affine/store';
 import { FavoritedIcon, FavoriteIcon } from '@blocksuite/icons/rc';
-import { LiveData, useLiveData, useService } from '@toeverything/infra';
+import { LiveData, useLiveData, useService } from '@omnigraph/infra';
 import { type ReactNode, useMemo } from 'react';
 
 import * as styles from './group-definitions.css';

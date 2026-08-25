@@ -3,12 +3,12 @@ import {
   type MasonryGroup,
   type MasonryItem,
   useConfirmModal,
-} from '@affine/component';
-import { DocsService } from '@affine/core/modules/doc';
-import { WorkspacePropertyService } from '@affine/core/modules/workspace-property';
-import { Trans, useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
-import { cssVarV2 } from '@toeverything/theme/v2';
+} from '@omnigraph/component';
+import { DocsService } from '@omnigraph/core/modules/doc';
+import { WorkspacePropertyService } from '@omnigraph/core/modules/workspace-property';
+import { Trans, useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
+import { cssVarV2 } from '@omnigraph/theme/v2';
 import { memo, useCallback, useContext, useEffect, useMemo } from 'react';
 
 import { EmptyDocs } from '../../affine/empty';

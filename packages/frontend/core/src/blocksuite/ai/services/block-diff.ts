@@ -1,8 +1,8 @@
-import { parsePageDoc } from '@affine/reader';
+import { parsePageDoc } from '@omnigraph/reader';
 import { LifeCycleWatcher } from '@blocksuite/affine/std';
 import { Extension, type Store } from '@blocksuite/affine/store';
 import { type Container, createIdentifier } from '@blocksuite/global/di';
-import { LiveData } from '@toeverything/infra';
+import { LiveData } from '@omnigraph/infra';
 import type { Subscription } from 'rxjs';
 
 import { applyPatchToDoc } from '../utils/apply-model/apply-patch-to-doc';

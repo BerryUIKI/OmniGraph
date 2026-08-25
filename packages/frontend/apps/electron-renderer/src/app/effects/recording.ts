@@ -1,15 +1,15 @@
-import type { DocProps } from '@affine/core/blocksuite/initialization';
-import { DocsService } from '@affine/core/modules/doc';
-import { AudioAttachmentService } from '@affine/core/modules/media/services/audio-attachment';
-import { WorkbenchService } from '@affine/core/modules/workbench';
-import { DebugLogger } from '@affine/debug';
-import { apis, events } from '@affine/electron-api';
-import { i18nTime } from '@affine/i18n';
-import track from '@affine/track';
+import type { DocProps } from '@omnigraph/core/blocksuite/initialization';
+import { DocsService } from '@omnigraph/core/modules/doc';
+import { AudioAttachmentService } from '@omnigraph/core/modules/media/services/audio-attachment';
+import { WorkbenchService } from '@omnigraph/core/modules/workbench';
+import { DebugLogger } from '@omnigraph/debug';
+import { apis, events } from '@omnigraph/electron-api';
+import { i18nTime } from '@omnigraph/i18n';
+import track from '@omnigraph/track';
 import type { AttachmentBlockModel } from '@blocksuite/affine/model';
 import type { Store } from '@blocksuite/affine/store';
 import type { BlobEngine } from '@blocksuite/affine/sync';
-import type { FrameworkProvider } from '@toeverything/infra';
+import type { FrameworkProvider } from '@omnigraph/infra';
 
 import { getCurrentWorkspace, isAiEnabled } from './utils';
 

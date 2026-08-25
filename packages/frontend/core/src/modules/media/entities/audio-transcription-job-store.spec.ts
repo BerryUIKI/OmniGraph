@@ -1,8 +1,8 @@
 import {
   settleTranscriptTaskMutation,
   submitTranscriptTaskMutation,
-} from '@affine/graphql';
-import { Framework } from '@toeverything/infra';
+} from '@omnigraph/graphql';
+import { Framework } from '@omnigraph/infra';
 import { describe, expect, test, vi } from 'vitest';
 
 import { DefaultServerService } from '../../cloud/services/default-server';

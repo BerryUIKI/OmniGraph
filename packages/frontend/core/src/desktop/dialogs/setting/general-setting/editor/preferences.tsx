@@ -1,9 +1,9 @@
-import { Button } from '@affine/component';
+import { Button } from '@omnigraph/component';
 import {
   SettingRow,
   SettingWrapper,
-} from '@affine/component/setting-components';
-import { useI18n } from '@affine/i18n';
+} from '@omnigraph/component/setting-components';
+import { useI18n } from '@omnigraph/i18n';
 
 export const Preferences = () => {
   const t = useI18n();

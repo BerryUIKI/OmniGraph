@@ -1,4 +1,4 @@
-import { createEvent, Service } from '@toeverything/infra';
+import { createEvent, Service } from '@omnigraph/infra';
 
 /**
  * Event that is emitted when application is started.

@@ -1,5 +1,5 @@
 import { css } from '@emotion/css';
-import { baseTheme } from '@toeverything/theme';
+import { baseTheme } from '@omnigraph/theme';
 
 export const dateCellStyle = css({
   display: 'flex',

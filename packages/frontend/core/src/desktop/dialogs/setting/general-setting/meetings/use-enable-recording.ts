@@ -1,9 +1,9 @@
-import { useConfirmModal } from '@affine/component';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { MeetingSettingsService } from '@affine/core/modules/media/services/meeting-settings';
-import { useI18n } from '@affine/i18n';
-import track from '@affine/track';
-import { useService } from '@toeverything/infra';
+import { useConfirmModal } from '@omnigraph/component';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { MeetingSettingsService } from '@omnigraph/core/modules/media/services/meeting-settings';
+import { useI18n } from '@omnigraph/i18n';
+import track from '@omnigraph/track';
+import { useService } from '@omnigraph/infra';
 
 export const useEnableRecording = () => {
   const meetingSettingsService = useService(MeetingSettingsService);

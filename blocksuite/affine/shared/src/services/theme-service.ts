@@ -12,7 +12,7 @@ import {
   type AffineCssVariables,
   combinedDarkCssVariables,
   combinedLightCssVariables,
-} from '@toeverything/theme';
+} from '@omnigraph/theme';
 
 import { isInsideEdgelessEditor } from '../utils/dom';
 

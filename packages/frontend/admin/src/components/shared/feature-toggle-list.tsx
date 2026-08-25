@@ -1,8 +1,8 @@
-import { Checkbox } from '@affine/admin/components/ui/checkbox';
-import { Label } from '@affine/admin/components/ui/label';
-import { Separator } from '@affine/admin/components/ui/separator';
-import { Switch } from '@affine/admin/components/ui/switch';
-import type { FeatureType } from '@affine/graphql';
+import { Checkbox } from '@omnigraph/admin/components/ui/checkbox';
+import { Label } from '@omnigraph/admin/components/ui/label';
+import { Separator } from '@omnigraph/admin/components/ui/separator';
+import { Switch } from '@omnigraph/admin/components/ui/switch';
+import type { FeatureType } from '@omnigraph/graphql';
 import { useCallback } from 'react';
 
 import { cn } from '../../utils';

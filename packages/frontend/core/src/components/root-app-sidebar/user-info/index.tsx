@@ -4,14 +4,14 @@ import {
   IconButton,
   Menu,
   type MenuProps,
-} from '@affine/component';
+} from '@omnigraph/component';
 import {
   type AuthAccountInfo,
   AuthService,
   ServerService,
-} from '@affine/core/modules/cloud';
-import { GlobalDialogService } from '@affine/core/modules/dialogs';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/core/modules/cloud';
+import { GlobalDialogService } from '@omnigraph/core/modules/dialogs';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback } from 'react';
 
 import { Account } from './account';

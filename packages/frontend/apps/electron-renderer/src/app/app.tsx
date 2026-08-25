@@ -1,11 +1,11 @@
-import { AffineContext } from '@affine/core/components/context';
-import { WindowsAppControls } from '@affine/core/components/pure/header/windows-app-controls';
-import { AppContainer } from '@affine/core/desktop/components/app-container';
-import { router } from '@affine/core/desktop/router';
-import { I18nProvider } from '@affine/core/modules/i18n';
-import createEmotionCache from '@affine/core/utils/create-emotion-cache';
+import { AffineContext } from '@omnigraph/core/components/context';
+import { WindowsAppControls } from '@omnigraph/core/components/pure/header/windows-app-controls';
+import { AppContainer } from '@omnigraph/core/desktop/components/app-container';
+import { router } from '@omnigraph/core/desktop/router';
+import { I18nProvider } from '@omnigraph/core/modules/i18n';
+import createEmotionCache from '@omnigraph/core/utils/create-emotion-cache';
 import { CacheProvider } from '@emotion/react';
-import { FrameworkRoot, getCurrentStore } from '@toeverything/infra';
+import { FrameworkRoot, getCurrentStore } from '@omnigraph/infra';
 import { Suspense, useEffect } from 'react';
 import { RouterProvider } from 'react-router-dom';
 

@@ -1,5 +1,5 @@
 {
-  "name": "@affine-tools/utils",
+  "name": "@omnigraph-tools/utils",
   "version": "0.27.0",
   "type": "module",
   "private": true,

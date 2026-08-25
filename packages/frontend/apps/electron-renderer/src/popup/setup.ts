@@ -1,2 +1,2 @@
-import '@affine/core/bootstrap/electron';
-import '@affine/component/theme';
+import '@omnigraph/core/bootstrap/electron';
+import '@omnigraph/component/theme';

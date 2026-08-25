@@ -1,4 +1,4 @@
-import { toArrayBuffer } from '@affine/core/utils/array-buffer';
+import { toArrayBuffer } from '@omnigraph/core/utils/array-buffer';
 import isSvg from 'is-svg';
 
 function fastCheckIsNotSvg(buffer: Uint8Array) {

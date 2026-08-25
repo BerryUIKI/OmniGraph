@@ -1,38 +1,38 @@
-import { notify, toast } from '@affine/component';
+import { notify, toast } from '@omnigraph/component';
 import {
   pushGlobalLoadingEventAtom,
   resolveGlobalLoadingEventAtom,
-} from '@affine/component/global-loading';
+} from '@omnigraph/component/global-loading';
 import {
   AIAppEvents,
   createAIRequestService,
   setupAIProvider,
-} from '@affine/core/blocksuite/ai';
-import { useRegisterFindInPageCommands } from '@affine/core/components/hooks/affine/use-register-find-in-page-commands';
-import { useRegisterWorkspaceCommands } from '@affine/core/components/hooks/use-register-workspace-commands';
-import { OverCapacityNotification } from '@affine/core/components/over-capacity';
+} from '@omnigraph/core/blocksuite/ai';
+import { useRegisterFindInPageCommands } from '@omnigraph/core/components/hooks/affine/use-register-find-in-page-commands';
+import { useRegisterWorkspaceCommands } from '@omnigraph/core/components/hooks/use-register-workspace-commands';
+import { OverCapacityNotification } from '@omnigraph/core/components/over-capacity';
 import {
   AuthService,
   EventSourceService,
   GraphQLService,
   RealtimeService,
-} from '@affine/core/modules/cloud';
+} from '@omnigraph/core/modules/cloud';
 import {
   GlobalDialogService,
   WorkspaceDialogService,
-} from '@affine/core/modules/dialogs';
-import { DocsService } from '@affine/core/modules/doc';
-import { EditorSettingService } from '@affine/core/modules/editor-setting';
-import { useRegisterNavigationCommands } from '@affine/core/modules/navigation/view/use-register-navigation-commands';
-import { QuickSearchContainer } from '@affine/core/modules/quicksearch';
-import { NbstoreService } from '@affine/core/modules/storage';
-import { WorkbenchService } from '@affine/core/modules/workbench';
+} from '@omnigraph/core/modules/dialogs';
+import { DocsService } from '@omnigraph/core/modules/doc';
+import { EditorSettingService } from '@omnigraph/core/modules/editor-setting';
+import { useRegisterNavigationCommands } from '@omnigraph/core/modules/navigation/view/use-register-navigation-commands';
+import { QuickSearchContainer } from '@omnigraph/core/modules/quicksearch';
+import { NbstoreService } from '@omnigraph/core/modules/storage';
+import { WorkbenchService } from '@omnigraph/core/modules/workbench';
 import {
   getAFFiNEWorkspaceSchema,
   WorkspaceService,
-} from '@affine/core/modules/workspace';
-import { useI18n } from '@affine/i18n';
-import track from '@affine/track';
+} from '@omnigraph/core/modules/workspace';
+import { useI18n } from '@omnigraph/i18n';
+import track from '@omnigraph/track';
 import type { DocMode } from '@blocksuite/affine/model';
 import { ZipTransformer } from '@blocksuite/affine/widgets/linked-doc';
 import {
@@ -43,7 +43,7 @@ import {
   useLiveData,
   useService,
   useServices,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import { useSetAtom } from 'jotai';
 import { useEffect } from 'react';
 import { catchError, EMPTY, finalize, switchMap, tap, timeout } from 'rxjs';

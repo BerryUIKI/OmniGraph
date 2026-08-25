@@ -1,6 +1,6 @@
-import { Menu, Scrollable } from '@affine/component';
-import type { DocCustomPropertyInfo } from '@affine/core/modules/db';
-import { useI18n } from '@affine/i18n';
+import { Menu, Scrollable } from '@omnigraph/component';
+import type { DocCustomPropertyInfo } from '@omnigraph/core/modules/db';
+import { useI18n } from '@omnigraph/i18n';
 import { chunk } from 'lodash-es';
 
 import {

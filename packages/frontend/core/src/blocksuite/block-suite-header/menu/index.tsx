@@ -1,28 +1,28 @@
-import { notify, toast, useConfirmModal } from '@affine/component';
+import { notify, toast, useConfirmModal } from '@omnigraph/component';
 import {
   Menu,
   MenuItem,
   MenuSeparator,
   MenuSub,
-} from '@affine/component/ui/menu';
-import { PageHistoryModal } from '@affine/core/components/affine/page-history-modal';
-import { useGuard } from '@affine/core/components/guard';
-import { useBlockSuiteMetaHelper } from '@affine/core/components/hooks/affine/use-block-suite-meta-helper';
-import { useEnableCloud } from '@affine/core/components/hooks/affine/use-enable-cloud';
-import { useExportPage } from '@affine/core/components/hooks/affine/use-export-page';
-import { Export, MoveToTrash } from '@affine/core/components/page-list';
-import { IsFavoriteIcon } from '@affine/core/components/pure/icons';
-import { useDetailPageHeaderResponsive } from '@affine/core/desktop/pages/workspace/detail-page/use-header-responsive';
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
-import { EditorService } from '@affine/core/modules/editor';
-import { OpenInAppService } from '@affine/core/modules/open-in-app/services';
-import { GuardService } from '@affine/core/modules/permissions';
-import { ShareMenuContent } from '@affine/core/modules/share-menu';
-import { WorkbenchService } from '@affine/core/modules/workbench';
-import { ViewService } from '@affine/core/modules/workbench/services/view';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
+} from '@omnigraph/component/ui/menu';
+import { PageHistoryModal } from '@omnigraph/core/components/affine/page-history-modal';
+import { useGuard } from '@omnigraph/core/components/guard';
+import { useBlockSuiteMetaHelper } from '@omnigraph/core/components/hooks/affine/use-block-suite-meta-helper';
+import { useEnableCloud } from '@omnigraph/core/components/hooks/affine/use-enable-cloud';
+import { useExportPage } from '@omnigraph/core/components/hooks/affine/use-export-page';
+import { Export, MoveToTrash } from '@omnigraph/core/components/page-list';
+import { IsFavoriteIcon } from '@omnigraph/core/components/pure/icons';
+import { useDetailPageHeaderResponsive } from '@omnigraph/core/desktop/pages/workspace/detail-page/use-header-responsive';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
+import { EditorService } from '@omnigraph/core/modules/editor';
+import { OpenInAppService } from '@omnigraph/core/modules/open-in-app/services';
+import { GuardService } from '@omnigraph/core/modules/permissions';
+import { ShareMenuContent } from '@omnigraph/core/modules/share-menu';
+import { WorkbenchService } from '@omnigraph/core/modules/workbench';
+import { ViewService } from '@omnigraph/core/modules/workbench/services/view';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import type { Store } from '@blocksuite/affine/store';
 import {
   DuplicateIcon,
@@ -43,7 +43,7 @@ import {
   useLiveData,
   useService,
   useServiceOptional,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import { useCallback, useState } from 'react';
 
 import { HeaderDropDownButton } from '../../../components/pure/header-drop-down-button';

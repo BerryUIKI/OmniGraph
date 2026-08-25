@@ -1,5 +1,5 @@
-import { invoicesQuery, workspaceInvoicesQuery } from '@affine/graphql';
-import { Store } from '@toeverything/infra';
+import { invoicesQuery, workspaceInvoicesQuery } from '@omnigraph/graphql';
+import { Store } from '@omnigraph/infra';
 
 import type { GraphQLService } from '../services/graphql';
 

@@ -1,5 +1,5 @@
 {
-  "name": "@affine/web",
+  "name": "@omnigraph/web",
   "version": "0.27.0",
   "description": "AFFiNE Desktop Web application",
   "private": true,
@@ -9,13 +9,13 @@
     "dev": "affine bundle --dev"
   },
   "dependencies": {
-    "@affine/component": "workspace:*",
-    "@affine/core": "workspace:*",
-    "@affine/env": "workspace:*",
-    "@affine/nbstore": "workspace:*",
-    "@affine/track": "workspace:*",
+    "@omnigraph/component": "workspace:*",
+    "@omnigraph/core": "workspace:*",
+    "@omnigraph/env": "workspace:*",
+    "@omnigraph/nbstore": "workspace:*",
+    "@omnigraph/track": "workspace:*",
     "@emotion/react": "^11.14.0",
-    "@toeverything/infra": "workspace:*",
+    "@omnigraph/infra": "workspace:*",
     "react": "^19.2.1",
     "react-dom": "^19.2.1",
     "react-router-dom": "^6.30.4"

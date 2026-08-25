@@ -4,29 +4,29 @@ import {
   Loading,
   toast,
   Tooltip,
-} from '@affine/component';
-import { Guard } from '@affine/core/components/guard';
-import { useAppSettingHelper } from '@affine/core/components/hooks/affine/use-app-setting-helper';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
-import { DocsService } from '@affine/core/modules/doc';
-import { DocDisplayMetaService } from '@affine/core/modules/doc-display-meta';
-import { DocsSearchService } from '@affine/core/modules/docs-search';
-import { FeatureFlagService } from '@affine/core/modules/feature-flag';
-import { GlobalContextService } from '@affine/core/modules/global-context';
-import { NavigationPanelService } from '@affine/core/modules/navigation-panel';
-import { GuardService } from '@affine/core/modules/permissions';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import type { AffineDNDData } from '@affine/core/types/dnd';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
+} from '@omnigraph/component';
+import { Guard } from '@omnigraph/core/components/guard';
+import { useAppSettingHelper } from '@omnigraph/core/components/hooks/affine/use-app-setting-helper';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
+import { DocsService } from '@omnigraph/core/modules/doc';
+import { DocDisplayMetaService } from '@omnigraph/core/modules/doc-display-meta';
+import { DocsSearchService } from '@omnigraph/core/modules/docs-search';
+import { FeatureFlagService } from '@omnigraph/core/modules/feature-flag';
+import { GlobalContextService } from '@omnigraph/core/modules/global-context';
+import { NavigationPanelService } from '@omnigraph/core/modules/navigation-panel';
+import { GuardService } from '@omnigraph/core/modules/permissions';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import type { AffineDNDData } from '@omnigraph/core/types/dnd';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import {
   LiveData,
   MANUALLY_STOP,
   useLiveData,
   useService,
   useServices,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import { useCallback, useLayoutEffect, useMemo, useState } from 'react';
 import { NEVER } from 'rxjs';
 

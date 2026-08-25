@@ -1,24 +1,24 @@
-import { Button, ConfirmModal, Input, Modal, notify } from '@affine/component';
-import { SettingRow } from '@affine/component/setting-components';
-import { useEnableCloud } from '@affine/core/components/hooks/affine/use-enable-cloud';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { useMutation } from '@affine/core/components/hooks/use-mutation';
+import { Button, ConfirmModal, Input, Modal, notify } from '@omnigraph/component';
+import { SettingRow } from '@omnigraph/component/setting-components';
+import { useEnableCloud } from '@omnigraph/core/components/hooks/affine/use-enable-cloud';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { useMutation } from '@omnigraph/core/components/hooks/use-mutation';
 import {
   SelfhostLicenseService,
   WorkspaceSubscriptionService,
-} from '@affine/core/modules/cloud';
-import { WorkspacePermissionService } from '@affine/core/modules/permissions';
-import { WorkspaceQuotaService } from '@affine/core/modules/quota';
-import { UrlService } from '@affine/core/modules/url';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { UserFriendlyError } from '@affine/error';
+} from '@omnigraph/core/modules/cloud';
+import { WorkspacePermissionService } from '@omnigraph/core/modules/permissions';
+import { WorkspaceQuotaService } from '@omnigraph/core/modules/quota';
+import { UrlService } from '@omnigraph/core/modules/url';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { UserFriendlyError } from '@omnigraph/error';
 import {
   createSelfhostCustomerPortalMutation,
   SubscriptionVariant,
-} from '@affine/graphql';
-import { Trans, useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
-import { cssVarV2 } from '@toeverything/theme/v2';
+} from '@omnigraph/graphql';
+import { Trans, useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
+import { cssVarV2 } from '@omnigraph/theme/v2';
 import clsx from 'clsx';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 

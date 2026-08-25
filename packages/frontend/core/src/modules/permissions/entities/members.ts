@@ -1,9 +1,9 @@
-import type { WorkspaceMemberStatus } from '@affine/graphql';
+import type { WorkspaceMemberStatus } from '@omnigraph/graphql';
 import type {
   RealtimeTopicEventOf,
   WorkspaceMemberSnapshot,
-} from '@affine/realtime';
-import { Entity, LiveData } from '@toeverything/infra';
+} from '@omnigraph/realtime';
+import { Entity, LiveData } from '@omnigraph/infra';
 
 import { RealtimeLiveQuery } from '../../cloud/realtime/live-query';
 import type { WorkspaceService } from '../../workspace';

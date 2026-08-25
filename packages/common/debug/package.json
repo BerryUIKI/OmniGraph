@@ -1,5 +1,5 @@
 {
-  "name": "@affine/debug",
+  "name": "@omnigraph/debug",
   "private": true,
   "type": "module",
   "exports": {

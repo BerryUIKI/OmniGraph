@@ -2,7 +2,7 @@ import {
   SubscriptionPlan,
   type SubscriptionQuery,
   SubscriptionRecurring,
-} from '@affine/graphql';
+} from '@omnigraph/graphql';
 import {
   catchErrorInto,
   effect,
@@ -13,7 +13,7 @@ import {
   onComplete,
   onStart,
   smartRetry,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import { map, tap } from 'rxjs';
 
 import type { AuthService } from '../services/auth';

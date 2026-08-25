@@ -1,8 +1,8 @@
 import {
   type GetDocRolePermissionsQuery,
   getDocRolePermissionsQuery,
-} from '@affine/graphql';
-import { Store } from '@toeverything/infra';
+} from '@omnigraph/graphql';
+import { Store } from '@omnigraph/infra';
 
 import type { WorkspaceServerService } from '../../cloud';
 import type { NbstoreService } from '../../storage';

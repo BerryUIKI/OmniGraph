@@ -6,30 +6,30 @@ import {
   MenuItem,
   notify,
   useConfirmModal,
-} from '@affine/component';
-import { useGuard } from '@affine/core/components/guard';
-import { ServerService } from '@affine/core/modules/cloud';
-import { AuthService } from '@affine/core/modules/cloud/services/auth';
-import { type DocCommentEntity } from '@affine/core/modules/comment/entities/doc-comment';
-import { CommentPanelService } from '@affine/core/modules/comment/services/comment-panel-service';
-import { DocCommentManagerService } from '@affine/core/modules/comment/services/doc-comment-manager';
+} from '@omnigraph/component';
+import { useGuard } from '@omnigraph/core/components/guard';
+import { ServerService } from '@omnigraph/core/modules/cloud';
+import { AuthService } from '@omnigraph/core/modules/cloud/services/auth';
+import { type DocCommentEntity } from '@omnigraph/core/modules/comment/entities/doc-comment';
+import { CommentPanelService } from '@omnigraph/core/modules/comment/services/comment-panel-service';
+import { DocCommentManagerService } from '@omnigraph/core/modules/comment/services/doc-comment-manager';
 import type {
   CommentAttachment,
   DocComment,
   DocCommentReply,
-} from '@affine/core/modules/comment/types';
-import { DocService } from '@affine/core/modules/doc';
-import { toDocSearchParams } from '@affine/core/modules/navigation';
-import { WorkbenchService } from '@affine/core/modules/workbench';
-import { copyTextToClipboard } from '@affine/core/utils/clipboard';
-import { i18nTime, useI18n } from '@affine/i18n';
+} from '@omnigraph/core/modules/comment/types';
+import { DocService } from '@omnigraph/core/modules/doc';
+import { toDocSearchParams } from '@omnigraph/core/modules/navigation';
+import { WorkbenchService } from '@omnigraph/core/modules/workbench';
+import { copyTextToClipboard } from '@omnigraph/core/utils/clipboard';
+import { i18nTime, useI18n } from '@omnigraph/i18n';
 import type { DocSnapshot, Store } from '@blocksuite/affine/store';
 import { DoneIcon, FilterIcon, MoreHorizontalIcon } from '@blocksuite/icons/rc';
 import {
   useLiveData,
   useService,
   useServiceOptional,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { debounceTime, distinctUntilChanged } from 'rxjs/operators';
 

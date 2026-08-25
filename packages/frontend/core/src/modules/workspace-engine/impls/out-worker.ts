@@ -1,5 +1,5 @@
-import { getWorkerUrl } from '@affine/env/worker';
-import { OpClient } from '@toeverything/infra/op';
+import { getWorkerUrl } from '@omnigraph/env/worker';
+import { OpClient } from '@omnigraph/infra/op';
 
 import type { WorkerOps } from './worker-ops';
 

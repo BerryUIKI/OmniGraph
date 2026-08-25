@@ -4,17 +4,17 @@ import {
   shallowUpdater,
   useDraggable,
   useDropTarget,
-} from '@affine/component';
-import type { AffineDNDData } from '@affine/core/types/dnd';
-import { useI18n } from '@affine/i18n';
-import track from '@affine/track';
+} from '@omnigraph/component';
+import type { AffineDNDData } from '@omnigraph/core/types/dnd';
+import { useI18n } from '@omnigraph/i18n';
+import track from '@omnigraph/track';
 import {
   CloseIcon,
   ExpandFullIcon,
   InsertLeftIcon,
   InsertRightIcon,
 } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { assignInlineVars } from '@vanilla-extract/dynamic';
 import { useAtom } from 'jotai';
 import type { HTMLAttributes, PropsWithChildren } from 'react';

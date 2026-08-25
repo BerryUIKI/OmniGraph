@@ -1,4 +1,4 @@
-import { FeatureType } from '@affine/graphql';
+import { FeatureType } from '@omnigraph/graphql';
 import {
   catchErrorInto,
   effect,
@@ -9,7 +9,7 @@ import {
   onComplete,
   onStart,
   smartRetry,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import { map, tap } from 'rxjs';
 
 import { mapRealtimeEnum } from '../realtime/enum';

@@ -1,6 +1,6 @@
-import { WorkbenchLink } from '@affine/core/modules/workbench';
-import { useI18n } from '@affine/i18n';
-import track from '@affine/track';
+import { WorkbenchLink } from '@omnigraph/core/modules/workbench';
+import { useI18n } from '@omnigraph/i18n';
+import track from '@omnigraph/track';
 
 import * as styles from './navigation.css';
 

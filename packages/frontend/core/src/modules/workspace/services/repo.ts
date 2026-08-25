@@ -1,6 +1,6 @@
-import { DebugLogger } from '@affine/debug';
-import type { WorkerInitOptions } from '@affine/nbstore/worker/client';
-import { ObjectPool, Service } from '@toeverything/infra';
+import { DebugLogger } from '@omnigraph/debug';
+import type { WorkerInitOptions } from '@omnigraph/nbstore/worker/client';
+import { ObjectPool, Service } from '@omnigraph/infra';
 
 import type { Workspace } from '../entities/workspace';
 import { WorkspaceInitialized } from '../events';

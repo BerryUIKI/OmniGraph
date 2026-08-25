@@ -1,7 +1,7 @@
-import { useWorkspace } from '@affine/core/components/hooks/use-workspace';
-import { GlobalContextService } from '@affine/core/modules/global-context';
-import { WorkspacesService } from '@affine/core/modules/workspace';
-import { FrameworkScope, useLiveData, useService } from '@toeverything/infra';
+import { useWorkspace } from '@omnigraph/core/components/hooks/use-workspace';
+import { GlobalContextService } from '@omnigraph/core/modules/global-context';
+import { WorkspacesService } from '@omnigraph/core/modules/workspace';
+import { FrameworkScope, useLiveData, useService } from '@omnigraph/infra';
 
 export const CurrentWorkspaceScopeProvider = ({
   children,

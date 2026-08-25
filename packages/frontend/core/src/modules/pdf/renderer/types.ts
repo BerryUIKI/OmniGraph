@@ -1,4 +1,4 @@
-import type { OpSchema } from '@toeverything/infra/op';
+import type { OpSchema } from '@omnigraph/infra/op';
 
 export type PageSize = {
   width: number;

@@ -1,8 +1,8 @@
-import { Button, Divider } from '@affine/component';
-import { WorkspacePropertyService } from '@affine/core/modules/workspace-property';
-import { useI18n } from '@affine/i18n';
-import track from '@affine/track';
-import { useLiveData, useService } from '@toeverything/infra';
+import { Button, Divider } from '@omnigraph/component';
+import { WorkspacePropertyService } from '@omnigraph/core/modules/workspace-property';
+import { useI18n } from '@omnigraph/i18n';
+import track from '@omnigraph/track';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useMemo } from 'react';
 
 import { WorkspacePropertyName } from '../../properties';

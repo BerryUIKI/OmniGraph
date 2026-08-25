@@ -1,30 +1,30 @@
-import { notify } from '@affine/component';
-import { configureElectronStateStorageImpls } from '@affine/core/desktop/storage';
-import { configureCommonModules } from '@affine/core/modules';
-import { configureAppTabsHeaderModule } from '@affine/core/modules/app-tabs-header';
-import { configureDesktopBackupModule } from '@affine/core/modules/backup';
+import { notify } from '@omnigraph/component';
+import { configureElectronStateStorageImpls } from '@omnigraph/core/desktop/storage';
+import { configureCommonModules } from '@omnigraph/core/modules';
+import { configureAppTabsHeaderModule } from '@omnigraph/core/modules/app-tabs-header';
+import { configureDesktopBackupModule } from '@omnigraph/core/modules/backup';
 import {
   AuthProvider,
   ServerScope,
   ServerService,
   ValidatorProvider,
-} from '@affine/core/modules/cloud';
+} from '@omnigraph/core/modules/cloud';
 import {
   configureDesktopApiModule,
   DesktopApiService,
-} from '@affine/core/modules/desktop-api';
+} from '@omnigraph/core/modules/desktop-api';
 import {
   configureSpellCheckSettingModule,
   configureTraySettingModule,
-} from '@affine/core/modules/editor-setting';
-import { configureFindInPageModule } from '@affine/core/modules/find-in-page';
+} from '@omnigraph/core/modules/editor-setting';
+import { configureFindInPageModule } from '@omnigraph/core/modules/find-in-page';
 import {
   ClientSchemeProvider,
   PopupWindowProvider,
-} from '@affine/core/modules/url';
-import { configureDesktopWorkbenchModule } from '@affine/core/modules/workbench';
-import { configureBrowserWorkspaceFlavours } from '@affine/core/modules/workspace-engine';
-import { Framework } from '@toeverything/infra';
+} from '@omnigraph/core/modules/url';
+import { configureDesktopWorkbenchModule } from '@omnigraph/core/modules/workbench';
+import { configureBrowserWorkspaceFlavours } from '@omnigraph/core/modules/workspace-engine';
+import { Framework } from '@omnigraph/infra';
 
 function notifySessionOnlySignIn(sessionOnly?: boolean) {
   if (!sessionOnly) return;

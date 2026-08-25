@@ -1,17 +1,17 @@
-import { notify } from '@affine/component';
-import { SettingRow } from '@affine/component/setting-components';
-import { ConfirmModal } from '@affine/component/ui/modal';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { GlobalContextService } from '@affine/core/modules/global-context';
-import { WorkspacePermissionService } from '@affine/core/modules/permissions';
+import { notify } from '@omnigraph/component';
+import { SettingRow } from '@omnigraph/component/setting-components';
+import { ConfirmModal } from '@omnigraph/component/ui/modal';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { GlobalContextService } from '@omnigraph/core/modules/global-context';
+import { WorkspacePermissionService } from '@omnigraph/core/modules/permissions';
 import {
   WorkspaceService,
   WorkspacesService,
-} from '@affine/core/modules/workspace';
-import { useI18n } from '@affine/i18n';
+} from '@omnigraph/core/modules/workspace';
+import { useI18n } from '@omnigraph/i18n';
 import { ArrowRightSmallIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useServices } from '@toeverything/infra';
-import { cssVarV2 } from '@toeverything/theme/v2';
+import { useLiveData, useServices } from '@omnigraph/infra';
+import { cssVarV2 } from '@omnigraph/theme/v2';
 import { useCallback, useEffect, useState } from 'react';
 
 import {

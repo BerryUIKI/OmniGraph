@@ -1,17 +1,17 @@
-import { toast, useConfirmModal } from '@affine/component';
+import { toast, useConfirmModal } from '@omnigraph/component';
 import {
   createDocExplorerContext,
   DocExplorerContext,
-} from '@affine/core/components/explorer/context';
-import { DocsExplorer } from '@affine/core/components/explorer/docs-view/docs-list';
-import { useBlockSuiteMetaHelper } from '@affine/core/components/hooks/affine/use-block-suite-meta-helper';
-import { Header } from '@affine/core/components/pure/header';
-import { CollectionRulesService } from '@affine/core/modules/collection-rules';
-import { GlobalContextService } from '@affine/core/modules/global-context';
-import { WorkspacePermissionService } from '@affine/core/modules/permissions';
-import { useI18n } from '@affine/i18n';
+} from '@omnigraph/core/components/explorer/context';
+import { DocsExplorer } from '@omnigraph/core/components/explorer/docs-view/docs-list';
+import { useBlockSuiteMetaHelper } from '@omnigraph/core/components/hooks/affine/use-block-suite-meta-helper';
+import { Header } from '@omnigraph/core/components/pure/header';
+import { CollectionRulesService } from '@omnigraph/core/modules/collection-rules';
+import { GlobalContextService } from '@omnigraph/core/modules/global-context';
+import { WorkspacePermissionService } from '@omnigraph/core/modules/permissions';
+import { useI18n } from '@omnigraph/i18n';
 import { DeleteIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useEffect, useState } from 'react';
 
 import {

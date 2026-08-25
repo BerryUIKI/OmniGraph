@@ -1,9 +1,9 @@
 import {
   PreconditionStrategy,
   registerAffineCommand,
-} from '@affine/core/commands';
-import { track } from '@affine/track';
-import { useService } from '@toeverything/infra';
+} from '@omnigraph/core/commands';
+import { track } from '@omnigraph/track';
+import { useService } from '@omnigraph/infra';
 import { useEffect } from 'react';
 
 import { NavigatorService } from '../services/navigator';

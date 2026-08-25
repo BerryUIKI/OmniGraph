@@ -1,20 +1,20 @@
-import { Button, usePromptModal } from '@affine/component';
+import { Button, usePromptModal } from '@omnigraph/component';
 import {
   createDocExplorerContext,
   DocExplorerContext,
-} from '@affine/core/components/explorer/context';
-import { DocsExplorer } from '@affine/core/components/explorer/docs-view/docs-list';
-import type { ExplorerDisplayPreference } from '@affine/core/components/explorer/types';
-import { Filters } from '@affine/core/components/filter';
+} from '@omnigraph/core/components/explorer/context';
+import { DocsExplorer } from '@omnigraph/core/components/explorer/docs-view/docs-list';
+import type { ExplorerDisplayPreference } from '@omnigraph/core/components/explorer/types';
+import { Filters } from '@omnigraph/core/components/filter';
 import {
   CollectionService,
   PinnedCollectionService,
-} from '@affine/core/modules/collection';
-import { CollectionRulesService } from '@affine/core/modules/collection-rules';
-import type { FilterParams } from '@affine/core/modules/collection-rules/types';
-import { WorkspaceLocalState } from '@affine/core/modules/workspace';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/core/modules/collection';
+import { CollectionRulesService } from '@omnigraph/core/modules/collection-rules';
+import type { FilterParams } from '@omnigraph/core/modules/collection-rules/types';
+import { WorkspaceLocalState } from '@omnigraph/core/modules/workspace';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useEffect, useState } from 'react';
 
 import {

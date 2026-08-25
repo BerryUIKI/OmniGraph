@@ -1,5 +1,5 @@
-import { Input } from '@affine/admin/components/ui/input';
-import { Label } from '@affine/admin/components/ui/label';
+import { Input } from '@omnigraph/admin/components/ui/input';
+import { Label } from '@omnigraph/admin/components/ui/label';
 import { useCallback } from 'react';
 
 type CreateAdminProps = {

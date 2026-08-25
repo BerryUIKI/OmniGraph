@@ -1,13 +1,13 @@
-import { Skeleton } from '@affine/component';
+import { Skeleton } from '@omnigraph/component';
 import {
   AuthService,
   ServerService,
   UserCopilotQuotaService,
   UserQuotaService,
-} from '@affine/core/modules/cloud';
-import { useLiveData, useService } from '@toeverything/infra';
-import { cssVar } from '@toeverything/theme';
-import { cssVarV2 } from '@toeverything/theme/v2';
+} from '@omnigraph/core/modules/cloud';
+import { useLiveData, useService } from '@omnigraph/infra';
+import { cssVar } from '@omnigraph/theme';
+import { cssVarV2 } from '@omnigraph/theme/v2';
 import { type ReactNode, useEffect } from 'react';
 
 import { SettingGroup } from '../group';

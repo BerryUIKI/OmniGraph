@@ -1,13 +1,13 @@
-import { Button, Loading } from '@affine/component';
+import { Button, Loading } from '@omnigraph/component';
 import {
   SettingHeader,
   SettingRow,
   SettingWrapper,
-} from '@affine/component/setting-components';
-import { WorkspaceSubscriptionService } from '@affine/core/modules/cloud';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/component/setting-components';
+import { WorkspaceSubscriptionService } from '@omnigraph/core/modules/cloud';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useEffect, useState } from 'react';
 
 import { TeamResumeAction } from '../../general-setting/plans/actions';

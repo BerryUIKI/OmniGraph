@@ -1,5 +1,5 @@
-import type { UserQuotaStateSnapshot } from '@affine/realtime';
-import { Framework } from '@toeverything/infra';
+import type { UserQuotaStateSnapshot } from '@omnigraph/realtime';
+import { Framework } from '@omnigraph/infra';
 import { Subject } from 'rxjs';
 import { describe, expect, test, vi } from 'vitest';
 

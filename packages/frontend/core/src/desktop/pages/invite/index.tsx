@@ -1,16 +1,16 @@
-import { notify } from '@affine/component';
+import { notify } from '@omnigraph/component';
 import {
   AcceptInvitePage,
   ExpiredPage,
   JoinFailedPage,
   RequestToJoinPage,
   SentRequestPage,
-} from '@affine/component/member-components';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { WorkspacesService } from '@affine/core/modules/workspace';
-import { UserFriendlyError } from '@affine/error';
-import { WorkspaceMemberStatus } from '@affine/graphql';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/component/member-components';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { WorkspacesService } from '@omnigraph/core/modules/workspace';
+import { UserFriendlyError } from '@omnigraph/error';
+import { WorkspaceMemberStatus } from '@omnigraph/graphql';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useEffect, useState } from 'react';
 import { Navigate, useParams } from 'react-router-dom';
 

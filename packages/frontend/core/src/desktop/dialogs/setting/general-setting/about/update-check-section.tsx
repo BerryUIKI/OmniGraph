@@ -1,9 +1,9 @@
-import { Loading } from '@affine/component';
-import { SettingRow } from '@affine/component/setting-components';
-import { Button } from '@affine/component/ui/button';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { useAppUpdater } from '@affine/core/components/hooks/use-app-updater';
-import { useI18n } from '@affine/i18n';
+import { Loading } from '@omnigraph/component';
+import { SettingRow } from '@omnigraph/component/setting-components';
+import { Button } from '@omnigraph/component/ui/button';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { useAppUpdater } from '@omnigraph/core/components/hooks/use-app-updater';
+import { useI18n } from '@omnigraph/i18n';
 import clsx from 'clsx';
 import { useCallback, useMemo, useState } from 'react';
 

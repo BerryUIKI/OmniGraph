@@ -1,11 +1,11 @@
-import { shallowEqual } from '@affine/component';
-import type { TranscriptionBlockProps } from '@affine/core/blocksuite/ai/blocks/transcription-block/model';
-import { RealtimeLiveQuery } from '@affine/core/modules/cloud/realtime/live-query';
-import { DebugLogger } from '@affine/debug';
-import { UserFriendlyError } from '@affine/error';
-import { AiJobStatus, type TranscriptionResultType } from '@affine/graphql';
-import type { RealtimeTopicEventOf } from '@affine/realtime';
-import { Entity, LiveData } from '@toeverything/infra';
+import { shallowEqual } from '@omnigraph/component';
+import type { TranscriptionBlockProps } from '@omnigraph/core/blocksuite/ai/blocks/transcription-block/model';
+import { RealtimeLiveQuery } from '@omnigraph/core/modules/cloud/realtime/live-query';
+import { DebugLogger } from '@omnigraph/debug';
+import { UserFriendlyError } from '@omnigraph/error';
+import { AiJobStatus, type TranscriptionResultType } from '@omnigraph/graphql';
+import type { RealtimeTopicEventOf } from '@omnigraph/realtime';
+import { Entity, LiveData } from '@omnigraph/infra';
 
 import type { DefaultServerService, WorkspaceServerService } from '../../cloud';
 import { AuthService } from '../../cloud/services/auth';

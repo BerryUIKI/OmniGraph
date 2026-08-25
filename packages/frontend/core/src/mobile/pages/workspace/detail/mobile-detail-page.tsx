@@ -1,25 +1,25 @@
-import { useThemeColorV2 } from '@affine/component';
-import { PageDetailLoading } from '@affine/component/page-detail-skeleton';
-import type { AffineEditorContainer } from '@affine/core/blocksuite/block-suite-editor';
-import { AffineErrorBoundary } from '@affine/core/components/affine/affine-error-boundary';
-import { useGuard } from '@affine/core/components/guard';
-import { useActiveBlocksuiteEditor } from '@affine/core/components/hooks/use-block-suite-editor';
-import { useNavigateHelper } from '@affine/core/components/hooks/use-navigate-helper';
-import { PageDetailEditor } from '@affine/core/components/page-detail-editor';
-import { DetailPageWrapper } from '@affine/core/desktop/pages/workspace/detail-page/detail-page-wrapper';
-import { PageHeader } from '@affine/core/mobile/components';
-import { AIButtonService } from '@affine/core/modules/ai-button';
-import { ServerService } from '@affine/core/modules/cloud';
-import { DocService } from '@affine/core/modules/doc';
-import { DocDisplayMetaService } from '@affine/core/modules/doc-display-meta';
-import { EditorService } from '@affine/core/modules/editor';
-import { FeatureFlagService } from '@affine/core/modules/feature-flag';
-import { GlobalContextService } from '@affine/core/modules/global-context';
-import { JournalService } from '@affine/core/modules/journal';
-import { WorkbenchService } from '@affine/core/modules/workbench';
-import { ViewService } from '@affine/core/modules/workbench/services/view';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { i18nTime } from '@affine/i18n';
+import { useThemeColorV2 } from '@omnigraph/component';
+import { PageDetailLoading } from '@omnigraph/component/page-detail-skeleton';
+import type { AffineEditorContainer } from '@omnigraph/core/blocksuite/block-suite-editor';
+import { AffineErrorBoundary } from '@omnigraph/core/components/affine/affine-error-boundary';
+import { useGuard } from '@omnigraph/core/components/guard';
+import { useActiveBlocksuiteEditor } from '@omnigraph/core/components/hooks/use-block-suite-editor';
+import { useNavigateHelper } from '@omnigraph/core/components/hooks/use-navigate-helper';
+import { PageDetailEditor } from '@omnigraph/core/components/page-detail-editor';
+import { DetailPageWrapper } from '@omnigraph/core/desktop/pages/workspace/detail-page/detail-page-wrapper';
+import { PageHeader } from '@omnigraph/core/mobile/components';
+import { AIButtonService } from '@omnigraph/core/modules/ai-button';
+import { ServerService } from '@omnigraph/core/modules/cloud';
+import { DocService } from '@omnigraph/core/modules/doc';
+import { DocDisplayMetaService } from '@omnigraph/core/modules/doc-display-meta';
+import { EditorService } from '@omnigraph/core/modules/editor';
+import { FeatureFlagService } from '@omnigraph/core/modules/feature-flag';
+import { GlobalContextService } from '@omnigraph/core/modules/global-context';
+import { JournalService } from '@omnigraph/core/modules/journal';
+import { WorkbenchService } from '@omnigraph/core/modules/workbench';
+import { ViewService } from '@omnigraph/core/modules/workbench/services/view';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { i18nTime } from '@omnigraph/i18n';
 import { DisposableGroup } from '@blocksuite/affine/global/disposable';
 import { RefNodeSlotsProvider } from '@blocksuite/affine/inlines/reference';
 import {
@@ -31,8 +31,8 @@ import {
   useLiveData,
   useService,
   useServices,
-} from '@toeverything/infra';
-import { cssVarV2 } from '@toeverything/theme/v2';
+} from '@omnigraph/infra';
+import { cssVarV2 } from '@omnigraph/theme/v2';
 import clsx from 'clsx';
 import dayjs from 'dayjs';
 import type { CSSProperties, PointerEvent as ReactPointerEvent } from 'react';

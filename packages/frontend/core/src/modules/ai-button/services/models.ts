@@ -1,6 +1,6 @@
-import { getCopilotRouteOptionsQuery } from '@affine/graphql';
+import { getCopilotRouteOptionsQuery } from '@omnigraph/graphql';
 import { signal } from '@preact/signals-core';
-import { Service } from '@toeverything/infra';
+import { Service } from '@omnigraph/infra';
 
 import type { GraphQLService, SubscriptionService } from '../../cloud';
 import type { GlobalStateService } from '../../storage';

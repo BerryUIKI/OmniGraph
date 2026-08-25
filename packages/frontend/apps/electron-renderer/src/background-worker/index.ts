@@ -1,21 +1,21 @@
-import '@affine/core/bootstrap/electron';
+import '@omnigraph/core/bootstrap/electron';
 
-import { apis } from '@affine/electron-api';
-import { broadcastChannelStorages } from '@affine/nbstore/broadcast-channel';
+import { apis } from '@omnigraph/electron-api';
+import { broadcastChannelStorages } from '@omnigraph/nbstore/broadcast-channel';
 import {
   cloudStorages,
   configureSocketAuthMethod,
-} from '@affine/nbstore/cloud';
-import { bindNativeDBApis, sqliteStorages } from '@affine/nbstore/sqlite';
+} from '@omnigraph/nbstore/cloud';
+import { bindNativeDBApis, sqliteStorages } from '@omnigraph/nbstore/sqlite';
 import {
   bindNativeDBV1Apis,
   sqliteV1Storages,
-} from '@affine/nbstore/sqlite/v1';
+} from '@omnigraph/nbstore/sqlite/v1';
 import {
   StoreManagerConsumer,
   type WorkerManagerOps,
-} from '@affine/nbstore/worker/consumer';
-import { OpConsumer } from '@toeverything/infra/op';
+} from '@omnigraph/nbstore/worker/consumer';
+import { OpConsumer } from '@omnigraph/infra/op';
 
 // oxlint-disable-next-line no-non-null-assertion
 bindNativeDBApis(apis!.nbstore);

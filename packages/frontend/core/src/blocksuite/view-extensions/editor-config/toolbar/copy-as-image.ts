@@ -1,8 +1,8 @@
-import { notify } from '@affine/component';
-import { isMindmapChild, isMindMapRoot } from '@affine/core/blocksuite/ai';
-import { EditorService } from '@affine/core/modules/editor';
-import { apis } from '@affine/electron-api';
-import { I18n } from '@affine/i18n';
+import { notify } from '@omnigraph/component';
+import { isMindmapChild, isMindMapRoot } from '@omnigraph/core/blocksuite/ai';
+import { EditorService } from '@omnigraph/core/modules/editor';
+import { apis } from '@omnigraph/electron-api';
+import { I18n } from '@omnigraph/i18n';
 import type { MenuContext } from '@blocksuite/affine/components/toolbar';
 import { Bound, getCommonBound } from '@blocksuite/affine/global/gfx';
 import type { BlockStdScope } from '@blocksuite/affine/std';
@@ -14,7 +14,7 @@ import {
   isGfxGroupCompatibleModel,
 } from '@blocksuite/affine/std/gfx';
 import { CopyAsImgaeIcon } from '@blocksuite/icons/lit';
-import type { FrameworkProvider } from '@toeverything/infra';
+import type { FrameworkProvider } from '@omnigraph/infra';
 
 const snapshotStyle = `
   affine-edgeless-root .widgets-container,

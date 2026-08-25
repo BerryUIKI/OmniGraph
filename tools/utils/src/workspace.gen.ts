@@ -1097,17 +1097,17 @@ export const PackageList = [
   },
   {
     location: 'docs/reference',
-    name: '@affine/docs',
+    name: '@omnigraph/docs',
     workspaceDependencies: [],
   },
   {
     location: 'packages/backend/native',
-    name: '@affine/server-native',
+    name: '@omnigraph/server-native',
     workspaceDependencies: [],
   },
   {
     location: 'packages/backend/server',
-    name: '@affine/server',
+    name: '@omnigraph/server',
     workspaceDependencies: [
       'packages/common/s3-compat',
       'packages/backend/native',
@@ -1119,32 +1119,32 @@ export const PackageList = [
   },
   {
     location: 'packages/common/auth',
-    name: '@affine/auth',
+    name: '@omnigraph/auth',
     workspaceDependencies: [],
   },
   {
     location: 'packages/common/debug',
-    name: '@affine/debug',
+    name: '@omnigraph/debug',
     workspaceDependencies: [],
   },
   {
     location: 'packages/common/env',
-    name: '@affine/env',
+    name: '@omnigraph/env',
     workspaceDependencies: [],
   },
   {
     location: 'packages/common/error',
-    name: '@affine/error',
+    name: '@omnigraph/error',
     workspaceDependencies: [],
   },
   {
     location: 'packages/common/graphql',
-    name: '@affine/graphql',
+    name: '@omnigraph/graphql',
     workspaceDependencies: ['packages/common/debug', 'packages/common/error'],
   },
   {
     location: 'packages/common/infra',
-    name: '@toeverything/infra',
+    name: '@omnigraph/infra',
     workspaceDependencies: [
       'packages/common/debug',
       'packages/common/env',
@@ -1154,7 +1154,7 @@ export const PackageList = [
   },
   {
     location: 'packages/common/nbstore',
-    name: '@affine/nbstore',
+    name: '@omnigraph/nbstore',
     workspaceDependencies: [
       'packages/common/reader',
       'packages/common/realtime',
@@ -1166,22 +1166,22 @@ export const PackageList = [
   },
   {
     location: 'packages/common/reader',
-    name: '@affine/reader',
+    name: '@omnigraph/reader',
     workspaceDependencies: ['blocksuite/affine/all'],
   },
   {
     location: 'packages/common/realtime',
-    name: '@affine/realtime',
+    name: '@omnigraph/realtime',
     workspaceDependencies: ['packages/common/graphql'],
   },
   {
     location: 'packages/common/s3-compat',
-    name: '@affine/s3-compat',
+    name: '@omnigraph/s3-compat',
     workspaceDependencies: [],
   },
   {
     location: 'packages/frontend/admin',
-    name: '@affine/admin',
+    name: '@omnigraph/admin',
     workspaceDependencies: [
       'packages/frontend/component',
       'packages/frontend/core',
@@ -1192,7 +1192,7 @@ export const PackageList = [
   },
   {
     location: 'packages/frontend/apps/android',
-    name: '@affine/android',
+    name: '@omnigraph/android',
     workspaceDependencies: [
       'packages/frontend/component',
       'packages/frontend/core',
@@ -1207,7 +1207,7 @@ export const PackageList = [
   },
   {
     location: 'packages/frontend/apps/electron',
-    name: '@affine/electron',
+    name: '@omnigraph/electron',
     workspaceDependencies: [
       'tools/utils',
       'packages/common/auth',
@@ -1219,7 +1219,7 @@ export const PackageList = [
   },
   {
     location: 'packages/frontend/apps/electron-renderer',
-    name: '@affine/electron-renderer',
+    name: '@omnigraph/electron-renderer',
     workspaceDependencies: [
       'packages/frontend/component',
       'packages/frontend/core',
@@ -1234,7 +1234,7 @@ export const PackageList = [
   },
   {
     location: 'packages/frontend/apps/ios',
-    name: '@affine/ios',
+    name: '@omnigraph/ios',
     workspaceDependencies: [
       'packages/frontend/component',
       'packages/frontend/core',
@@ -1252,7 +1252,7 @@ export const PackageList = [
   },
   {
     location: 'packages/frontend/apps/mobile',
-    name: '@affine/mobile',
+    name: '@omnigraph/mobile',
     workspaceDependencies: [
       'packages/frontend/component',
       'packages/frontend/core',
@@ -1265,12 +1265,12 @@ export const PackageList = [
   },
   {
     location: 'packages/frontend/apps/mobile-shared',
-    name: '@affine/mobile-shared',
+    name: '@omnigraph/mobile-shared',
     workspaceDependencies: ['packages/frontend/core'],
   },
   {
     location: 'packages/frontend/apps/web',
-    name: '@affine/web',
+    name: '@omnigraph/web',
     workspaceDependencies: [
       'packages/frontend/component',
       'packages/frontend/core',
@@ -1282,7 +1282,7 @@ export const PackageList = [
   },
   {
     location: 'packages/frontend/component',
-    name: '@affine/component',
+    name: '@omnigraph/component',
     workspaceDependencies: [
       'packages/common/debug',
       'packages/common/error',
@@ -1293,7 +1293,7 @@ export const PackageList = [
   },
   {
     location: 'packages/frontend/core',
-    name: '@affine/core',
+    name: '@omnigraph/core',
     workspaceDependencies: [
       'packages/frontend/component',
       'packages/common/debug',
@@ -1319,12 +1319,12 @@ export const PackageList = [
   },
   {
     location: 'packages/frontend/electron-api',
-    name: '@affine/electron-api',
+    name: '@omnigraph/electron-api',
     workspaceDependencies: ['packages/frontend/apps/electron'],
   },
   {
     location: 'packages/frontend/i18n',
-    name: '@affine/i18n',
+    name: '@omnigraph/i18n',
     workspaceDependencies: [
       'packages/common/debug',
       'tools/cli',
@@ -1333,57 +1333,57 @@ export const PackageList = [
   },
   {
     location: 'packages/frontend/native',
-    name: '@affine/native',
+    name: '@omnigraph/native',
     workspaceDependencies: [],
   },
   {
     location: 'packages/frontend/routes',
-    name: '@affine/routes',
+    name: '@omnigraph/routes',
     workspaceDependencies: ['tools/cli', 'tools/utils'],
   },
   {
     location: 'packages/frontend/templates',
-    name: '@affine/templates',
+    name: '@omnigraph/templates',
     workspaceDependencies: [],
   },
   {
     location: 'packages/frontend/track',
-    name: '@affine/track',
+    name: '@omnigraph/track',
     workspaceDependencies: ['packages/common/debug'],
   },
   {
     location: 'tests/affine-cloud',
-    name: '@affine-test/affine-cloud',
+    name: '@omnigraph-test/affine-cloud',
     workspaceDependencies: ['tests/kit'],
   },
   {
     location: 'tests/affine-cloud-copilot',
-    name: '@affine-test/affine-cloud-copilot',
+    name: '@omnigraph-test/affine-cloud-copilot',
     workspaceDependencies: ['tests/kit'],
   },
   {
     location: 'tests/affine-desktop',
-    name: '@affine-test/affine-desktop',
+    name: '@omnigraph-test/affine-desktop',
     workspaceDependencies: ['tests/kit', 'packages/frontend/electron-api'],
   },
   {
     location: 'tests/affine-desktop-cloud',
-    name: '@affine-test/affine-desktop-cloud',
+    name: '@omnigraph-test/affine-desktop-cloud',
     workspaceDependencies: ['tests/kit'],
   },
   {
     location: 'tests/affine-local',
-    name: '@affine-test/affine-local',
+    name: '@omnigraph-test/affine-local',
     workspaceDependencies: ['tests/kit'],
   },
   {
     location: 'tests/affine-mobile',
-    name: '@affine-test/affine-mobile',
+    name: '@omnigraph-test/affine-mobile',
     workspaceDependencies: ['tests/kit'],
   },
   {
     location: 'tests/blocksuite',
-    name: '@affine-test/blocksuite',
+    name: '@omnigraph-test/blocksuite',
     workspaceDependencies: [
       'tests/kit',
       'blocksuite/affine/all',
@@ -1392,7 +1392,7 @@ export const PackageList = [
   },
   {
     location: 'tests/kit',
-    name: '@affine-test/kit',
+    name: '@omnigraph-test/kit',
     workspaceDependencies: [
       'tools/utils',
       'blocksuite/affine/all',
@@ -1416,42 +1416,42 @@ export const PackageList = [
   },
   {
     location: 'tools/changelog',
-    name: '@affine/changelog',
+    name: '@omnigraph/changelog',
     workspaceDependencies: [],
   },
   {
     location: 'tools/cli',
-    name: '@affine-tools/cli',
+    name: '@omnigraph-tools/cli',
     workspaceDependencies: ['tools/utils', 'packages/common/s3-compat'],
   },
   {
     location: 'tools/commitlint',
-    name: '@affine/commitlint-config',
+    name: '@omnigraph/commitlint-config',
     workspaceDependencies: [],
   },
   {
     location: 'tools/copilot-result',
-    name: '@affine/copilot-result',
+    name: '@omnigraph/copilot-result',
     workspaceDependencies: [],
   },
   {
     location: 'tools/doc-diff',
-    name: '@affine/doc-diff',
+    name: '@omnigraph/doc-diff',
     workspaceDependencies: ['tools/cli'],
   },
   {
     location: 'tools/playstore-auto-bump',
-    name: '@affine/playstore-auto-bump',
+    name: '@omnigraph/playstore-auto-bump',
     workspaceDependencies: ['tools/cli', 'tools/utils'],
   },
   {
     location: 'tools/revert-update',
-    name: '@affine/revert-update',
+    name: '@omnigraph/revert-update',
     workspaceDependencies: ['tools/cli'],
   },
   {
     location: 'tools/utils',
-    name: '@affine-tools/utils',
+    name: '@omnigraph-tools/utils',
     workspaceDependencies: [],
   },
 ];
@@ -1531,51 +1531,51 @@ export type PackageName =
   | '@blocksuite/sync'
   | '@blocksuite/integration-test'
   | '@blocksuite/playground'
-  | '@affine/docs'
-  | '@affine/server-native'
-  | '@affine/server'
-  | '@affine/auth'
-  | '@affine/debug'
-  | '@affine/env'
-  | '@affine/error'
-  | '@affine/graphql'
-  | '@toeverything/infra'
-  | '@affine/nbstore'
-  | '@affine/reader'
-  | '@affine/realtime'
-  | '@affine/s3-compat'
-  | '@affine/admin'
-  | '@affine/android'
-  | '@affine/electron'
-  | '@affine/electron-renderer'
-  | '@affine/ios'
-  | '@affine/mobile'
-  | '@affine/mobile-shared'
-  | '@affine/web'
-  | '@affine/component'
-  | '@affine/core'
-  | '@affine/electron-api'
-  | '@affine/i18n'
-  | '@affine/native'
-  | '@affine/routes'
-  | '@affine/templates'
-  | '@affine/track'
-  | '@affine-test/affine-cloud'
-  | '@affine-test/affine-cloud-copilot'
-  | '@affine-test/affine-desktop'
-  | '@affine-test/affine-desktop-cloud'
-  | '@affine-test/affine-local'
-  | '@affine-test/affine-mobile'
-  | '@affine-test/blocksuite'
-  | '@affine-test/kit'
+  | '@omnigraph/docs'
+  | '@omnigraph/server-native'
+  | '@omnigraph/server'
+  | '@omnigraph/auth'
+  | '@omnigraph/debug'
+  | '@omnigraph/env'
+  | '@omnigraph/error'
+  | '@omnigraph/graphql'
+  | '@omnigraph/infra'
+  | '@omnigraph/nbstore'
+  | '@omnigraph/reader'
+  | '@omnigraph/realtime'
+  | '@omnigraph/s3-compat'
+  | '@omnigraph/admin'
+  | '@omnigraph/android'
+  | '@omnigraph/electron'
+  | '@omnigraph/electron-renderer'
+  | '@omnigraph/ios'
+  | '@omnigraph/mobile'
+  | '@omnigraph/mobile-shared'
+  | '@omnigraph/web'
+  | '@omnigraph/component'
+  | '@omnigraph/core'
+  | '@omnigraph/electron-api'
+  | '@omnigraph/i18n'
+  | '@omnigraph/native'
+  | '@omnigraph/routes'
+  | '@omnigraph/templates'
+  | '@omnigraph/track'
+  | '@omnigraph-test/affine-cloud'
+  | '@omnigraph-test/affine-cloud-copilot'
+  | '@omnigraph-test/affine-desktop'
+  | '@omnigraph-test/affine-desktop-cloud'
+  | '@omnigraph-test/affine-local'
+  | '@omnigraph-test/affine-mobile'
+  | '@omnigraph-test/blocksuite'
+  | '@omnigraph-test/kit'
   | '@types/assets'
   | '@types/build-config'
   | '@types/affine__env'
-  | '@affine/changelog'
-  | '@affine-tools/cli'
-  | '@affine/commitlint-config'
-  | '@affine/copilot-result'
-  | '@affine/doc-diff'
-  | '@affine/playstore-auto-bump'
-  | '@affine/revert-update'
-  | '@affine-tools/utils';
+  | '@omnigraph/changelog'
+  | '@omnigraph-tools/cli'
+  | '@omnigraph/commitlint-config'
+  | '@omnigraph/copilot-result'
+  | '@omnigraph/doc-diff'
+  | '@omnigraph/playstore-auto-bump'
+  | '@omnigraph/revert-update'
+  | '@omnigraph-tools/utils';

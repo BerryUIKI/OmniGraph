@@ -1,7 +1,7 @@
-import { MobileMenu } from '@affine/component';
-import { WorkspacesService } from '@affine/core/modules/workspace';
-import { track } from '@affine/track';
-import { useServiceOptional } from '@toeverything/infra';
+import { MobileMenu } from '@omnigraph/component';
+import { WorkspacesService } from '@omnigraph/core/modules/workspace';
+import { track } from '@omnigraph/track';
+import { useServiceOptional } from '@omnigraph/infra';
 import {
   forwardRef,
   type HTMLAttributes,

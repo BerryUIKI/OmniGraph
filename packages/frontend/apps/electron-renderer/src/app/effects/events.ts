@@ -1,11 +1,11 @@
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
-import type { SettingTab } from '@affine/core/modules/dialogs/constant';
-import { DocsService } from '@affine/core/modules/doc';
-import { JournalService } from '@affine/core/modules/journal';
-import { LifecycleService } from '@affine/core/modules/lifecycle';
-import { WorkbenchService } from '@affine/core/modules/workbench';
-import { apis, events } from '@affine/electron-api';
-import type { FrameworkProvider } from '@toeverything/infra';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
+import type { SettingTab } from '@omnigraph/core/modules/dialogs/constant';
+import { DocsService } from '@omnigraph/core/modules/doc';
+import { JournalService } from '@omnigraph/core/modules/journal';
+import { LifecycleService } from '@omnigraph/core/modules/lifecycle';
+import { WorkbenchService } from '@omnigraph/core/modules/workbench';
+import { apis, events } from '@omnigraph/electron-api';
+import type { FrameworkProvider } from '@omnigraph/infra';
 
 import { setupRecordingEvents } from './recording';
 import { getCurrentWorkspace } from './utils';

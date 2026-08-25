@@ -1,13 +1,13 @@
-import { notify } from '@affine/component';
+import { notify } from '@omnigraph/component';
 import {
   pushGlobalLoadingEventAtom,
   resolveGlobalLoadingEventAtom,
-} from '@affine/component/global-loading';
-import type { AffineEditorContainer } from '@affine/core/blocksuite/block-suite-editor/blocksuite-editor';
-import { EditorService } from '@affine/core/modules/editor';
-import { getAFFiNEWorkspaceSchema } from '@affine/core/modules/workspace/global-schema';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
+} from '@omnigraph/component/global-loading';
+import type { AffineEditorContainer } from '@omnigraph/core/blocksuite/block-suite-editor/blocksuite-editor';
+import { EditorService } from '@omnigraph/core/modules/editor';
+import { getAFFiNEWorkspaceSchema } from '@omnigraph/core/modules/workspace/global-schema';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import { ExportManager } from '@blocksuite/affine/blocks/surface';
 import {
   docLinkBaseURLMiddleware,
@@ -27,7 +27,7 @@ import {
   PdfTransformer,
   ZipTransformer,
 } from '@blocksuite/affine/widgets/linked-doc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useSetAtom } from 'jotai';
 import { nanoid } from 'nanoid';
 

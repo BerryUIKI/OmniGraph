@@ -1,14 +1,14 @@
-import { DocsService } from '@affine/core/modules/doc';
-import { EditorSettingService } from '@affine/core/modules/editor-setting';
+import { DocsService } from '@omnigraph/core/modules/doc';
+import { EditorSettingService } from '@omnigraph/core/modules/editor-setting';
 import {
   JOURNAL_DATE_FORMAT,
   JournalService,
   type MaybeDate,
-} from '@affine/core/modules/journal';
-import type { WorkbenchOpenOptions } from '@affine/core/modules/workbench/entities/workbench';
-import { i18nTime } from '@affine/i18n';
-import { track } from '@affine/track';
-import { useService, useServices } from '@toeverything/infra';
+} from '@omnigraph/core/modules/journal';
+import type { WorkbenchOpenOptions } from '@omnigraph/core/modules/workbench/entities/workbench';
+import { i18nTime } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
+import { useService, useServices } from '@omnigraph/infra';
 import dayjs from 'dayjs';
 import { useCallback, useMemo } from 'react';
 

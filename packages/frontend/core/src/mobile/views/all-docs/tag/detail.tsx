@@ -1,14 +1,14 @@
-import { Wrapper } from '@affine/component';
-import { EmptyDocs } from '@affine/core/components/affine/empty';
+import { Wrapper } from '@omnigraph/component';
+import { EmptyDocs } from '@omnigraph/core/components/affine/empty';
 import {
   createDocExplorerContext,
   DocExplorerContext,
-} from '@affine/core/components/explorer/context';
-import { DocsExplorer } from '@affine/core/components/explorer/docs-view/docs-list';
-import { Page } from '@affine/core/mobile/components/page';
-import { CollectionRulesService } from '@affine/core/modules/collection-rules';
-import type { Tag } from '@affine/core/modules/tag';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/core/components/explorer/context';
+import { DocsExplorer } from '@omnigraph/core/components/explorer/docs-view/docs-list';
+import { Page } from '@omnigraph/core/mobile/components/page';
+import { CollectionRulesService } from '@omnigraph/core/modules/collection-rules';
+import type { Tag } from '@omnigraph/core/modules/tag';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useEffect, useState } from 'react';
 
 import { TagDetailHeader } from './detail-header';

@@ -5,9 +5,9 @@ import {
   ServerDeploymentType,
   updateUserProfileMutation,
   uploadAvatarMutation,
-} from '@affine/graphql';
-import type { CurrentUserProfileSnapshot } from '@affine/realtime';
-import { Store } from '@toeverything/infra';
+} from '@omnigraph/graphql';
+import type { CurrentUserProfileSnapshot } from '@omnigraph/realtime';
+import { Store } from '@omnigraph/infra';
 import { z } from 'zod';
 
 import type { GlobalState, NbstoreService } from '../../storage';

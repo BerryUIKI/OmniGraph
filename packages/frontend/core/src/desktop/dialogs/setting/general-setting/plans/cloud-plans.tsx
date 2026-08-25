@@ -1,9 +1,9 @@
-import { Switch } from '@affine/component';
-import { AuthService, SubscriptionService } from '@affine/core/modules/cloud';
-import { SubscriptionPlan, SubscriptionRecurring } from '@affine/graphql';
-import { Trans, useI18n } from '@affine/i18n';
+import { Switch } from '@omnigraph/component';
+import { AuthService, SubscriptionService } from '@omnigraph/core/modules/cloud';
+import { SubscriptionPlan, SubscriptionRecurring } from '@omnigraph/graphql';
+import { Trans, useI18n } from '@omnigraph/i18n';
 import { AfFiNeIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useServices } from '@toeverything/infra';
+import { useLiveData, useServices } from '@omnigraph/infra';
 import {
   type ReactNode,
   type RefObject,

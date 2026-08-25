@@ -1,13 +1,13 @@
-import { CALENDAR_INTEGRATION_SCROLL_ANCHOR } from '@affine/core/desktop/dialogs/setting/navigation-constants';
-import { WorkspaceServerService } from '@affine/core/modules/cloud';
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
-import { IntegrationService } from '@affine/core/modules/integration';
+import { CALENDAR_INTEGRATION_SCROLL_ANCHOR } from '@omnigraph/core/desktop/dialogs/setting/navigation-constants';
+import { WorkspaceServerService } from '@omnigraph/core/modules/cloud';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
+import { IntegrationService } from '@omnigraph/core/modules/integration';
 import type {
   CalendarEntryRange,
   CalendarExternalEntry,
   CalendarViewData,
 } from '@blocksuite/data-view/view-presets';
-import type { FrameworkProvider } from '@toeverything/infra';
+import type { FrameworkProvider } from '@omnigraph/infra';
 import dayjs from 'dayjs';
 
 type CalendarIntegrationLike = IntegrationService['calendar'];

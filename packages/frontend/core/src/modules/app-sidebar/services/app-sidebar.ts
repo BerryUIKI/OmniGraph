@@ -1,4 +1,4 @@
-import { Service } from '@toeverything/infra';
+import { Service } from '@omnigraph/infra';
 
 import { GlobalState } from '../../storage';
 import { AppSidebar } from '../entities/app-sidebar';

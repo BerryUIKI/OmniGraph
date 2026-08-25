@@ -1,4 +1,4 @@
-import { LiveData, Service } from '@toeverything/infra';
+import { LiveData, Service } from '@omnigraph/infra';
 import type { StateSnapshot } from 'react-virtuoso';
 
 export type MobileBackIntent =

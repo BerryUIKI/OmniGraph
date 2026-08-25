@@ -1,4 +1,4 @@
-import { createIdentifier, Service } from '@toeverything/infra';
+import { createIdentifier, Service } from '@omnigraph/infra';
 import { parsePath, type To } from 'history';
 
 import type { DesktopApiService } from '../../desktop-api';

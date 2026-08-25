@@ -1,29 +1,29 @@
 // oxlint-disable-next-line no-restricted-imports
 import 'katex/dist/katex.min.css';
 
-import { useConfirmModal, useLitPortalFactory } from '@affine/component';
+import { useConfirmModal, useLitPortalFactory } from '@omnigraph/component';
 import {
   type EdgelessEditor,
   LitDocEditor,
   LitDocTitle,
   LitEdgelessEditor,
   type PageEditor,
-} from '@affine/core/blocksuite/editors';
-import { getViewManager } from '@affine/core/blocksuite/manager/view';
-import { useEnableAI } from '@affine/core/components/hooks/affine/use-enable-ai';
-import { ServerService } from '@affine/core/modules/cloud';
-import type { DocCustomPropertyInfo } from '@affine/core/modules/db';
+} from '@omnigraph/core/blocksuite/editors';
+import { getViewManager } from '@omnigraph/core/blocksuite/manager/view';
+import { useEnableAI } from '@omnigraph/core/components/hooks/affine/use-enable-ai';
+import { ServerService } from '@omnigraph/core/modules/cloud';
+import type { DocCustomPropertyInfo } from '@omnigraph/core/modules/db';
 import type {
   DatabaseRow,
   DatabaseValueCell,
-} from '@affine/core/modules/doc-info/types';
-import { EditorSettingService } from '@affine/core/modules/editor-setting';
-import { FeatureFlagService } from '@affine/core/modules/feature-flag';
-import { JournalService } from '@affine/core/modules/journal';
-import { useInsidePeekView } from '@affine/core/modules/peek-view';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { ServerFeature } from '@affine/graphql';
-import track from '@affine/track';
+} from '@omnigraph/core/modules/doc-info/types';
+import { EditorSettingService } from '@omnigraph/core/modules/editor-setting';
+import { FeatureFlagService } from '@omnigraph/core/modules/feature-flag';
+import { JournalService } from '@omnigraph/core/modules/journal';
+import { useInsidePeekView } from '@omnigraph/core/modules/peek-view';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { ServerFeature } from '@omnigraph/graphql';
+import track from '@omnigraph/track';
 import type { DocTitle } from '@blocksuite/affine/fragments/doc-title';
 import type { DocMode } from '@blocksuite/affine/model';
 import type { Store } from '@blocksuite/affine/store';
@@ -32,7 +32,7 @@ import {
   useLiveData,
   useService,
   useServices,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import type React from 'react';
 import {
   forwardRef,

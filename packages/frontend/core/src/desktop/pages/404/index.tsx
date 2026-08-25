@@ -1,15 +1,15 @@
 import {
   NoPermissionOrNotFound,
   NotFoundPage,
-} from '@affine/component/not-found-page';
-import { useSignOut } from '@affine/core/components/hooks/affine/use-sign-out';
-import { DesktopApiService } from '@affine/core/modules/desktop-api';
+} from '@omnigraph/component/not-found-page';
+import { useSignOut } from '@omnigraph/core/components/hooks/affine/use-sign-out';
+import { DesktopApiService } from '@omnigraph/core/modules/desktop-api';
 import {
   FrameworkScope,
   useLiveData,
   useService,
   useServiceOptional,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import type { ReactElement } from 'react';
 import { useCallback, useEffect } from 'react';
 

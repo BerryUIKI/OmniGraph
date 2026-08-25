@@ -1,11 +1,11 @@
-import { Button, IconButton, Modal } from '@affine/component';
-import { useBlurRoot } from '@affine/core/components/hooks/use-blur-root';
-import { AuthService, SubscriptionService } from '@affine/core/modules/cloud';
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
-import { Trans, useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
+import { Button, IconButton, Modal } from '@omnigraph/component';
+import { useBlurRoot } from '@omnigraph/core/components/hooks/use-blur-root';
+import { AuthService, SubscriptionService } from '@omnigraph/core/modules/cloud';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
+import { Trans, useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import { ArrowLeftSmallIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService, useServices } from '@toeverything/infra';
+import { useLiveData, useService, useServices } from '@omnigraph/infra';
 import type { ReactNode } from 'react';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 

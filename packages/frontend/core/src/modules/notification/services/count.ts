@@ -1,4 +1,4 @@
-import { LiveData, OnEvent, Service } from '@toeverything/infra';
+import { LiveData, OnEvent, Service } from '@omnigraph/infra';
 
 import { AccountChanged } from '../../cloud/events/account-changed';
 import { ServerStarted } from '../../cloud/events/server-started';

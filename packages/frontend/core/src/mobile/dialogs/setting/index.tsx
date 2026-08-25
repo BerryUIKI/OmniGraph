@@ -1,13 +1,13 @@
-import { notify } from '@affine/component';
-import { AuthService } from '@affine/core/modules/cloud';
+import { notify } from '@omnigraph/component';
+import { AuthService } from '@omnigraph/core/modules/cloud';
 import type {
   DialogComponentProps,
   WORKSPACE_DIALOG_SCHEMA,
-} from '@affine/core/modules/dialogs';
-import { UrlService } from '@affine/core/modules/url';
-import { copyTextToClipboard } from '@affine/core/utils/clipboard';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/core/modules/dialogs';
+import { UrlService } from '@omnigraph/core/modules/url';
+import { copyTextToClipboard } from '@omnigraph/core/utils/clipboard';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useEffect } from 'react';
 
 import { AboutGroup } from './about';

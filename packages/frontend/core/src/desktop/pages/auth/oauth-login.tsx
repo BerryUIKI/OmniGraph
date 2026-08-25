@@ -1,6 +1,6 @@
-import { AuthService } from '@affine/core/modules/cloud';
-import { OAuthProviderType } from '@affine/graphql';
-import { useService } from '@toeverything/infra';
+import { AuthService } from '@omnigraph/core/modules/cloud';
+import { OAuthProviderType } from '@omnigraph/graphql';
+import { useService } from '@omnigraph/infra';
 import { useEffect } from 'react';
 import {
   type LoaderFunction,

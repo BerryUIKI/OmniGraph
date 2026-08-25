@@ -1,6 +1,6 @@
 /** @vitest-environment happy-dom */
 
-import { Framework } from '@toeverything/infra';
+import { Framework } from '@omnigraph/infra';
 import { firstValueFrom, of } from 'rxjs';
 import { describe, expect, it, vi } from 'vitest';
 

@@ -1,20 +1,20 @@
-import { Badge } from '@affine/admin/components/ui/badge';
-import { Button } from '@affine/admin/components/ui/button';
+import { Badge } from '@omnigraph/admin/components/ui/badge';
+import { Button } from '@omnigraph/admin/components/ui/button';
 import {
   Card,
   CardContent,
   CardHeader,
   CardTitle,
-} from '@affine/admin/components/ui/card';
-import { useMutation } from '@affine/admin/use-mutation';
-import { useQuery } from '@affine/admin/use-query';
-import { notify } from '@affine/component';
-import type { UserFriendlyError } from '@affine/error';
+} from '@omnigraph/admin/components/ui/card';
+import { useMutation } from '@omnigraph/admin/use-mutation';
+import { useQuery } from '@omnigraph/admin/use-query';
+import { notify } from '@omnigraph/component';
+import type { UserFriendlyError } from '@omnigraph/error';
 import {
   authSigningKeysQuery,
   deleteAuthSigningKeyMutation,
   rotateAuthSigningKeyMutation,
-} from '@affine/graphql';
+} from '@omnigraph/graphql';
 import { useMemo, useState } from 'react';
 
 import { ConfirmDialog } from '../../../components/shared/confirm-dialog';

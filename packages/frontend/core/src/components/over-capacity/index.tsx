@@ -1,10 +1,10 @@
-import { notify } from '@affine/component';
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
-import { WorkspacePermissionService } from '@affine/core/modules/permissions';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { useI18n } from '@affine/i18n';
-import type { BlobSyncState } from '@affine/nbstore';
-import { useLiveData, useService } from '@toeverything/infra';
+import { notify } from '@omnigraph/component';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
+import { WorkspacePermissionService } from '@omnigraph/core/modules/permissions';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { useI18n } from '@omnigraph/i18n';
+import type { BlobSyncState } from '@omnigraph/nbstore';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { debounce } from 'lodash-es';
 import { useCallback, useEffect } from 'react';
 

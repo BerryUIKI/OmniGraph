@@ -8,15 +8,15 @@ import {
   QuickSearchInput,
   SidebarContainer,
   SidebarScrollableContainer,
-} from '@affine/core/modules/app-sidebar/views';
-import { ExternalMenuLinkItem } from '@affine/core/modules/app-sidebar/views/menu-item/external-menu-link-item';
-import { AuthService, ServerService } from '@affine/core/modules/cloud';
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
-import { FeatureFlagService } from '@affine/core/modules/feature-flag';
-import { CMDKQuickSearchService } from '@affine/core/modules/quicksearch/services/cmdk';
-import type { Workspace } from '@affine/core/modules/workspace';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
+} from '@omnigraph/core/modules/app-sidebar/views';
+import { ExternalMenuLinkItem } from '@omnigraph/core/modules/app-sidebar/views/menu-item/external-menu-link-item';
+import { AuthService, ServerService } from '@omnigraph/core/modules/cloud';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
+import { FeatureFlagService } from '@omnigraph/core/modules/feature-flag';
+import { CMDKQuickSearchService } from '@omnigraph/core/modules/quicksearch/services/cmdk';
+import type { Workspace } from '@omnigraph/core/modules/workspace';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import type { Store } from '@blocksuite/affine/store';
 import {
   AiOutlineIcon,
@@ -25,7 +25,7 @@ import {
   JournalIcon,
   SettingsIcon,
 } from '@blocksuite/icons/rc';
-import { useLiveData, useService, useServices } from '@toeverything/infra';
+import { useLiveData, useService, useServices } from '@omnigraph/infra';
 import type { ReactElement } from 'react';
 import { memo, useCallback } from 'react';
 
@@ -118,7 +118,7 @@ const AIChatButton = () => {
 
 /**
  * This is for the whole affine app sidebar.
- * This component wraps the app sidebar in `@affine/component` with logic and data.
+ * This component wraps the app sidebar in `@omnigraph/component` with logic and data.
  *
  */
 export const RootAppSidebar = memo((): ReactElement => {

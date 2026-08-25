@@ -3,8 +3,8 @@ import type {
   ClientEvents,
   ClientHandler,
   SharedStorage,
-} from '@affine/electron-api';
-import { createIdentifier } from '@toeverything/infra';
+} from '@omnigraph/electron-api';
+import { createIdentifier } from '@omnigraph/infra';
 
 // for now desktop api's type are all inferred from electron-api
 export interface DesktopApiProvider {

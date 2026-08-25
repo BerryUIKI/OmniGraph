@@ -1,6 +1,6 @@
-import { IconButton, Input, Menu, MenuItem } from '@affine/component';
+import { IconButton, Input, Menu, MenuItem } from '@omnigraph/component';
 import { MoreHorizontalIcon } from '@blocksuite/icons/rc';
-import { cssVar } from '@toeverything/theme';
+import { cssVar } from '@omnigraph/theme';
 import { useCallback, useState } from 'react';
 
 import * as styles from '../theme-editor.css';

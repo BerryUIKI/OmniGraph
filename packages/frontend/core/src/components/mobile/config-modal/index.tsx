@@ -1,6 +1,6 @@
-import { Button, Modal } from '@affine/component';
-import { PageHeader } from '@affine/core/mobile/components/page-header';
-import { useI18n } from '@affine/i18n';
+import { Button, Modal } from '@omnigraph/component';
+import { PageHeader } from '@omnigraph/core/mobile/components/page-header';
+import { useI18n } from '@omnigraph/i18n';
 import clsx from 'clsx';
 import {
   type CSSProperties,

@@ -1,18 +1,18 @@
-import { useAppSettingHelper } from '@affine/core/components/hooks/affine/use-app-setting-helper';
-import { WindowsAppControls } from '@affine/core/components/pure/header/windows-app-controls';
-import { ThemeProvider } from '@affine/core/components/theme-provider';
-import { configureElectronStateStorageImpls } from '@affine/core/desktop/storage';
-import { configureAppSidebarModule } from '@affine/core/modules/app-sidebar';
-import { ShellAppSidebarFallback } from '@affine/core/modules/app-sidebar/views';
+import { useAppSettingHelper } from '@omnigraph/core/components/hooks/affine/use-app-setting-helper';
+import { WindowsAppControls } from '@omnigraph/core/components/pure/header/windows-app-controls';
+import { ThemeProvider } from '@omnigraph/core/components/theme-provider';
+import { configureElectronStateStorageImpls } from '@omnigraph/core/desktop/storage';
+import { configureAppSidebarModule } from '@omnigraph/core/modules/app-sidebar';
+import { ShellAppSidebarFallback } from '@omnigraph/core/modules/app-sidebar/views';
 import {
   AppTabsHeader,
   configureAppTabsHeaderModule,
-} from '@affine/core/modules/app-tabs-header';
-import { configureDesktopApiModule } from '@affine/core/modules/desktop-api';
-import { configureI18nModule, I18nProvider } from '@affine/core/modules/i18n';
-import { configureStorageModule } from '@affine/core/modules/storage';
-import { configureAppThemeModule } from '@affine/core/modules/theme';
-import { Framework, FrameworkRoot } from '@toeverything/infra';
+} from '@omnigraph/core/modules/app-tabs-header';
+import { configureDesktopApiModule } from '@omnigraph/core/modules/desktop-api';
+import { configureI18nModule, I18nProvider } from '@omnigraph/core/modules/i18n';
+import { configureStorageModule } from '@omnigraph/core/modules/storage';
+import { configureAppThemeModule } from '@omnigraph/core/modules/theme';
+import { Framework, FrameworkRoot } from '@omnigraph/infra';
 
 import * as styles from './app.css';
 

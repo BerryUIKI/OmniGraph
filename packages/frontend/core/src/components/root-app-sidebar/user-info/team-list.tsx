@@ -1,15 +1,15 @@
-import { Divider, Tooltip } from '@affine/component';
-import { WorkbenchService } from '@affine/core/modules/workbench';
+import { Divider, Tooltip } from '@omnigraph/component';
+import { WorkbenchService } from '@omnigraph/core/modules/workbench';
 import {
   type WorkspaceMetadata,
   WorkspacesService,
-} from '@affine/core/modules/workspace';
-import { useI18n } from '@affine/i18n';
+} from '@omnigraph/core/modules/workspace';
+import { useI18n } from '@omnigraph/i18n';
 import {
   useLiveData,
   useService,
   useServiceOptional,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import clsx from 'clsx';
 import { memo, useCallback, useMemo } from 'react';
 

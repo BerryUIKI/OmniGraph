@@ -1,11 +1,11 @@
-import { Divider, MenuItem } from '@affine/component';
-import type { GroupByParams } from '@affine/core/modules/collection-rules/types';
-import { WorkspacePropertyService } from '@affine/core/modules/workspace-property';
-import { useI18n } from '@affine/i18n';
-import track from '@affine/track';
+import { Divider, MenuItem } from '@omnigraph/component';
+import type { GroupByParams } from '@omnigraph/core/modules/collection-rules/types';
+import { WorkspacePropertyService } from '@omnigraph/core/modules/workspace-property';
+import { useI18n } from '@omnigraph/i18n';
+import track from '@omnigraph/track';
 import { DoneIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
-import { cssVarV2 } from '@toeverything/theme/v2';
+import { useLiveData, useService } from '@omnigraph/infra';
+import { cssVarV2 } from '@omnigraph/theme/v2';
 import { useMemo } from 'react';
 
 import { WorkspacePropertyName } from '../../properties';

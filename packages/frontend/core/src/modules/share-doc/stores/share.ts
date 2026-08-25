@@ -3,8 +3,8 @@ import {
   PublicDocMode,
   publishPageMutation,
   revokePublicPageMutation,
-} from '@affine/graphql';
-import { Store } from '@toeverything/infra';
+} from '@omnigraph/graphql';
+import { Store } from '@omnigraph/infra';
 
 import type { WorkspaceServerService } from '../../cloud';
 import { mapRealtimeEnum } from '../../cloud/realtime/enum';

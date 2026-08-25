@@ -1,7 +1,7 @@
-import { EditorSettingService } from '@affine/core/modules/editor-setting';
-import { FeatureFlagService } from '@affine/core/modules/feature-flag';
-import { ThemeEditorService } from '@affine/core/modules/theme-editor';
-import { useLiveData, useServices } from '@toeverything/infra';
+import { EditorSettingService } from '@omnigraph/core/modules/editor-setting';
+import { FeatureFlagService } from '@omnigraph/core/modules/feature-flag';
+import { ThemeEditorService } from '@omnigraph/core/modules/theme-editor';
+import { useLiveData, useServices } from '@omnigraph/infra';
 import { useTheme } from 'next-themes';
 import { useEffect } from 'react';
 

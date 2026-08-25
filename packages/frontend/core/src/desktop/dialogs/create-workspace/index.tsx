@@ -1,20 +1,20 @@
-import { Button, ConfirmModal, notify, RowInput } from '@affine/component';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
+import { Button, ConfirmModal, notify, RowInput } from '@omnigraph/component';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
 import {
   AuthService,
   type Server,
   ServersService,
-} from '@affine/core/modules/cloud';
+} from '@omnigraph/core/modules/cloud';
 import {
   type DialogComponentProps,
   type GLOBAL_DIALOG_SCHEMA,
   GlobalDialogService,
-} from '@affine/core/modules/dialogs';
-import { WorkspacesService } from '@affine/core/modules/workspace';
-import { buildShowcaseWorkspace } from '@affine/core/utils/first-app-data';
-import { useI18n } from '@affine/i18n';
-import track from '@affine/track';
-import { FrameworkScope, useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/core/modules/dialogs';
+import { WorkspacesService } from '@omnigraph/core/modules/workspace';
+import { buildShowcaseWorkspace } from '@omnigraph/core/utils/first-app-data';
+import { useI18n } from '@omnigraph/i18n';
+import track from '@omnigraph/track';
+import { FrameworkScope, useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useState } from 'react';
 
 import * as styles from './index.css';

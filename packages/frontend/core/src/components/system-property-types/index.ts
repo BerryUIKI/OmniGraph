@@ -1,6 +1,6 @@
-import type { FilterParams } from '@affine/core/modules/collection-rules';
-import type { DocRecord } from '@affine/core/modules/doc';
-import type { I18nString } from '@affine/i18n';
+import type { FilterParams } from '@omnigraph/core/modules/collection-rules';
+import type { DocRecord } from '@omnigraph/core/modules/doc';
+import type { I18nString } from '@omnigraph/i18n';
 import {
   CloudWorkspaceIcon,
   DateTimeIcon,

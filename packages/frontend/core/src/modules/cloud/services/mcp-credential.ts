@@ -1,8 +1,8 @@
 import type {
   CreateMcpCredentialMutationVariables,
   McpCredentialsQuery,
-} from '@affine/graphql';
-import { LiveData, Service } from '@toeverything/infra';
+} from '@omnigraph/graphql';
+import { LiveData, Service } from '@omnigraph/infra';
 
 import type { McpCredentialStore } from '../stores/mcp-credential';
 

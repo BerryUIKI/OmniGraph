@@ -6,24 +6,24 @@ import {
   notify,
   Skeleton,
   useConfirmModal,
-} from '@affine/component';
+} from '@omnigraph/component';
 import {
   Pagination,
   SettingHeader,
-} from '@affine/component/setting-components';
-import { Avatar } from '@affine/component/ui/avatar';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { useNavigateHelper } from '@affine/core/components/hooks/use-navigate-helper';
-import { BackupService } from '@affine/core/modules/backup/services';
-import { toArrayBuffer } from '@affine/core/utils/array-buffer';
-import { i18nTime, useI18n } from '@affine/i18n';
-import track from '@affine/track';
+} from '@omnigraph/component/setting-components';
+import { Avatar } from '@omnigraph/component/ui/avatar';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { useNavigateHelper } from '@omnigraph/core/components/hooks/use-navigate-helper';
+import { BackupService } from '@omnigraph/core/modules/backup/services';
+import { toArrayBuffer } from '@omnigraph/core/utils/array-buffer';
+import { i18nTime, useI18n } from '@omnigraph/i18n';
+import track from '@omnigraph/track';
 import {
   DeleteIcon,
   LocalWorkspaceIcon,
   MoreVerticalIcon,
 } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import bytes from 'bytes';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 

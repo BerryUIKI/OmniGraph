@@ -1,13 +1,13 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-import type { Memento } from '@toeverything/infra';
+import type { Memento } from '@omnigraph/infra';
 import {
   backoffRetry,
   effect,
   exhaustMapWithTrailing,
   fromPromise,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import { debounceTime, Observable, timeout } from 'rxjs';
 
 import { logger } from '../logger';

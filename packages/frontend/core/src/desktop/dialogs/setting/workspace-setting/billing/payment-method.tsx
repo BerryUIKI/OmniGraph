@@ -1,12 +1,12 @@
-import { Button, notify } from '@affine/component';
-import { SettingRow } from '@affine/component/setting-components';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { useMutation } from '@affine/core/components/hooks/use-mutation';
-import { UrlService } from '@affine/core/modules/url';
-import { UserFriendlyError } from '@affine/error';
-import { createCustomerPortalMutation } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
-import { useService } from '@toeverything/infra';
+import { Button, notify } from '@omnigraph/component';
+import { SettingRow } from '@omnigraph/component/setting-components';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { useMutation } from '@omnigraph/core/components/hooks/use-mutation';
+import { UrlService } from '@omnigraph/core/modules/url';
+import { UserFriendlyError } from '@omnigraph/error';
+import { createCustomerPortalMutation } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
+import { useService } from '@omnigraph/infra';
 
 import * as styles from './styles.css';
 

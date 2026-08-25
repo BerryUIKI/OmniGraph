@@ -1,20 +1,20 @@
-import { notify } from '@affine/component';
+import { notify } from '@omnigraph/component';
 import {
   generateUrl,
   type UseSharingUrl,
-} from '@affine/core/components/hooks/affine/use-share-url';
-import { ServerService } from '@affine/core/modules/cloud';
-import { EditorService } from '@affine/core/modules/editor';
-import { copyLinkToBlockStdScopeClipboard } from '@affine/core/utils/clipboard';
-import { I18n } from '@affine/i18n';
-import { track } from '@affine/track';
+} from '@omnigraph/core/components/hooks/affine/use-share-url';
+import { ServerService } from '@omnigraph/core/modules/cloud';
+import { EditorService } from '@omnigraph/core/modules/editor';
+import { copyLinkToBlockStdScopeClipboard } from '@omnigraph/core/utils/clipboard';
+import { I18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import {
   menu,
   type MenuOptions,
 } from '@blocksuite/affine/components/context-menu';
 import type { DatabaseBlockModel } from '@blocksuite/affine/model';
 import { LinkIcon } from '@blocksuite/icons/lit';
-import type { FrameworkProvider } from '@toeverything/infra';
+import type { FrameworkProvider } from '@omnigraph/infra';
 
 export function createDatabaseOptionsConfig(framework: FrameworkProvider) {
   return {

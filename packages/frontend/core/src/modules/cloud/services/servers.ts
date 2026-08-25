@@ -1,5 +1,5 @@
-import { Unreachable } from '@affine/env/constant';
-import { LiveData, ObjectPool, Service } from '@toeverything/infra';
+import { Unreachable } from '@omnigraph/env/constant';
+import { LiveData, ObjectPool, Service } from '@omnigraph/infra';
 import { nanoid } from 'nanoid';
 import { Observable, switchMap } from 'rxjs';
 

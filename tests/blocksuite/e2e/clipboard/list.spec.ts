@@ -1,6 +1,6 @@
 import type { BlockSnapshot } from '@blocksuite/store';
 import { expect } from '@playwright/test';
-import { lightThemeV2 } from '@toeverything/theme/v2';
+import { lightThemeV2 } from '@omnigraph/theme/v2';
 
 import { initDatabaseColumn } from '../database/actions.js';
 import {

@@ -6,20 +6,20 @@ import {
   MenuTrigger,
   notify,
   RowInput,
-} from '@affine/component';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
+} from '@omnigraph/component';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
 import {
   DocGrantedUsersService,
   type Member,
   MemberSearchService,
-} from '@affine/core/modules/permissions';
-import { UserFriendlyError } from '@affine/error';
-import { DocRole, WorkspaceMemberStatus } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
+} from '@omnigraph/core/modules/permissions';
+import { UserFriendlyError } from '@omnigraph/error';
+import { DocRole, WorkspaceMemberStatus } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import { ArrowLeftBigIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import clsx from 'clsx';
 import { debounce } from 'lodash-es';
 import {

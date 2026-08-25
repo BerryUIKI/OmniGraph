@@ -1,12 +1,12 @@
 {
-  "name": "@affine-test/affine-mobile",
+  "name": "@omnigraph-test/affine-mobile",
   "private": true,
   "type": "module",
   "scripts": {
     "e2e": "yarn playwright test"
   },
   "devDependencies": {
-    "@affine-test/kit": "workspace:*",
+    "@omnigraph-test/kit": "workspace:*",
     "@playwright/test": "=1.58.2"
   },
   "version": "0.27.0"

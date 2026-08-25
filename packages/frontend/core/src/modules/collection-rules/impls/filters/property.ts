@@ -1,5 +1,5 @@
-import type { WorkspacePropertyService } from '@affine/core/modules/workspace-property';
-import { Service } from '@toeverything/infra';
+import type { WorkspacePropertyService } from '@omnigraph/core/modules/workspace-property';
+import { Service } from '@omnigraph/infra';
 import { type Observable, switchMap } from 'rxjs';
 
 import { FilterProvider } from '../../provider';

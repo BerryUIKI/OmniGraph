@@ -48,6 +48,7 @@ export enum NodeEnv {
 }
 
 export enum DeploymentType {
+  OmniGraph = 'omnigraph',
   Affine = 'affine',
   Selfhosted = 'selfhosted',
 }
@@ -65,7 +66,10 @@ export type AppEnv = {
 };
 
 globalThis.CLS_REQUEST_HOST = 'CLS_REQUEST_HOST';
-globalThis.CUSTOM_CONFIG_PATH = join(homedir(), '.affine/config');
+globalThis.CUSTOM_CONFIG_PATH =
+  process.env.OMNIGRAPH_CONFIG_PATH ||
+  process.env.AFFINE_CONFIG_PATH ||
+  join(homedir(), '.omnigraph/config');
 globalThis.readEnv = function readEnv<T>(
   env: string,
   defaultValue: T,
@@ -90,13 +94,13 @@ globalThis.readEnv = function readEnv<T>(
 export class Env implements AppEnv {
   NODE_ENV = (process.env.NODE_ENV ?? NodeEnv.Production) as NodeEnv;
   NAMESPACE = readEnv(
-    'AFFINE_ENV',
-    Namespace.Production,
+    'OMNIGRAPH_ENV',
+    readEnv('AFFINE_ENV', Namespace.Production, Object.values(Namespace)),
     Object.values(Namespace)
   );
   DEPLOYMENT_TYPE = readEnv(
     'DEPLOYMENT_TYPE',
-    this.dev ? DeploymentType.Affine : DeploymentType.Selfhosted,
+    this.dev ? DeploymentType.OmniGraph : DeploymentType.Selfhosted,
     Object.values(DeploymentType)
   );
   FLAVOR = readEnv('SERVER_FLAVOR', Flavor.AllInOne, Object.values(Flavor));

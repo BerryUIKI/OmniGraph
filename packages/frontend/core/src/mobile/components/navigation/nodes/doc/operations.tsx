@@ -4,20 +4,20 @@ import {
   MenuSub,
   toast,
   useConfirmModal,
-} from '@affine/component';
-import { usePageHelper } from '@affine/core/blocksuite/block-suite-page-list/utils';
-import { Guard } from '@affine/core/components/guard';
-import { useBlockSuiteMetaHelper } from '@affine/core/components/hooks/affine/use-block-suite-meta-helper';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { IsFavoriteIcon } from '@affine/core/components/pure/icons';
-import type { NodeOperation } from '@affine/core/desktop/components/navigation-panel';
-import { DocsService } from '@affine/core/modules/doc';
-import { CompatibleFavoriteItemsAdapter } from '@affine/core/modules/favorite';
-import { WorkbenchService } from '@affine/core/modules/workbench';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { preventDefault } from '@affine/core/utils';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
+} from '@omnigraph/component';
+import { usePageHelper } from '@omnigraph/core/blocksuite/block-suite-page-list/utils';
+import { Guard } from '@omnigraph/core/components/guard';
+import { useBlockSuiteMetaHelper } from '@omnigraph/core/components/hooks/affine/use-block-suite-meta-helper';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { IsFavoriteIcon } from '@omnigraph/core/components/pure/icons';
+import type { NodeOperation } from '@omnigraph/core/desktop/components/navigation-panel';
+import { DocsService } from '@omnigraph/core/modules/doc';
+import { CompatibleFavoriteItemsAdapter } from '@omnigraph/core/modules/favorite';
+import { WorkbenchService } from '@omnigraph/core/modules/workbench';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { preventDefault } from '@omnigraph/core/utils';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import {
   DeleteIcon,
   DuplicateIcon,
@@ -25,7 +25,7 @@ import {
   LinkedPageIcon,
   OpenInNewIcon,
 } from '@blocksuite/icons/rc';
-import { useLiveData, useService, useServices } from '@toeverything/infra';
+import { useLiveData, useService, useServices } from '@omnigraph/infra';
 import { useCallback, useMemo } from 'react';
 
 import { DocFrameScope, DocInfoSheet } from '../../../doc-info';

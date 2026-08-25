@@ -1,9 +1,9 @@
-import { FavoriteTag } from '@affine/core/components/page-list';
-import { CompatibleFavoriteItemsAdapter } from '@affine/core/modules/favorite';
-import { toast } from '@affine/core/utils';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
-import { useLiveData, useService } from '@toeverything/infra';
+import { FavoriteTag } from '@omnigraph/core/components/page-list';
+import { CompatibleFavoriteItemsAdapter } from '@omnigraph/core/modules/favorite';
+import { toast } from '@omnigraph/core/utils';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback } from 'react';
 
 export interface FavoriteButtonProps {

@@ -1,5 +1,5 @@
-import { TagService } from '@affine/core/modules/tag';
-import { useLiveData, useService } from '@toeverything/infra';
+import { TagService } from '@omnigraph/core/modules/tag';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useState } from 'react';
 
 import { TagRenameDialog } from '../../../components/navigation/nodes/tag/dialog';

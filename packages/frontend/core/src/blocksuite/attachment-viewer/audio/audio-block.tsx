@@ -3,21 +3,21 @@ import {
   Button,
   Tooltip,
   useConfirmModal,
-} from '@affine/component';
-import { AudioPlayer } from '@affine/component/ui/audio-player';
-import { useEnableAI } from '@affine/core/components/hooks/affine/use-enable-ai';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { useSeekTime } from '@affine/core/components/hooks/use-seek-time';
-import { CurrentServerScopeProvider } from '@affine/core/components/providers/current-server-scope';
-import { PublicUserLabel } from '@affine/core/modules/cloud/views/public-user';
-import { GlobalDialogService } from '@affine/core/modules/dialogs';
-import type { AudioAttachmentBlock } from '@affine/core/modules/media/entities/audio-attachment-block';
-import { AudioAttachmentService } from '@affine/core/modules/media/services/audio-attachment';
-import { Trans, useI18n } from '@affine/i18n';
-import track from '@affine/track';
+} from '@omnigraph/component';
+import { AudioPlayer } from '@omnigraph/component/ui/audio-player';
+import { useEnableAI } from '@omnigraph/core/components/hooks/affine/use-enable-ai';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { useSeekTime } from '@omnigraph/core/components/hooks/use-seek-time';
+import { CurrentServerScopeProvider } from '@omnigraph/core/components/providers/current-server-scope';
+import { PublicUserLabel } from '@omnigraph/core/modules/cloud/views/public-user';
+import { GlobalDialogService } from '@omnigraph/core/modules/dialogs';
+import type { AudioAttachmentBlock } from '@omnigraph/core/modules/media/entities/audio-attachment-block';
+import { AudioAttachmentService } from '@omnigraph/core/modules/media/services/audio-attachment';
+import { Trans, useI18n } from '@omnigraph/i18n';
+import track from '@omnigraph/track';
 import type { AttachmentBlockModel } from '@blocksuite/affine/model';
 import { ResetIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import bytes from 'bytes';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 

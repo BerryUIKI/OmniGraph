@@ -1,11 +1,11 @@
-import { Button, IconButton, Loading, notify } from '@affine/component';
-import { AuthPageContainer } from '@affine/component/auth-components';
-import { SelfhostGenerateLicenseService } from '@affine/core/modules/cloud';
-import { OpenInAppService } from '@affine/core/modules/open-in-app';
-import { copyTextToClipboard } from '@affine/core/utils/clipboard';
-import { Trans, useI18n } from '@affine/i18n';
+import { Button, IconButton, Loading, notify } from '@omnigraph/component';
+import { AuthPageContainer } from '@omnigraph/component/auth-components';
+import { SelfhostGenerateLicenseService } from '@omnigraph/core/modules/cloud';
+import { OpenInAppService } from '@omnigraph/core/modules/open-in-app';
+import { copyTextToClipboard } from '@omnigraph/core/utils/clipboard';
+import { Trans, useI18n } from '@omnigraph/i18n';
 import { CopyIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useEffect } from 'react';
 import { useSearchParams } from 'react-router-dom';
 

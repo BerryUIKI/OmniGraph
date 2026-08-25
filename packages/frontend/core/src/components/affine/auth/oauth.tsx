@@ -1,18 +1,18 @@
-import { Button } from '@affine/component/ui/button';
-import { notify } from '@affine/component/ui/notification';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { AuthService, ServerService } from '@affine/core/modules/cloud';
-import { UrlService } from '@affine/core/modules/url';
-import { UserFriendlyError } from '@affine/error';
-import { OAuthProviderType } from '@affine/graphql';
-import track from '@affine/track';
+import { Button } from '@omnigraph/component/ui/button';
+import { notify } from '@omnigraph/component/ui/notification';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { AuthService, ServerService } from '@omnigraph/core/modules/cloud';
+import { UrlService } from '@omnigraph/core/modules/url';
+import { UserFriendlyError } from '@omnigraph/error';
+import { OAuthProviderType } from '@omnigraph/graphql';
+import track from '@omnigraph/track';
 import {
   AppleIcon,
   GithubIcon,
   GoogleIcon,
   LockIcon,
 } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { type ReactElement, type SVGAttributes, useCallback } from 'react';
 
 const OAuthProviderMap: Record<

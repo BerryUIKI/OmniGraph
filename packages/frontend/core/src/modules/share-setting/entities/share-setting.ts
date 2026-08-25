@@ -1,10 +1,10 @@
-import { DebugLogger } from '@affine/debug';
+import { DebugLogger } from '@omnigraph/debug';
 import type {
   RealtimeTopicEventOf,
   WorkspaceConfigSnapshot,
   WorkspaceInviteLinkSnapshot,
-} from '@affine/realtime';
-import { Entity, LiveData } from '@toeverything/infra';
+} from '@omnigraph/realtime';
+import { Entity, LiveData } from '@omnigraph/infra';
 
 import { RealtimeLiveQuery } from '../../cloud/realtime/live-query';
 import type { WorkspaceService } from '../../workspace';

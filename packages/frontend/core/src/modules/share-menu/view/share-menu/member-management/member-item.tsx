@@ -7,20 +7,20 @@ import {
   notify,
   Tooltip,
   useConfirmModal,
-} from '@affine/component';
-import { useGuard } from '@affine/core/components/guard';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { DocService } from '@affine/core/modules/doc';
+} from '@omnigraph/component';
+import { useGuard } from '@omnigraph/core/components/guard';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { DocService } from '@omnigraph/core/modules/doc';
 import {
   DocGrantedUsersService,
   type GrantedUser,
   WorkspacePermissionService,
-} from '@affine/core/modules/permissions';
-import { UserFriendlyError } from '@affine/error';
-import { DocRole } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
-import track from '@affine/track';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/core/modules/permissions';
+import { UserFriendlyError } from '@omnigraph/error';
+import { DocRole } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
+import track from '@omnigraph/track';
+import { useLiveData, useService } from '@omnigraph/infra';
 import clsx from 'clsx';
 import { useCallback, useMemo } from 'react';
 

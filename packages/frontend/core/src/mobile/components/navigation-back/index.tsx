@@ -2,9 +2,9 @@ import {
   IconButton,
   type IconButtonProps,
   useIsInsideModal,
-} from '@affine/component';
+} from '@omnigraph/component';
 import { ArrowLeftSmallIcon, CloseIcon } from '@blocksuite/icons/rc';
-import { useService } from '@toeverything/infra';
+import { useService } from '@omnigraph/infra';
 import { useCallback, useMemo } from 'react';
 
 import { MobileBackCoordinator } from '../../modules/back-coordinator';

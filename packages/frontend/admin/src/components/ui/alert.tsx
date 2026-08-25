@@ -1,4 +1,4 @@
-import { cn } from '@affine/admin/utils';
+import { cn } from '@omnigraph/admin/utils';
 import { cva, type VariantProps } from 'class-variance-authority';
 import * as React from 'react';
 

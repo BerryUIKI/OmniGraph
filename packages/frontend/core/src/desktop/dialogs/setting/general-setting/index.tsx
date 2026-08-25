@@ -1,8 +1,8 @@
-import { UserFeatureService } from '@affine/core/modules/cloud/services/user-feature';
-import type { SettingTab } from '@affine/core/modules/dialogs/constant';
-import { FeatureFlagService } from '@affine/core/modules/feature-flag';
-import { MeetingSettingsService } from '@affine/core/modules/media/services/meeting-settings';
-import { useI18n } from '@affine/i18n';
+import { UserFeatureService } from '@omnigraph/core/modules/cloud/services/user-feature';
+import type { SettingTab } from '@omnigraph/core/modules/dialogs/constant';
+import { FeatureFlagService } from '@omnigraph/core/modules/feature-flag';
+import { MeetingSettingsService } from '@omnigraph/core/modules/media/services/meeting-settings';
+import { useI18n } from '@omnigraph/i18n';
 import {
   AppearanceIcon,
   ExperimentIcon,
@@ -13,7 +13,7 @@ import {
   NotificationIcon,
   PenIcon,
 } from '@blocksuite/icons/rc';
-import { useLiveData, useServices } from '@toeverything/infra';
+import { useLiveData, useServices } from '@omnigraph/infra';
 import { useEffect, useMemo } from 'react';
 
 import { AuthService, ServerService } from '../../../../modules/cloud';

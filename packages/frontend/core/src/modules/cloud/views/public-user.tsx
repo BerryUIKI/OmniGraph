@@ -1,7 +1,7 @@
-import { Avatar, Tooltip } from '@affine/component';
-import { useCurrentServerService } from '@affine/core/components/providers/current-server-scope';
-import { useI18n } from '@affine/i18n';
-import { useLiveData } from '@toeverything/infra';
+import { Avatar, Tooltip } from '@omnigraph/component';
+import { useCurrentServerService } from '@omnigraph/core/components/providers/current-server-scope';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData } from '@omnigraph/infra';
 import {
   type ComponentType,
   type CSSProperties,

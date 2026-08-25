@@ -2,8 +2,8 @@ import {
   type DocPermissionActions,
   GuardService,
   type WorkspacePermissionActions,
-} from '@affine/core/modules/permissions';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/core/modules/permissions';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useEffect, useMemo } from 'react';
 
 export const useGuard = <

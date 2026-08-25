@@ -1,19 +1,19 @@
-import { IconButton, Menu, MenuItem } from '@affine/component';
-import { Divider } from '@affine/component/ui/divider';
-import { useEnableCloud } from '@affine/core/components/hooks/affine/use-enable-cloud';
-import { useSignOut } from '@affine/core/components/hooks/affine/use-sign-out';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { useNavigateHelper } from '@affine/core/components/hooks/use-navigate-helper';
-import type { AuthAccountInfo, Server } from '@affine/core/modules/cloud';
-import { AuthService, ServersService } from '@affine/core/modules/cloud';
-import { GlobalDialogService } from '@affine/core/modules/dialogs';
-import { GlobalContextService } from '@affine/core/modules/global-context';
+import { IconButton, Menu, MenuItem } from '@omnigraph/component';
+import { Divider } from '@omnigraph/component/ui/divider';
+import { useEnableCloud } from '@omnigraph/core/components/hooks/affine/use-enable-cloud';
+import { useSignOut } from '@omnigraph/core/components/hooks/affine/use-sign-out';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { useNavigateHelper } from '@omnigraph/core/components/hooks/use-navigate-helper';
+import type { AuthAccountInfo, Server } from '@omnigraph/core/modules/cloud';
+import { AuthService, ServersService } from '@omnigraph/core/modules/cloud';
+import { GlobalDialogService } from '@omnigraph/core/modules/dialogs';
+import { GlobalContextService } from '@omnigraph/core/modules/global-context';
 import {
   type WorkspaceMetadata,
   WorkspaceService,
   WorkspacesService,
-} from '@affine/core/modules/workspace';
-import { useI18n } from '@affine/i18n';
+} from '@omnigraph/core/modules/workspace';
+import { useI18n } from '@omnigraph/i18n';
 import {
   AccountIcon,
   CloudWorkspaceIcon,
@@ -28,7 +28,7 @@ import {
   useLiveData,
   useService,
   useServiceOptional,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import { useCallback, useMemo } from 'react';
 
 import { WorkspaceCard } from '../../workspace-card';

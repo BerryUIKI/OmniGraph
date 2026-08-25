@@ -14,12 +14,12 @@ const setNativeSignIn = (implementation: ReturnType<typeof vi.fn>) => {
   });
 };
 
-vi.mock('@affine/component', () => ({
+vi.mock('@omnigraph/component', () => ({
   Modal: ({ open, children }: { open: boolean; children: ReactNode }) =>
     open ? <div role="dialog">{children}</div> : null,
 }));
 
-vi.mock('@toeverything/theme/v2', () => ({
+vi.mock('@omnigraph/theme/v2', () => ({
   cssVarV2: () => 'mock-color',
 }));
 

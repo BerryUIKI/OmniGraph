@@ -1,6 +1,6 @@
-import { ServersService } from '@affine/core/modules/cloud';
-import { GlobalContextService } from '@affine/core/modules/global-context';
-import { FrameworkScope, useLiveData, useService } from '@toeverything/infra';
+import { ServersService } from '@omnigraph/core/modules/cloud';
+import { GlobalContextService } from '@omnigraph/core/modules/global-context';
+import { FrameworkScope, useLiveData, useService } from '@omnigraph/infra';
 import { useMemo } from 'react';
 
 export const CurrentServerScopeProvider = ({

@@ -1,5 +1,5 @@
-import { getFeatureFlagSyncer } from '@affine/core/blocksuite/store-extensions/feature-flag/feature-flag-syncer';
-import { FeatureFlagService } from '@affine/core/modules/feature-flag';
+import { getFeatureFlagSyncer } from '@omnigraph/core/blocksuite/store-extensions/feature-flag/feature-flag-syncer';
+import { FeatureFlagService } from '@omnigraph/core/modules/feature-flag';
 import {
   type StoreExtensionContext,
   StoreExtensionProvider,

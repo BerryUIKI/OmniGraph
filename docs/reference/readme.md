@@ -4,4 +4,4 @@ This document is intended for developers who want to contribute to AFFiNE. It co
 
 ### The Infrastructure of AFFiNE
 
-see {@link @toeverything/infra!}
+see {@link @omnigraph/infra!}

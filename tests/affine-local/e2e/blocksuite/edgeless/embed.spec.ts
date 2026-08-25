@@ -1,18 +1,18 @@
-import { test } from '@affine-test/kit/playwright';
+import { test } from '@omnigraph-test/kit/playwright';
 import {
   clickEdgelessModeButton,
   dblclickNoteBody,
   locateEditorContainer,
   locateToolbar,
-} from '@affine-test/kit/utils/editor';
-import { pressEnter } from '@affine-test/kit/utils/keyboard';
-import { openHomePage } from '@affine-test/kit/utils/load-page';
+} from '@omnigraph-test/kit/utils/editor';
+import { pressEnter } from '@omnigraph-test/kit/utils/keyboard';
+import { openHomePage } from '@omnigraph-test/kit/utils/load-page';
 import {
   clickNewPageButton,
   type,
   waitForEditorLoad,
-} from '@affine-test/kit/utils/page-logic';
-import { isContainedInBoundingBox } from '@affine-test/kit/utils/utils';
+} from '@omnigraph-test/kit/utils/page-logic';
+import { isContainedInBoundingBox } from '@omnigraph-test/kit/utils/utils';
 import { expect } from '@playwright/test';
 
 test.beforeEach(async ({ page }) => {

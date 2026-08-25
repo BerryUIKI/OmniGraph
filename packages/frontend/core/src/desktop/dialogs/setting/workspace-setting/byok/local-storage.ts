@@ -1,4 +1,4 @@
-import { apis } from '@affine/electron-api';
+import { apis } from '@omnigraph/electron-api';
 
 import { capabilitiesFor } from './metadata';
 import {

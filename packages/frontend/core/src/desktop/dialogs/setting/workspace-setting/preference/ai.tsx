@@ -1,14 +1,14 @@
-import { Switch } from '@affine/component';
+import { Switch } from '@omnigraph/component';
 import {
   SettingRow,
   SettingWrapper,
-} from '@affine/component/setting-components';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { ServerService } from '@affine/core/modules/cloud';
-import { WorkspacePermissionService } from '@affine/core/modules/permissions';
-import { WorkspaceShareSettingService } from '@affine/core/modules/share-setting';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/component/setting-components';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { ServerService } from '@omnigraph/core/modules/cloud';
+import { WorkspacePermissionService } from '@omnigraph/core/modules/permissions';
+import { WorkspaceShareSettingService } from '@omnigraph/core/modules/share-setting';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 
 export const AiSetting = () => {
   const t = useI18n();

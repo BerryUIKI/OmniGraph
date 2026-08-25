@@ -1,6 +1,6 @@
-import type { FeatureFlagService } from '@affine/core/modules/feature-flag';
-import type { PeekViewService } from '@affine/core/modules/peek-view';
-import { I18n } from '@affine/i18n';
+import type { FeatureFlagService } from '@omnigraph/core/modules/feature-flag';
+import type { PeekViewService } from '@omnigraph/core/modules/peek-view';
+import { I18n } from '@omnigraph/i18n';
 import { WithDisposable } from '@blocksuite/affine/global/lit';
 import type { ColorScheme } from '@blocksuite/affine/model';
 import {

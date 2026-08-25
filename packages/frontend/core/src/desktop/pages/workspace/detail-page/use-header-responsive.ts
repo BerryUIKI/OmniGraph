@@ -1,7 +1,7 @@
-import { EditorService } from '@affine/core/modules/editor';
-import { WorkbenchService } from '@affine/core/modules/workbench';
-import { useViewPosition } from '@affine/core/modules/workbench/view/use-view-position';
-import { useLiveData, useService } from '@toeverything/infra';
+import { EditorService } from '@omnigraph/core/modules/editor';
+import { WorkbenchService } from '@omnigraph/core/modules/workbench';
+import { useViewPosition } from '@omnigraph/core/modules/workbench/view/use-view-position';
+import { useLiveData, useService } from '@omnigraph/infra';
 
 export const useDetailPageHeaderResponsive = (availableWidth: number) => {
   const mode = useLiveData(useService(EditorService).editor.mode$);

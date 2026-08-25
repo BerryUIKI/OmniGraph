@@ -1,8 +1,8 @@
 import type {
   AuthService,
   PublicUserService,
-} from '@affine/core/modules/cloud';
-import { UserFriendlyError } from '@affine/error';
+} from '@omnigraph/core/modules/cloud';
+import { UserFriendlyError } from '@omnigraph/error';
 import {
   type AffineUserInfo,
   UserServiceExtension,

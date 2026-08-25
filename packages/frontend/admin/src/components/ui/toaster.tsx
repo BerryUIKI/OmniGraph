@@ -5,7 +5,7 @@ import {
   ToastProvider,
   ToastTitle,
   ToastViewport,
-} from '@affine/admin/components/ui/toast';
+} from '@omnigraph/admin/components/ui/toast';
 
 import { useToast } from './use-toast';
 

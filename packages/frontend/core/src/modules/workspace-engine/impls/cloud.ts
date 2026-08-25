@@ -1,18 +1,18 @@
-import { toArrayBuffer } from '@affine/core/utils/array-buffer';
-import { DebugLogger } from '@affine/debug';
+import { toArrayBuffer } from '@omnigraph/core/utils/array-buffer';
+import { DebugLogger } from '@omnigraph/debug';
 import {
   createWorkspaceMutation,
   deleteWorkspaceMutation,
   getWorkspacesQuery,
   ServerDeploymentType,
   ServerFeature,
-} from '@affine/graphql';
+} from '@omnigraph/graphql';
 import type {
   BlobStorage,
   DocStorage,
   ListedBlobRecord,
-} from '@affine/nbstore';
-import { CloudBlobStorage, StaticCloudDocStorage } from '@affine/nbstore/cloud';
+} from '@omnigraph/nbstore';
+import { CloudBlobStorage, StaticCloudDocStorage } from '@omnigraph/nbstore/cloud';
 import {
   IndexedDBBlobStorage,
   IndexedDBBlobSyncStorage,
@@ -20,11 +20,11 @@ import {
   IndexedDBDocSyncStorage,
   IndexedDBIndexerStorage,
   IndexedDBIndexerSyncStorage,
-} from '@affine/nbstore/idb';
+} from '@omnigraph/nbstore/idb';
 import {
   IndexedDBV1BlobStorage,
   IndexedDBV1DocStorage,
-} from '@affine/nbstore/idb/v1';
+} from '@omnigraph/nbstore/idb/v1';
 import {
   SqliteBlobStorage,
   SqliteBlobSyncStorage,
@@ -32,12 +32,12 @@ import {
   SqliteDocSyncStorage,
   SqliteIndexerStorage,
   SqliteIndexerSyncStorage,
-} from '@affine/nbstore/sqlite';
+} from '@omnigraph/nbstore/sqlite';
 import {
   SqliteV1BlobStorage,
   SqliteV1DocStorage,
-} from '@affine/nbstore/sqlite/v1';
-import type { WorkerInitOptions } from '@affine/nbstore/worker/client';
+} from '@omnigraph/nbstore/sqlite/v1';
+import type { WorkerInitOptions } from '@omnigraph/nbstore/worker/client';
 import {
   catchErrorInto,
   effect,
@@ -48,7 +48,7 @@ import {
   onComplete,
   onStart,
   Service,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import { isEqual } from 'lodash-es';
 import { map, Observable, switchMap, tap } from 'rxjs';
 import {

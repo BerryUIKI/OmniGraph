@@ -1,7 +1,7 @@
-import { UserFriendlyError } from '@affine/error';
-import { type OAuthProviderType, ServerDeploymentType } from '@affine/graphql';
-import { track } from '@affine/track';
-import { OnEvent, Service } from '@toeverything/infra';
+import { UserFriendlyError } from '@omnigraph/error';
+import { type OAuthProviderType, ServerDeploymentType } from '@omnigraph/graphql';
+import { track } from '@omnigraph/track';
+import { OnEvent, Service } from '@omnigraph/infra';
 import { nanoid } from 'nanoid';
 import { distinctUntilChanged, map, skip, type Subscription } from 'rxjs';
 

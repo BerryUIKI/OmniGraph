@@ -1,5 +1,5 @@
-import { WorkbenchService } from '@affine/core/modules/workbench';
-import { useLiveData, useService } from '@toeverything/infra';
+import { WorkbenchService } from '@omnigraph/core/modules/workbench';
+import { useLiveData, useService } from '@omnigraph/infra';
 import clsx from 'clsx';
 import { useCallback, useEffect, useState } from 'react';
 

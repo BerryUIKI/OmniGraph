@@ -1,17 +1,17 @@
-import { useNavigateHelper } from '@affine/core/components/hooks/use-navigate-helper';
-import { AuthService } from '@affine/core/modules/cloud';
+import { useNavigateHelper } from '@omnigraph/core/components/hooks/use-navigate-helper';
+import { AuthService } from '@omnigraph/core/modules/cloud';
 import {
   buildAuthenticationDeepLink,
   buildOpenAppUrlRoute,
   normalizeOpenAppSignInNextParam,
-} from '@affine/core/modules/open-in-app';
-import { OpenInAppPage } from '@affine/core/modules/open-in-app/views/open-in-app-page';
+} from '@omnigraph/core/modules/open-in-app';
+import { OpenInAppPage } from '@omnigraph/core/modules/open-in-app/views/open-in-app-page';
 import {
   appSchemaUrl,
   appSchemes,
   channelToScheme,
-} from '@affine/core/utils/channel';
-import { useService } from '@toeverything/infra';
+} from '@omnigraph/core/utils/channel';
+import { useService } from '@omnigraph/infra';
 import { useCallback, useEffect, useRef } from 'react';
 import { useNavigate, useParams, useSearchParams } from 'react-router-dom';
 

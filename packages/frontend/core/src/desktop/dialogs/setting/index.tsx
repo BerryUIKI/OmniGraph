@@ -1,23 +1,23 @@
-import { Loading, Scrollable } from '@affine/component';
-import { WorkspaceDetailSkeleton } from '@affine/component/setting-components';
-import type { ModalProps } from '@affine/component/ui/modal';
-import { Modal } from '@affine/component/ui/modal';
+import { Loading, Scrollable } from '@omnigraph/component';
+import { WorkspaceDetailSkeleton } from '@omnigraph/component/setting-components';
+import type { ModalProps } from '@omnigraph/component/ui/modal';
+import { Modal } from '@omnigraph/component/ui/modal';
 import {
   AuthService,
   DefaultServerService,
   ServersService,
-} from '@affine/core/modules/cloud';
-import type { DialogComponentProps } from '@affine/core/modules/dialogs';
+} from '@omnigraph/core/modules/cloud';
+import type { DialogComponentProps } from '@omnigraph/core/modules/dialogs';
 import type {
   SettingTab,
   WORKSPACE_DIALOG_SCHEMA,
-} from '@affine/core/modules/dialogs/constant';
-import { GlobalContextService } from '@affine/core/modules/global-context';
-import { createIsland, type Island } from '@affine/core/utils/island';
-import { ServerDeploymentType } from '@affine/graphql';
-import { Trans, useTranslation } from '@affine/i18n';
+} from '@omnigraph/core/modules/dialogs/constant';
+import { GlobalContextService } from '@omnigraph/core/modules/global-context';
+import { createIsland, type Island } from '@omnigraph/core/utils/island';
+import { ServerDeploymentType } from '@omnigraph/graphql';
+import { Trans, useTranslation } from '@omnigraph/i18n';
 import { ContactWithUsIcon } from '@blocksuite/icons/rc';
-import { FrameworkScope, useLiveData, useService } from '@toeverything/infra';
+import { FrameworkScope, useLiveData, useService } from '@omnigraph/infra';
 import { debounce } from 'lodash-es';
 import {
   Suspense,

@@ -1,6 +1,6 @@
-import { IconButton } from '@affine/component';
-import { ExplorerNavigation } from '@affine/core/components/explorer/header/navigation';
-import { Header } from '@affine/core/components/pure/header';
+import { IconButton } from '@omnigraph/component';
+import { ExplorerNavigation } from '@omnigraph/core/components/explorer/header/navigation';
+import { Header } from '@omnigraph/core/components/pure/header';
 import { PlusIcon } from '@blocksuite/icons/rc';
 import clsx from 'clsx';
 

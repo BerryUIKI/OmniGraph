@@ -1,12 +1,12 @@
-import { IconButton, Menu } from '@affine/component';
+import { IconButton, Menu } from '@omnigraph/component';
 import {
   CollectionRulesService,
   type FilterParams,
-} from '@affine/core/modules/collection-rules';
-import { ShareDocsListService } from '@affine/core/modules/share-doc';
-import { Trans, useI18n } from '@affine/i18n';
+} from '@omnigraph/core/modules/collection-rules';
+import { ShareDocsListService } from '@omnigraph/core/modules/share-doc';
+import { Trans, useI18n } from '@omnigraph/i18n';
 import { FilterIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useServices } from '@toeverything/infra';
+import { useLiveData, useServices } from '@omnigraph/infra';
 import { memo, type ReactNode, useCallback, useEffect, useState } from 'react';
 
 import {

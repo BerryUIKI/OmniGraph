@@ -1,16 +1,16 @@
-import { DefaultServerService } from '@affine/core/modules/cloud';
-import { DesktopApiService } from '@affine/core/modules/desktop-api';
-import { WorkspacesService } from '@affine/core/modules/workspace';
+import { DefaultServerService } from '@omnigraph/core/modules/cloud';
+import { DesktopApiService } from '@omnigraph/core/modules/desktop-api';
+import { WorkspacesService } from '@omnigraph/core/modules/workspace';
 import {
   buildShowcaseWorkspace,
   createFirstAppData,
-} from '@affine/core/utils/first-app-data';
-import { ServerFeature } from '@affine/graphql';
+} from '@omnigraph/core/utils/first-app-data';
+import { ServerFeature } from '@omnigraph/graphql';
 import {
   useLiveData,
   useService,
   useServiceOptional,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import {
   type ReactNode,
   useCallback,

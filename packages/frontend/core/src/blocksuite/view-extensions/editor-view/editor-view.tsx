@@ -1,17 +1,17 @@
-import type { ConfirmModalProps, ElementOrFactory } from '@affine/component';
+import type { ConfirmModalProps, ElementOrFactory } from '@omnigraph/component';
 import {
   AffinePageReference,
   AffineSharedPageReference,
-} from '@affine/core/components/affine/reference-link';
-import { DocService, DocsService } from '@affine/core/modules/doc';
-import { EditorService } from '@affine/core/modules/editor';
-import { toDocSearchParams } from '@affine/core/modules/navigation';
-import { WorkspaceService } from '@affine/core/modules/workspace';
+} from '@omnigraph/core/components/affine/reference-link';
+import { DocService, DocsService } from '@omnigraph/core/modules/doc';
+import { EditorService } from '@omnigraph/core/modules/editor';
+import { toDocSearchParams } from '@omnigraph/core/modules/navigation';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
 import {
   type ViewExtensionContext,
   ViewExtensionProvider,
 } from '@blocksuite/affine/ext-loader';
-import { FrameworkProvider } from '@toeverything/infra';
+import { FrameworkProvider } from '@omnigraph/infra';
 import type { TemplateResult } from 'lit';
 import { z } from 'zod';
 

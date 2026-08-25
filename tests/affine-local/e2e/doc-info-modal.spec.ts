@@ -1,5 +1,5 @@
-import { test } from '@affine-test/kit/playwright';
-import { openHomePage } from '@affine-test/kit/utils/load-page';
+import { test } from '@omnigraph-test/kit/playwright';
+import { openHomePage } from '@omnigraph-test/kit/utils/load-page';
 import {
   clickNewPageButton,
   clickPageMoreActions,
@@ -7,7 +7,7 @@ import {
   getPageByTitle,
   getPageOperationButton,
   waitForEmptyEditor,
-} from '@affine-test/kit/utils/page-logic';
+} from '@omnigraph-test/kit/utils/page-logic';
 import {
   addCustomProperty,
   closeTagsEditor,
@@ -15,8 +15,8 @@ import {
   expectTagsVisible,
   filterTags,
   removeSelectedTag,
-} from '@affine-test/kit/utils/properties';
-import { getCurrentDocIdFromUrl } from '@affine-test/kit/utils/url';
+} from '@omnigraph-test/kit/utils/properties';
+import { getCurrentDocIdFromUrl } from '@omnigraph-test/kit/utils/url';
 import { expect, type Page } from '@playwright/test';
 
 const searchAndCreateTag = async (page: Page, name: string) => {

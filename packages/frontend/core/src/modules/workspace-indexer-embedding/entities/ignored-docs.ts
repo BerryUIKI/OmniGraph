@@ -1,4 +1,4 @@
-import type { WorkspaceService } from '@affine/core/modules/workspace';
+import type { WorkspaceService } from '@omnigraph/core/modules/workspace';
 import {
   catchErrorInto,
   effect,
@@ -8,7 +8,7 @@ import {
   onComplete,
   onStart,
   smartRetry,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import { EMPTY } from 'rxjs';
 import { exhaustMap, mergeMap } from 'rxjs/operators';
 

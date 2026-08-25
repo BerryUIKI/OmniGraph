@@ -1,4 +1,4 @@
-import serverNativeModule from '@affine/server-native';
+import serverNativeModule from '@omnigraph/server-native';
 
 import { EMBEDDING_DIMENSIONS } from '../../models';
 

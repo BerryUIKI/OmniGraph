@@ -1,5 +1,5 @@
-import { NumberValue } from '@affine/core/components/workspace-property-types/number';
-import { useLiveData } from '@toeverything/infra';
+import { NumberValue } from '@omnigraph/core/components/workspace-property-types/number';
+import { useLiveData } from '@omnigraph/infra';
 
 import type { DatabaseCellRendererProps } from '../../../types';
 

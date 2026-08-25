@@ -1,4 +1,4 @@
-import { useI18n } from '@affine/i18n';
+import { useI18n } from '@omnigraph/i18n';
 import { useMemo } from 'react';
 
 export const useNavConfig = () => {

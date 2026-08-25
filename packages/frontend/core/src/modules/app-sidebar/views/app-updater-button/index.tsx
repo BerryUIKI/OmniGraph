@@ -1,15 +1,15 @@
-import { Tooltip } from '@affine/component';
-import { useCatchEventCallback } from '@affine/core/components/hooks/use-catch-event-hook';
-import { UrlService } from '@affine/core/modules/url';
-import { Unreachable } from '@affine/env/constant';
-import { useI18n } from '@affine/i18n';
+import { Tooltip } from '@omnigraph/component';
+import { useCatchEventCallback } from '@omnigraph/core/components/hooks/use-catch-event-hook';
+import { UrlService } from '@omnigraph/core/modules/url';
+import { Unreachable } from '@omnigraph/env/constant';
+import { useI18n } from '@omnigraph/i18n';
 import {
   CloseIcon,
   DownloadIcon,
   NewIcon,
   ResetIcon,
 } from '@blocksuite/icons/rc';
-import { useService } from '@toeverything/infra';
+import { useService } from '@omnigraph/infra';
 import clsx from 'clsx';
 import { useCallback, useMemo } from 'react';
 

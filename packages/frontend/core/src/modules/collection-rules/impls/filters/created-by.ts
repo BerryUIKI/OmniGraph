@@ -1,6 +1,6 @@
-import type { DocsService } from '@affine/core/modules/doc';
-import type { WorkspacePropertyFilter } from '@affine/core/modules/workspace-property';
-import { Service } from '@toeverything/infra';
+import type { DocsService } from '@omnigraph/core/modules/doc';
+import type { WorkspacePropertyFilter } from '@omnigraph/core/modules/workspace-property';
+import { Service } from '@omnigraph/infra';
 import { map, type Observable } from 'rxjs';
 
 import type { FilterProvider } from '../../provider';

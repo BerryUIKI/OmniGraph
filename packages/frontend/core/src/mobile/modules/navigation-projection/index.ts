@@ -1,16 +1,16 @@
-import { CollectionService } from '@affine/core/modules/collection';
-import { DocsService } from '@affine/core/modules/doc';
-import { DocsSearchService } from '@affine/core/modules/docs-search';
-import { FavoriteService } from '@affine/core/modules/favorite';
-import { GlobalContextService } from '@affine/core/modules/global-context';
-import { OrganizeService } from '@affine/core/modules/organize';
-import { GuardService } from '@affine/core/modules/permissions';
-import { TagService } from '@affine/core/modules/tag';
+import { CollectionService } from '@omnigraph/core/modules/collection';
+import { DocsService } from '@omnigraph/core/modules/doc';
+import { DocsSearchService } from '@omnigraph/core/modules/docs-search';
+import { FavoriteService } from '@omnigraph/core/modules/favorite';
+import { GlobalContextService } from '@omnigraph/core/modules/global-context';
+import { OrganizeService } from '@omnigraph/core/modules/organize';
+import { GuardService } from '@omnigraph/core/modules/permissions';
+import { TagService } from '@omnigraph/core/modules/tag';
 import {
   WorkspaceScope,
   WorkspaceService,
-} from '@affine/core/modules/workspace';
-import type { Framework } from '@toeverything/infra';
+} from '@omnigraph/core/modules/workspace';
+import type { Framework } from '@omnigraph/infra';
 
 import { MobileShellDataProjection } from './shell-data-projection';
 

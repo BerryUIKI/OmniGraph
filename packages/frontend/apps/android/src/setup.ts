@@ -1,6 +1,6 @@
-import '@affine/core/bootstrap/browser';
-import '@affine/component/theme';
-import '@affine/core/mobile/styles/mobile.css';
+import '@omnigraph/core/bootstrap/browser';
+import '@omnigraph/component/theme';
+import '@omnigraph/core/mobile/styles/mobile.css';
 import './proxy';
 
 import { viewportRuntimeConfig } from '@blocksuite/affine/std/gfx';

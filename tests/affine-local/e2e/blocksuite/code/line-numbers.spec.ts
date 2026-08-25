@@ -1,13 +1,13 @@
-import { test } from '@affine-test/kit/playwright';
-import { openHomePage } from '@affine-test/kit/utils/load-page';
+import { test } from '@omnigraph-test/kit/playwright';
+import { openHomePage } from '@omnigraph-test/kit/utils/load-page';
 import {
   addCodeBlock,
   waitForEditorLoad,
-} from '@affine-test/kit/utils/page-logic';
+} from '@omnigraph-test/kit/utils/page-logic';
 import {
   closeSettingModal,
   openEditorSetting,
-} from '@affine-test/kit/utils/setting';
+} from '@omnigraph-test/kit/utils/setting';
 import { expect, type Page } from '@playwright/test';
 
 import { initCodeBlockByOneStep, openCodeBlockMoreMenu } from './utils';

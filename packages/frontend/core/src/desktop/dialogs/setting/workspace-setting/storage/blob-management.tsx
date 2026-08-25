@@ -5,15 +5,15 @@ import {
   templateToString,
   useConfirmModal,
   useDisposable,
-} from '@affine/component';
-import { Pagination } from '@affine/component/setting-components';
-import { BlobManagementService } from '@affine/core/modules/blob-management/services';
-import { useI18n } from '@affine/i18n';
-import type { ListedBlobRecord } from '@affine/nbstore';
-import track from '@affine/track';
+} from '@omnigraph/component';
+import { Pagination } from '@omnigraph/component/setting-components';
+import { BlobManagementService } from '@omnigraph/core/modules/blob-management/services';
+import { useI18n } from '@omnigraph/i18n';
+import type { ListedBlobRecord } from '@omnigraph/nbstore';
+import track from '@omnigraph/track';
 import { getAttachmentFileIcon } from '@blocksuite/affine/components/icons';
 import { DeleteIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import bytes from 'bytes';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 

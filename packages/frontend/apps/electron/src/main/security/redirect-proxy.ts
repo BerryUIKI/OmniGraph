@@ -1,4 +1,4 @@
-import { isAllowedRedirectTarget } from '@toeverything/infra/utils';
+import { isAllowedRedirectTarget } from '@omnigraph/infra/utils';
 
 import { buildType, isDev } from '../config';
 

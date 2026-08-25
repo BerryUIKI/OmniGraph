@@ -1,5 +1,5 @@
 /* oxlint-disable typescript/no-non-null-assertion */
-import { Entity } from '@toeverything/infra';
+import { Entity } from '@omnigraph/infra';
 
 import type { DesktopApiProvider } from '../provider';
 

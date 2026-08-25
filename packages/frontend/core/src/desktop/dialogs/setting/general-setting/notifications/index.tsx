@@ -1,16 +1,16 @@
-import { notify, Switch } from '@affine/component';
+import { notify, Switch } from '@omnigraph/component';
 import {
   SettingHeader,
   SettingRow,
   SettingWrapper,
-} from '@affine/component/setting-components';
+} from '@omnigraph/component/setting-components';
 import {
   type UserSettings,
   UserSettingsService,
-} from '@affine/core/modules/cloud';
-import { UserFriendlyError } from '@affine/error';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/core/modules/cloud';
+import { UserFriendlyError } from '@omnigraph/error';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 
 import * as styles from './style.css';

@@ -1,8 +1,8 @@
-import { MenuItem } from '@affine/component';
-import { IsFavoriteIcon } from '@affine/core/components/pure/icons';
-import { CompatibleFavoriteItemsAdapter } from '@affine/core/modules/favorite';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+import { MenuItem } from '@omnigraph/component';
+import { IsFavoriteIcon } from '@omnigraph/core/components/pure/icons';
+import { CompatibleFavoriteItemsAdapter } from '@omnigraph/core/modules/favorite';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useMemo } from 'react';
 
 export const FavoriteFolderOperation = ({ id }: { id: string }) => {

@@ -1,24 +1,24 @@
-import { AffineContext } from '@affine/core/components/context';
-import { AppFallback } from '@affine/core/mobile/components/app-fallback';
-import { configureMobileModules } from '@affine/core/mobile/modules';
-import { HapticProvider } from '@affine/core/mobile/modules/haptics';
-import { VirtualKeyboardProvider } from '@affine/core/mobile/modules/virtual-keyboard';
-import { router } from '@affine/core/mobile/router';
-import { configureCommonModules } from '@affine/core/modules';
-import { I18nProvider } from '@affine/core/modules/i18n';
-import { LifecycleService } from '@affine/core/modules/lifecycle';
+import { AffineContext } from '@omnigraph/core/components/context';
+import { AppFallback } from '@omnigraph/core/mobile/components/app-fallback';
+import { configureMobileModules } from '@omnigraph/core/mobile/modules';
+import { HapticProvider } from '@omnigraph/core/mobile/modules/haptics';
+import { VirtualKeyboardProvider } from '@omnigraph/core/mobile/modules/virtual-keyboard';
+import { router } from '@omnigraph/core/mobile/router';
+import { configureCommonModules } from '@omnigraph/core/modules';
+import { I18nProvider } from '@omnigraph/core/modules/i18n';
+import { LifecycleService } from '@omnigraph/core/modules/lifecycle';
 import {
   configureLocalStorageStateStorageImpls,
   NbstoreProvider,
-} from '@affine/core/modules/storage';
-import { PopupWindowProvider } from '@affine/core/modules/url';
-import { configureBrowserWorkbenchModule } from '@affine/core/modules/workbench';
-import { configureBrowserWorkspaceFlavours } from '@affine/core/modules/workspace-engine';
-import { getWorkerUrl } from '@affine/env/worker';
-import { StoreManagerClient } from '@affine/nbstore/worker/client';
-import { setTelemetryTransport } from '@affine/track';
-import { Framework, FrameworkRoot, getCurrentStore } from '@toeverything/infra';
-import { OpClient } from '@toeverything/infra/op';
+} from '@omnigraph/core/modules/storage';
+import { PopupWindowProvider } from '@omnigraph/core/modules/url';
+import { configureBrowserWorkbenchModule } from '@omnigraph/core/modules/workbench';
+import { configureBrowserWorkspaceFlavours } from '@omnigraph/core/modules/workspace-engine';
+import { getWorkerUrl } from '@omnigraph/env/worker';
+import { StoreManagerClient } from '@omnigraph/nbstore/worker/client';
+import { setTelemetryTransport } from '@omnigraph/track';
+import { Framework, FrameworkRoot, getCurrentStore } from '@omnigraph/infra';
+import { OpClient } from '@omnigraph/infra/op';
 import { Suspense } from 'react';
 import { RouterProvider } from 'react-router-dom';
 

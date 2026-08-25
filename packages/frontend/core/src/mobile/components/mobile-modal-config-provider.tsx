@@ -1,5 +1,5 @@
-import { ModalConfigContext } from '@affine/component';
-import { useService } from '@toeverything/infra';
+import { ModalConfigContext } from '@omnigraph/component';
+import { useService } from '@omnigraph/infra';
 import { fallbackVar } from '@vanilla-extract/css';
 import { useCallback, useMemo } from 'react';
 

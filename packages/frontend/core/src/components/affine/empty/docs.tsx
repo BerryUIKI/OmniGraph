@@ -1,9 +1,9 @@
-import { TagService } from '@affine/core/modules/tag';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { inferOpenMode } from '@affine/core/utils';
-import { useI18n } from '@affine/i18n';
+import { TagService } from '@omnigraph/core/modules/tag';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { inferOpenMode } from '@omnigraph/core/utils';
+import { useI18n } from '@omnigraph/i18n';
 import { AllDocsIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { type MouseEvent, useCallback } from 'react';
 
 import { usePageHelper } from '../../../blocksuite/block-suite-page-list/utils';

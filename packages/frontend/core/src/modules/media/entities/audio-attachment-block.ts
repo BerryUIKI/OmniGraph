@@ -1,17 +1,17 @@
 import {
   TranscriptionBlockFlavour,
   type TranscriptionBlockModel,
-} from '@affine/core/blocksuite/ai/blocks/transcription-block/model';
-import { insertFromMarkdown } from '@affine/core/blocksuite/utils';
-import { preprocessAudioBlobForTranscription } from '@affine/core/utils/opus-encoding';
-import { DebugLogger } from '@affine/debug';
-import track from '@affine/track';
+} from '@omnigraph/core/blocksuite/ai/blocks/transcription-block/model';
+import { insertFromMarkdown } from '@omnigraph/core/blocksuite/utils';
+import { preprocessAudioBlobForTranscription } from '@omnigraph/core/utils/opus-encoding';
+import { DebugLogger } from '@omnigraph/debug';
+import track from '@omnigraph/track';
 import type { AttachmentBlockModel } from '@blocksuite/affine/model';
 import type { AffineTextAttributes } from '@blocksuite/affine/shared/types';
 import { type DeltaInsert, Text } from '@blocksuite/affine/store';
 import { computed } from '@preact/signals-core';
-import { Entity, LiveData } from '@toeverything/infra';
-import { cssVarV2 } from '@toeverything/theme/v2';
+import { Entity, LiveData } from '@omnigraph/infra';
+import { cssVarV2 } from '@omnigraph/theme/v2';
 
 import type { WorkspaceService } from '../../workspace';
 import type { AudioMediaManagerService } from '../services/audio-media-manager';

@@ -4,12 +4,12 @@ import {
   Input,
   Modal,
   notify,
-} from '@affine/component';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { IntegrationService } from '@affine/core/modules/integration';
-import { Trans, useI18n } from '@affine/i18n';
+} from '@omnigraph/component';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { IntegrationService } from '@omnigraph/core/modules/integration';
+import { Trans, useI18n } from '@omnigraph/i18n';
 import { ReadwiseLogoDuotoneIcon } from '@blocksuite/icons/rc';
-import { useService } from '@toeverything/infra';
+import { useService } from '@omnigraph/infra';
 import clsx from 'clsx';
 import {
   type FormEvent,

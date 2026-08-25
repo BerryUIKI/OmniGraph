@@ -1,5 +1,5 @@
-import type { SpaceType } from '@affine/nbstore';
-import { AsyncLock } from '@toeverything/infra/utils';
+import type { SpaceType } from '@omnigraph/nbstore';
+import { AsyncLock } from '@omnigraph/infra/utils';
 import { Subject } from 'rxjs';
 import { applyUpdate, Doc as YDoc } from 'yjs';
 

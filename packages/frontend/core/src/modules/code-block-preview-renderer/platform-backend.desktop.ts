@@ -1,4 +1,4 @@
-import { apis } from '@affine/electron-api';
+import { apis } from '@omnigraph/electron-api';
 
 import { renderClassicMermaidSvg } from './classic-mermaid';
 import { isMermaidWasmNativeRendererEnabled } from './runtime-config';

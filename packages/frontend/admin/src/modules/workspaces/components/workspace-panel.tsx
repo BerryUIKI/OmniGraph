@@ -2,16 +2,16 @@ import {
   Avatar,
   AvatarFallback,
   AvatarImage,
-} from '@affine/admin/components/ui/avatar';
-import { Input } from '@affine/admin/components/ui/input';
-import { Label } from '@affine/admin/components/ui/label';
-import { Separator } from '@affine/admin/components/ui/separator';
-import { Switch } from '@affine/admin/components/ui/switch';
+} from '@omnigraph/admin/components/ui/avatar';
+import { Input } from '@omnigraph/admin/components/ui/input';
+import { Label } from '@omnigraph/admin/components/ui/label';
+import { Separator } from '@omnigraph/admin/components/ui/separator';
+import { Switch } from '@omnigraph/admin/components/ui/switch';
 import {
   adminUpdateWorkspaceMutation,
   adminWorkspaceQuery,
   adminWorkspacesQuery,
-} from '@affine/graphql';
+} from '@omnigraph/graphql';
 import { AccountIcon } from '@blocksuite/icons/rc';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { toast } from 'sonner';

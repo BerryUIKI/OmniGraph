@@ -1,6 +1,6 @@
-import { test } from '@affine-test/kit/playwright';
-import { createRandomUser, loginUser } from '@affine-test/kit/utils/cloud';
-import { waitForEditorLoad } from '@affine-test/kit/utils/page-logic';
+import { test } from '@omnigraph-test/kit/playwright';
+import { createRandomUser, loginUser } from '@omnigraph-test/kit/utils/cloud';
+import { waitForEditorLoad } from '@omnigraph-test/kit/utils/page-logic';
 
 test.beforeEach(async ({ page }) => {
   const user = await createRandomUser();

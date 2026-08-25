@@ -1,5 +1,5 @@
-import { OverlayModal } from '@affine/component';
-import { useI18n } from '@affine/i18n';
+import { OverlayModal } from '@omnigraph/component';
+import { useI18n } from '@omnigraph/i18n';
 
 export const IssueFeedbackModal = ({
   open,

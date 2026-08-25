@@ -1,8 +1,8 @@
-import type { Collection } from '@affine/core/modules/collection';
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
-import { useI18n } from '@affine/i18n';
+import type { Collection } from '@omnigraph/core/modules/collection';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
+import { useI18n } from '@omnigraph/i18n';
 import { AllDocsIcon, FilterIcon } from '@blocksuite/icons/rc';
-import { useService } from '@toeverything/infra';
+import { useService } from '@omnigraph/infra';
 import { useCallback } from 'react';
 
 import { ActionButton } from './action-button';

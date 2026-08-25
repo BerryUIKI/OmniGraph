@@ -1,5 +1,5 @@
-import type { DocMode } from '@affine/graphql';
-import { Service } from '@toeverything/infra';
+import type { DocMode } from '@omnigraph/graphql';
+import { Service } from '@omnigraph/infra';
 
 import type { NotificationStore } from '../stores/notification';
 

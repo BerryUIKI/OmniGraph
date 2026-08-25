@@ -2,12 +2,12 @@ import {
   type ConfirmModalProps,
   notify,
   useConfirmModal,
-} from '@affine/component';
-import { AuthService, DefaultServerService } from '@affine/core/modules/cloud';
-import { UserFriendlyError } from '@affine/error';
-import { ServerFeature } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
-import { useService, useServices } from '@toeverything/infra';
+} from '@omnigraph/component';
+import { AuthService, DefaultServerService } from '@omnigraph/core/modules/cloud';
+import { UserFriendlyError } from '@omnigraph/error';
+import { ServerFeature } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
+import { useService, useServices } from '@omnigraph/infra';
 import { useCallback } from 'react';
 
 import { useNavigateHelper } from '../use-navigate-helper';

@@ -5,22 +5,22 @@ import {
   Menu,
   MenuItem,
   toast,
-} from '@affine/component';
-import { useQuery } from '@affine/core/components/hooks/use-query';
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
-import { WorkspacePermissionService } from '@affine/core/modules/permissions';
+} from '@omnigraph/component';
+import { useQuery } from '@omnigraph/core/components/hooks/use-query';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
+import { WorkspacePermissionService } from '@omnigraph/core/modules/permissions';
 import {
   getDocLastAccessedMembersQuery,
   getDocPageAnalyticsQuery,
-} from '@affine/graphql';
-import { i18nTime, useI18n } from '@affine/i18n';
+} from '@omnigraph/graphql';
+import { i18nTime, useI18n } from '@omnigraph/i18n';
 import {
   ArrowDownSmallIcon,
   CalendarPanelIcon,
   LockIcon,
 } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
-import { cssVar } from '@toeverything/theme';
+import { useLiveData, useService } from '@omnigraph/infra';
+import { cssVar } from '@omnigraph/theme';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import {
   Area,

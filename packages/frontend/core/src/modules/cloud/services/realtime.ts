@@ -1,6 +1,6 @@
-import { shallowEqual } from '@affine/component';
-import { ServerDeploymentType } from '@affine/graphql';
-import { LiveData, OnEvent, Service } from '@toeverything/infra';
+import { shallowEqual } from '@omnigraph/component';
+import { ServerDeploymentType } from '@omnigraph/graphql';
+import { LiveData, OnEvent, Service } from '@omnigraph/infra';
 
 import type { GlobalContextService } from '../../global-context';
 import { ApplicationStarted } from '../../lifecycle';

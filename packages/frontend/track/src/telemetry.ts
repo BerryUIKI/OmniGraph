@@ -1,4 +1,4 @@
-import { DebugLogger } from '@affine/debug';
+import { DebugLogger } from '@omnigraph/debug';
 
 export type TelemetryEvent = {
   schemaVersion: 1;

@@ -1,5 +1,5 @@
-import { sentry, tracker } from '@affine/track';
-import { APP_SETTINGS_STORAGE_KEY } from '@toeverything/infra/atom';
+import { sentry, tracker } from '@omnigraph/track';
+import { APP_SETTINGS_STORAGE_KEY } from '@omnigraph/infra/atom';
 
 tracker.init();
 sentry.init();

@@ -1,5 +1,5 @@
 /** @type {import('tailwindcss').Config} */
-const { baseTheme, themeToVar } = require('@toeverything/theme');
+const { baseTheme, themeToVar } = require('@omnigraph/theme');
 
 const themeVar = (key, fallback) =>
   `var(${themeToVar(key)}${fallback ? `, ${fallback}` : ''})`;

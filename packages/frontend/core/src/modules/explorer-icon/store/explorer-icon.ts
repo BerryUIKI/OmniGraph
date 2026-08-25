@@ -1,5 +1,5 @@
-import type { IconData } from '@affine/component';
-import { Store } from '@toeverything/infra';
+import type { IconData } from '@omnigraph/component';
+import { Store } from '@omnigraph/infra';
 
 import type { WorkspaceDBService } from '../../db';
 

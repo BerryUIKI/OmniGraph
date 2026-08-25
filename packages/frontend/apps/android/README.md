@@ -16,6 +16,6 @@ AFFiNE Android app.
 ## Build
 
 - yarn install
-- BUILD_TYPE=canary PUBLIC_PATH="/" yarn affine @affine/android build
-- yarn affine @affine/android cap sync
-- yarn affine @affine/android cap open android
+- BUILD_TYPE=canary PUBLIC_PATH="/" yarn affine @omnigraph/android build
+- yarn affine @omnigraph/android cap sync
+- yarn affine @omnigraph/android cap open android

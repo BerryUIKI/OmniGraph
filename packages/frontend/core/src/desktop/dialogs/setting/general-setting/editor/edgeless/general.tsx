@@ -1,9 +1,9 @@
-import { Menu, MenuItem, MenuTrigger, Switch } from '@affine/component';
-import { SettingRow } from '@affine/component/setting-components';
-import { EditorSettingService } from '@affine/core/modules/editor-setting';
-import type { EdgelessDefaultTheme } from '@affine/core/modules/editor-setting/schema';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+import { Menu, MenuItem, MenuTrigger, Switch } from '@omnigraph/component';
+import { SettingRow } from '@omnigraph/component/setting-components';
+import { EditorSettingService } from '@omnigraph/core/modules/editor-setting';
+import type { EdgelessDefaultTheme } from '@omnigraph/core/modules/editor-setting/schema';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useMemo } from 'react';
 
 import { menuTrigger } from '../style.css';

@@ -1,4 +1,4 @@
-import { Framework, LiveData } from '@toeverything/infra';
+import { Framework, LiveData } from '@omnigraph/infra';
 import { describe, expect, test, vi } from 'vitest';
 
 import { ValidatorProvider } from '../provider/validator';

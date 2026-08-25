@@ -1,5 +1,5 @@
-import type { DocCustomPropertyInfo } from '@affine/core/modules/db';
-import { useI18n } from '@affine/i18n';
+import type { DocCustomPropertyInfo } from '@omnigraph/core/modules/db';
+import { useI18n } from '@omnigraph/i18n';
 
 import { WorkspacePropertyTypes } from '../workspace-property-types';
 

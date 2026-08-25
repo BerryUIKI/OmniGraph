@@ -1,4 +1,4 @@
-import { LiveData, Service } from '@toeverything/infra';
+import { LiveData, Service } from '@omnigraph/infra';
 import { nanoid } from 'nanoid';
 
 import type { GLOBAL_DIALOG_SCHEMA } from '../constant';

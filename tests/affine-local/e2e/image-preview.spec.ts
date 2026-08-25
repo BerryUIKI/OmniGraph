@@ -1,14 +1,14 @@
 /* oxlint-disable unicorn/prefer-dom-node-dataset */
 import fs from 'node:fs';
 
-import { test } from '@affine-test/kit/playwright';
-import { importImage } from '@affine-test/kit/utils/image';
-import { openHomePage } from '@affine-test/kit/utils/load-page';
+import { test } from '@omnigraph-test/kit/playwright';
+import { importImage } from '@omnigraph-test/kit/utils/image';
+import { openHomePage } from '@omnigraph-test/kit/utils/load-page';
 import {
   clickNewPageButton,
   getBlockSuiteEditorTitle,
   waitForEditorLoad,
-} from '@affine-test/kit/utils/page-logic';
+} from '@omnigraph-test/kit/utils/page-logic';
 import type { Page } from '@playwright/test';
 import { expect } from '@playwright/test';
 

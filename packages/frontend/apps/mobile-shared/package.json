@@ -1,5 +1,5 @@
 {
-  "name": "@affine/mobile-shared",
+  "name": "@omnigraph/mobile-shared",
   "version": "0.27.0",
   "type": "module",
   "private": true,
@@ -13,7 +13,7 @@
     "./nbstore/payload": "./src/nbstore/payload.ts"
   },
   "dependencies": {
-    "@affine/core": "workspace:*",
+    "@omnigraph/core": "workspace:*",
     "@capacitor/core": "^8.4.2"
   },
   "devDependencies": {

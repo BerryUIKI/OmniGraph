@@ -1,5 +1,5 @@
-import { Separator } from '@affine/admin/components/ui/separator';
-import { adminWorkspaceQuery } from '@affine/graphql';
+import { Separator } from '@omnigraph/admin/components/ui/separator';
+import { adminWorkspaceQuery } from '@omnigraph/graphql';
 import { useMemo } from 'react';
 
 import { useQuery } from '../../../use-query';

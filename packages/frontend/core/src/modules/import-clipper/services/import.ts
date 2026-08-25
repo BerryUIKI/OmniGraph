@@ -1,6 +1,6 @@
-import { getStoreManager } from '@affine/core/blocksuite/manager/store';
+import { getStoreManager } from '@omnigraph/core/blocksuite/manager/store';
 import { MarkdownTransformer } from '@blocksuite/affine/widgets/linked-doc';
-import { Service } from '@toeverything/infra';
+import { Service } from '@omnigraph/infra';
 
 import { DocsService } from '../../doc';
 import {

@@ -1,16 +1,16 @@
-import { usePromptModal } from '@affine/component';
-import { useNavigateHelper } from '@affine/core/components/hooks/use-navigate-helper';
+import { usePromptModal } from '@omnigraph/component';
+import { useNavigateHelper } from '@omnigraph/core/components/hooks/use-navigate-helper';
 import {
   CollectionListHeader,
   VirtualizedCollectionList,
-} from '@affine/core/components/page-list';
+} from '@omnigraph/core/components/page-list';
 import {
   ViewIcon,
   ViewTitle,
-} from '@affine/core/modules/workbench/view/view-meta';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/core/modules/workbench/view/view-meta';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useState } from 'react';
 
 import { CollectionService } from '../../../../modules/collection';

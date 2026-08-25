@@ -1,22 +1,22 @@
-import { IconButton, observeIntersection } from '@affine/component';
+import { IconButton, observeIntersection } from '@omnigraph/component';
 import {
   type PDF,
   type PDFPage,
   PDFService,
   PDFStatus,
-} from '@affine/core/modules/pdf';
-import type { PDFMeta } from '@affine/core/modules/pdf/renderer';
-import type { PageSize } from '@affine/core/modules/pdf/renderer/types';
-import { LoadingSvg, PDFPageCanvas } from '@affine/core/modules/pdf/views';
-import { PeekViewService } from '@affine/core/modules/peek-view/services/peek-view';
-import { stopPropagation } from '@affine/core/utils';
+} from '@omnigraph/core/modules/pdf';
+import type { PDFMeta } from '@omnigraph/core/modules/pdf/renderer';
+import type { PageSize } from '@omnigraph/core/modules/pdf/renderer/types';
+import { LoadingSvg, PDFPageCanvas } from '@omnigraph/core/modules/pdf/views';
+import { PeekViewService } from '@omnigraph/core/modules/peek-view/services/peek-view';
+import { stopPropagation } from '@omnigraph/core/utils';
 import {
   ArrowDownSmallIcon,
   ArrowUpSmallIcon,
   AttachmentIcon,
   CenterPeekIcon,
 } from '@blocksuite/icons/rc';
-import { LiveData, useLiveData, useService } from '@toeverything/infra';
+import { LiveData, useLiveData, useService } from '@omnigraph/infra';
 import clsx from 'clsx';
 import { debounce } from 'lodash-es';
 import {

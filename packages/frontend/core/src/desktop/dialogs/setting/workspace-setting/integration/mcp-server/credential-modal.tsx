@@ -1,8 +1,8 @@
-import { Button, Input, Modal, notify } from '@affine/component';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import type { McpCredential } from '@affine/core/modules/cloud/services/mcp-credential';
-import { McpAccessMode } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
+import { Button, Input, Modal, notify } from '@omnigraph/component';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import type { McpCredential } from '@omnigraph/core/modules/cloud/services/mcp-credential';
+import { McpAccessMode } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
 import { useEffect, useState } from 'react';
 
 import * as styles from './setting-panel.css';

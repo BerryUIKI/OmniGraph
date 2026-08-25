@@ -4,8 +4,8 @@ import {
   type MenuProps,
   MenuTrigger,
   Tooltip,
-} from '@affine/component';
-import type { Server } from '@affine/core/modules/cloud';
+} from '@omnigraph/component';
+import type { Server } from '@omnigraph/core/modules/cloud';
 import { useMemo } from 'react';
 
 import { triggerStyle } from './style.css';

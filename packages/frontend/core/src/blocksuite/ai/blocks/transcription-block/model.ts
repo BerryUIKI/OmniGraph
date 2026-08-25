@@ -1,7 +1,7 @@
 import type {
   TranscriptionQualityInput,
   TranscriptionSourceAudioInput,
-} from '@affine/graphql';
+} from '@omnigraph/graphql';
 import {
   BlockModel,
   BlockSchemaExtension,

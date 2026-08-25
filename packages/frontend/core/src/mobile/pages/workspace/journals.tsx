@@ -1,12 +1,12 @@
 import {
   getDateFromUrl,
   JournalPlaceholder,
-} from '@affine/core/desktop/pages/workspace/journals';
-import { JournalService } from '@affine/core/modules/journal';
-import { ViewService, WorkbenchService } from '@affine/core/modules/workbench';
-import { i18nTime } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
-import { cssVarV2 } from '@toeverything/theme/v2';
+} from '@omnigraph/core/desktop/pages/workspace/journals';
+import { JournalService } from '@omnigraph/core/modules/journal';
+import { ViewService, WorkbenchService } from '@omnigraph/core/modules/workbench';
+import { i18nTime } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
+import { cssVarV2 } from '@omnigraph/theme/v2';
 import dayjs from 'dayjs';
 import { useCallback, useLayoutEffect, useState } from 'react';
 

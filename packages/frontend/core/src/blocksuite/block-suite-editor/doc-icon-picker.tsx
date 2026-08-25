@@ -1,9 +1,9 @@
-import { IconEditor, IconRenderer } from '@affine/component';
-import { EditorSettingService } from '@affine/core/modules/editor-setting';
-import { ExplorerIconService } from '@affine/core/modules/explorer-icon/services/explorer-icon';
-import { useI18n } from '@affine/i18n';
+import { IconEditor, IconRenderer } from '@omnigraph/component';
+import { EditorSettingService } from '@omnigraph/core/modules/editor-setting';
+import { ExplorerIconService } from '@omnigraph/core/modules/explorer-icon/services/explorer-icon';
+import { useI18n } from '@omnigraph/i18n';
 import { SmileSolidIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 
 import * as styles from './doc-icon-picker.css';
 

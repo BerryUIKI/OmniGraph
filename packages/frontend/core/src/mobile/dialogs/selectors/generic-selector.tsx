@@ -4,11 +4,11 @@ import {
   SafeArea,
   Scrollable,
   useThemeColorMeta,
-} from '@affine/component';
-import { PageHeader } from '@affine/core/mobile/components';
-import { useI18n } from '@affine/i18n';
+} from '@omnigraph/component';
+import { PageHeader } from '@omnigraph/core/mobile/components';
+import { useI18n } from '@omnigraph/i18n';
 import { ArrowRightSmallIcon } from '@blocksuite/icons/rc';
-import { cssVarV2 } from '@toeverything/theme/v2';
+import { cssVarV2 } from '@omnigraph/theme/v2';
 import {
   type ReactNode,
   type TouchEvent as ReactTouchEvent,

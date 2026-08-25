@@ -1,38 +1,38 @@
-import { observeResize, useConfirmModal } from '@affine/component';
+import { observeResize, useConfirmModal } from '@omnigraph/component';
 import {
   AIChatRuntime,
   createAIRequestService,
   useAIChatElement,
   useAIChatRuntime,
   WorkspaceAIChatSessionStrategy,
-} from '@affine/core/blocksuite/ai';
-import { AIChatContent } from '@affine/core/blocksuite/ai/components/ai-chat-content';
+} from '@omnigraph/core/blocksuite/ai';
+import { AIChatContent } from '@omnigraph/core/blocksuite/ai/components/ai-chat-content';
 import {
   AIChatTabs,
   AIChatToolbar,
   configureAIChatToolbar,
-} from '@affine/core/blocksuite/ai/components/ai-chat-toolbar';
-import { getViewManager } from '@affine/core/blocksuite/manager/view';
-import { NotificationServiceImpl } from '@affine/core/blocksuite/view-extensions/editor-view/notification-service';
-import { useAIChatConfig } from '@affine/core/components/hooks/affine/use-ai-chat-config';
-import { useAISpecs } from '@affine/core/components/hooks/affine/use-ai-specs';
-import { useAISubscribe } from '@affine/core/components/hooks/affine/use-ai-subscribe';
+} from '@omnigraph/core/blocksuite/ai/components/ai-chat-toolbar';
+import { getViewManager } from '@omnigraph/core/blocksuite/manager/view';
+import { NotificationServiceImpl } from '@omnigraph/core/blocksuite/view-extensions/editor-view/notification-service';
+import { useAIChatConfig } from '@omnigraph/core/components/hooks/affine/use-ai-chat-config';
+import { useAISpecs } from '@omnigraph/core/components/hooks/affine/use-ai-specs';
+import { useAISubscribe } from '@omnigraph/core/components/hooks/affine/use-ai-subscribe';
 import {
   AIDraftService,
   AIModelService,
   AIToolsConfigService,
-} from '@affine/core/modules/ai-button';
+} from '@omnigraph/core/modules/ai-button';
 import {
   EventSourceService,
   GraphQLService,
   ServerService,
   SubscriptionService,
-} from '@affine/core/modules/cloud';
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
-import { FeatureFlagService } from '@affine/core/modules/feature-flag';
-import { PeekViewService } from '@affine/core/modules/peek-view';
-import { NbstoreService } from '@affine/core/modules/storage';
-import { AppThemeService } from '@affine/core/modules/theme';
+} from '@omnigraph/core/modules/cloud';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
+import { FeatureFlagService } from '@omnigraph/core/modules/feature-flag';
+import { PeekViewService } from '@omnigraph/core/modules/peek-view';
+import { NbstoreService } from '@omnigraph/core/modules/storage';
+import { AppThemeService } from '@omnigraph/core/modules/theme';
 import {
   ViewBody,
   ViewHeader,
@@ -40,14 +40,14 @@ import {
   ViewService,
   ViewTitle,
   WorkbenchService,
-} from '@affine/core/modules/workbench';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { useI18n } from '@affine/i18n';
+} from '@omnigraph/core/modules/workbench';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { useI18n } from '@omnigraph/i18n';
 import { RefNodeSlotsProvider } from '@blocksuite/affine/inlines/reference';
 import { BlockStdScope } from '@blocksuite/affine/std';
 import type { Workspace } from '@blocksuite/affine/store';
 import { type Signal, signal } from '@preact/signals-core';
-import { useFramework, useService } from '@toeverything/infra';
+import { useFramework, useService } from '@omnigraph/infra';
 import { nanoid } from 'nanoid';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 

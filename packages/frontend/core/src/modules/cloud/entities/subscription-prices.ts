@@ -1,4 +1,4 @@
-import type { PricesQuery } from '@affine/graphql';
+import type { PricesQuery } from '@omnigraph/graphql';
 import {
   catchErrorInto,
   effect,
@@ -9,7 +9,7 @@ import {
   onComplete,
   onStart,
   smartRetry,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import { exhaustMap } from 'rxjs';
 
 import type { ServerService } from '../services/server';

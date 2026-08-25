@@ -1,5 +1,5 @@
-import { tracker } from '@affine/track';
-import { OnEvent, Service } from '@toeverything/infra';
+import { tracker } from '@omnigraph/track';
+import { OnEvent, Service } from '@omnigraph/infra';
 
 import { UserQuota } from '../entities/user-quota';
 import { AccountChanged } from '../events/account-changed';

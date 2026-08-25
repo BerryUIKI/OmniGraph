@@ -1,11 +1,11 @@
-import { Button } from '@affine/admin/components/ui/button';
-import { Checkbox } from '@affine/admin/components/ui/checkbox';
+import { Button } from '@omnigraph/admin/components/ui/button';
+import { Checkbox } from '@omnigraph/admin/components/ui/checkbox';
 import {
   Popover,
   PopoverContent,
   PopoverTrigger,
-} from '@affine/admin/components/ui/popover';
-import type { FeatureType } from '@affine/graphql';
+} from '@omnigraph/admin/components/ui/popover';
+import type { FeatureType } from '@omnigraph/graphql';
 import { useCallback } from 'react';
 
 type FeatureFilterPopoverProps = {

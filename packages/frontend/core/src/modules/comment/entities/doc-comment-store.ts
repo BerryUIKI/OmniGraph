@@ -10,12 +10,12 @@ import {
   updateCommentMutation,
   updateReplyMutation,
   uploadCommentAttachmentMutation,
-} from '@affine/graphql';
+} from '@omnigraph/graphql';
 import type {
   RealtimeSubscriptionReady,
   RealtimeTopicEventOf,
-} from '@affine/realtime';
-import { Entity } from '@toeverything/infra';
+} from '@omnigraph/realtime';
+import { Entity } from '@omnigraph/infra';
 import type { Observable } from 'rxjs';
 
 import type { DefaultServerService, WorkspaceServerService } from '../../cloud';

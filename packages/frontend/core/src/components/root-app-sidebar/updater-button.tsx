@@ -1,5 +1,5 @@
-import { useAppUpdater } from '@affine/core/components/hooks/use-app-updater';
-import { AppUpdaterButton } from '@affine/core/modules/app-sidebar/views';
+import { useAppUpdater } from '@omnigraph/core/components/hooks/use-app-updater';
+import { AppUpdaterButton } from '@omnigraph/core/modules/app-sidebar/views';
 import { Suspense } from 'react';
 
 const UpdaterButtonInner = () => {

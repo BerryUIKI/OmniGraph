@@ -1,11 +1,11 @@
-import { Button } from '@affine/component';
-import { AuthPageContainer } from '@affine/component/auth-components';
-import { useNavigateHelper } from '@affine/core/components/hooks/use-navigate-helper';
-import { GraphQLService } from '@affine/core/modules/cloud';
-import { UserFriendlyError } from '@affine/error';
-import { changeEmailMutation } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
-import { useService } from '@toeverything/infra';
+import { Button } from '@omnigraph/component';
+import { AuthPageContainer } from '@omnigraph/component/auth-components';
+import { useNavigateHelper } from '@omnigraph/core/components/hooks/use-navigate-helper';
+import { GraphQLService } from '@omnigraph/core/modules/cloud';
+import { UserFriendlyError } from '@omnigraph/error';
+import { changeEmailMutation } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
+import { useService } from '@omnigraph/infra';
 import { type FC, useEffect, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 

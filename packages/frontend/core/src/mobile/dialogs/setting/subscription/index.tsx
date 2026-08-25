@@ -1,9 +1,9 @@
-import { Button } from '@affine/component';
-import { AuthService, ServerService } from '@affine/core/modules/cloud';
-import { GlobalDialogService } from '@affine/core/modules/dialogs';
-import { NativePaywallService } from '@affine/core/modules/paywall';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+import { Button } from '@omnigraph/component';
+import { AuthService, ServerService } from '@omnigraph/core/modules/cloud';
+import { GlobalDialogService } from '@omnigraph/core/modules/dialogs';
+import { NativePaywallService } from '@omnigraph/core/modules/paywall';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback } from 'react';
 
 import proDiamond from '../assets/pro-diamond.png';

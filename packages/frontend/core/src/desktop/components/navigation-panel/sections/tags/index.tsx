@@ -1,11 +1,11 @@
-import { IconButton } from '@affine/component';
-import { RenameModal } from '@affine/component/rename-modal';
-import { NavigationPanelService } from '@affine/core/modules/navigation-panel';
-import { TagService } from '@affine/core/modules/tag';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
+import { IconButton } from '@omnigraph/component';
+import { RenameModal } from '@omnigraph/component/rename-modal';
+import { NavigationPanelService } from '@omnigraph/core/modules/navigation-panel';
+import { TagService } from '@omnigraph/core/modules/tag';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import { AddTagIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useServices } from '@toeverything/infra';
+import { useLiveData, useServices } from '@omnigraph/infra';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 
 import { CollapsibleSection } from '../../layouts/collapsible-section';

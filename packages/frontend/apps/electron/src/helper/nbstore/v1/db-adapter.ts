@@ -1,6 +1,6 @@
-import type { InsertRow } from '@affine/native';
-import { SqliteConnection } from '@affine/native';
-import type { ByteKVBehavior } from '@toeverything/infra/storage';
+import type { InsertRow } from '@omnigraph/native';
+import { SqliteConnection } from '@omnigraph/native';
+import type { ByteKVBehavior } from '@omnigraph/infra/storage';
 
 import { logger } from '../../logger';
 

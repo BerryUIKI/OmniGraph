@@ -4,23 +4,23 @@ import {
   Menu,
   PropertyCollapsibleContent,
   PropertyCollapsibleSection,
-} from '@affine/component';
-import { BacklinkGroups } from '@affine/core/blocksuite/block-suite-editor/bi-directional-link-panel';
-import { CreatePropertyMenuItems } from '@affine/core/components/properties/menu/create-doc-property';
-import { WorkspacePropertyRow } from '@affine/core/components/properties/table';
-import type { DocCustomPropertyInfo } from '@affine/core/modules/db';
-import { DocDatabaseBacklinkInfo } from '@affine/core/modules/doc-info';
+} from '@omnigraph/component';
+import { BacklinkGroups } from '@omnigraph/core/blocksuite/block-suite-editor/bi-directional-link-panel';
+import { CreatePropertyMenuItems } from '@omnigraph/core/components/properties/menu/create-doc-property';
+import { WorkspacePropertyRow } from '@omnigraph/core/components/properties/table';
+import type { DocCustomPropertyInfo } from '@omnigraph/core/modules/db';
+import { DocDatabaseBacklinkInfo } from '@omnigraph/core/modules/doc-info';
 import type {
   DatabaseRow,
   DatabaseValueCell,
-} from '@affine/core/modules/doc-info/types';
-import { DocLinksService } from '@affine/core/modules/doc-link';
-import { GuardService } from '@affine/core/modules/permissions';
-import { WorkspacePropertyService } from '@affine/core/modules/workspace-property';
-import { useI18n } from '@affine/i18n';
-import track from '@affine/track';
+} from '@omnigraph/core/modules/doc-info/types';
+import { DocLinksService } from '@omnigraph/core/modules/doc-link';
+import { GuardService } from '@omnigraph/core/modules/permissions';
+import { WorkspacePropertyService } from '@omnigraph/core/modules/workspace-property';
+import { useI18n } from '@omnigraph/i18n';
+import track from '@omnigraph/track';
 import { PlusIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useServices } from '@toeverything/infra';
+import { useLiveData, useServices } from '@omnigraph/infra';
 import { useCallback, useEffect, useState } from 'react';
 
 import * as styles from './info-modal.css';

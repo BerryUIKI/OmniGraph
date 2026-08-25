@@ -1,6 +1,6 @@
-import { notify } from '@affine/component';
-import { I18n } from '@affine/i18n';
-import { OnEvent, Service } from '@toeverything/infra';
+import { notify } from '@omnigraph/component';
+import { I18n } from '@omnigraph/i18n';
+import { OnEvent, Service } from '@omnigraph/infra';
 import type { To } from 'history';
 import { debounce } from 'lodash-es';
 

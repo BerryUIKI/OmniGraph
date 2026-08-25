@@ -1,9 +1,9 @@
-import { type Doc, DocsService } from '@affine/core/modules/doc';
-import type { Editor } from '@affine/core/modules/editor';
-import { EditorsService } from '@affine/core/modules/editor';
-import { ViewService } from '@affine/core/modules/workbench/services/view';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { FrameworkScope, useLiveData, useService } from '@toeverything/infra';
+import { type Doc, DocsService } from '@omnigraph/core/modules/doc';
+import type { Editor } from '@omnigraph/core/modules/editor';
+import { EditorsService } from '@omnigraph/core/modules/editor';
+import { ViewService } from '@omnigraph/core/modules/workbench/services/view';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { FrameworkScope, useLiveData, useService } from '@omnigraph/infra';
 import {
   type PropsWithChildren,
   type ReactNode,

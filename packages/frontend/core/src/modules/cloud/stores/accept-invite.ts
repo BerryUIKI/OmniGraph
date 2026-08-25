@@ -1,5 +1,5 @@
-import { acceptInviteByInviteIdMutation } from '@affine/graphql';
-import { Store } from '@toeverything/infra';
+import { acceptInviteByInviteIdMutation } from '@omnigraph/graphql';
+import { Store } from '@omnigraph/infra';
 
 import type { GraphQLService } from '../services/graphql';
 

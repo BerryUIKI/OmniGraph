@@ -2,12 +2,12 @@ import {
   Button,
   WeekDatePicker,
   type WeekDatePickerHandle,
-} from '@affine/component';
-import { BlocksuiteEditorJournalDocTitleUI } from '@affine/core/blocksuite/block-suite-editor/journal-doc-title';
+} from '@omnigraph/component';
+import { BlocksuiteEditorJournalDocTitleUI } from '@omnigraph/core/blocksuite/block-suite-editor/journal-doc-title';
 import {
   JOURNAL_DATE_FORMAT,
   JournalService,
-} from '@affine/core/modules/journal';
+} from '@omnigraph/core/modules/journal';
 import {
   ViewBody,
   ViewHeader,
@@ -15,10 +15,10 @@ import {
   ViewService,
   ViewTitle,
   WorkbenchService,
-} from '@affine/core/modules/workbench';
-import { useI18n } from '@affine/i18n';
+} from '@omnigraph/core/modules/workbench';
+import { useI18n } from '@omnigraph/i18n';
 import { TodayIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import dayjs from 'dayjs';
 import type { Location } from 'history';
 import { useCallback, useLayoutEffect, useRef, useState } from 'react';

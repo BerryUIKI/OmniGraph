@@ -1,10 +1,10 @@
 import {
   PreconditionStrategy,
   registerAffineCommand,
-} from '@affine/core/commands';
-import { FindInPageService } from '@affine/core/modules/find-in-page/services/find-in-page';
-import { track } from '@affine/track';
-import { useServiceOptional } from '@toeverything/infra';
+} from '@omnigraph/core/commands';
+import { FindInPageService } from '@omnigraph/core/modules/find-in-page/services/find-in-page';
+import { track } from '@omnigraph/track';
+import { useServiceOptional } from '@omnigraph/infra';
 import { useCallback, useEffect } from 'react';
 
 export function useRegisterFindInPageCommands() {

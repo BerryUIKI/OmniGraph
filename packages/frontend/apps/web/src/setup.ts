@@ -1,3 +1,3 @@
-import '@affine/core/bootstrap/browser';
-import '@affine/core/bootstrap/cleanup';
-import '@affine/component/theme';
+import '@omnigraph/core/bootstrap/browser';
+import '@omnigraph/core/bootstrap/cleanup';
+import '@omnigraph/component/theme';

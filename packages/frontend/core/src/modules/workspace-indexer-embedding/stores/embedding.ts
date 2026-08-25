@@ -1,5 +1,5 @@
-import type { WorkspaceServerService } from '@affine/core/modules/cloud';
-import type { NbstoreService } from '@affine/core/modules/storage';
+import type { WorkspaceServerService } from '@omnigraph/core/modules/cloud';
+import type { NbstoreService } from '@omnigraph/core/modules/storage';
 import {
   addWorkspaceArtifactMutation,
   addWorkspaceEmbeddingIgnoredDocsMutation,
@@ -9,8 +9,8 @@ import {
   removeWorkspaceArtifactMutation,
   removeWorkspaceEmbeddingIgnoredDocsMutation,
   setEnableDocEmbeddingMutation,
-} from '@affine/graphql';
-import { Store } from '@toeverything/infra';
+} from '@omnigraph/graphql';
+import { Store } from '@omnigraph/infra';
 
 export class EmbeddingStore extends Store {
   constructor(

@@ -1,14 +1,14 @@
-import { notify } from '@affine/component';
+import { notify } from '@omnigraph/component';
 import {
   generateUrl,
   type UseSharingUrl,
-} from '@affine/core/components/hooks/affine/use-share-url';
-import { WorkspaceServerService } from '@affine/core/modules/cloud';
-import { EditorService } from '@affine/core/modules/editor';
-import type { EditorSettingExt } from '@affine/core/modules/editor-setting/entities/editor-setting';
-import { copyLinkToBlockStdScopeClipboard } from '@affine/core/utils/clipboard';
-import { I18n, i18nTime } from '@affine/i18n';
-import { track } from '@affine/track';
+} from '@omnigraph/core/components/hooks/affine/use-share-url';
+import { WorkspaceServerService } from '@omnigraph/core/modules/cloud';
+import { EditorService } from '@omnigraph/core/modules/editor';
+import type { EditorSettingExt } from '@omnigraph/core/modules/editor-setting/entities/editor-setting';
+import { copyLinkToBlockStdScopeClipboard } from '@omnigraph/core/utils/clipboard';
+import { I18n, i18nTime } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import { BookmarkBlockComponent } from '@blocksuite/affine/blocks/bookmark';
 import {
   EmbedFigmaBlockComponent,
@@ -84,7 +84,7 @@ import {
   OpenInNewIcon,
 } from '@blocksuite/icons/lit';
 import { computed } from '@preact/signals-core';
-import type { FrameworkProvider } from '@toeverything/infra';
+import type { FrameworkProvider } from '@omnigraph/infra';
 import { html } from 'lit';
 import { ifDefined } from 'lit/directives/if-defined.js';
 import { keyed } from 'lit/directives/keyed.js';

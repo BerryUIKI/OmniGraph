@@ -1,4 +1,4 @@
-import type { Framework } from '@toeverything/infra';
+import type { Framework } from '@omnigraph/infra';
 
 import { ExplorerIconService } from '../explorer-icon/services/explorer-icon';
 import { OrganizeService } from '../organize';
@@ -16,7 +16,7 @@ export type { ImportRunContext } from './services/service';
 export type {
   NativeImportBrowserSource,
   NativeImportFormat,
-} from '@affine/electron-api';
+} from '@omnigraph/electron-api';
 
 export function configureImportModule(framework: Framework) {
   framework

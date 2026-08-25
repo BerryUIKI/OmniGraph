@@ -1,11 +1,11 @@
-import { ServerDeploymentType } from '@affine/graphql';
+import { ServerDeploymentType } from '@omnigraph/graphql';
 import {
   IndexedDBDocStorage,
   IndexedDBDocSyncStorage,
-} from '@affine/nbstore/idb';
-import { SqliteDocStorage, SqliteDocSyncStorage } from '@affine/nbstore/sqlite';
-import type { StoreClient } from '@affine/nbstore/worker/client';
-import { Entity } from '@toeverything/infra';
+} from '@omnigraph/nbstore/idb';
+import { SqliteDocStorage, SqliteDocSyncStorage } from '@omnigraph/nbstore/sqlite';
+import type { StoreClient } from '@omnigraph/nbstore/worker/client';
+import { Entity } from '@omnigraph/infra';
 
 import type { ServerService } from '../../cloud';
 import { getSyncProtocol } from '../../cloud/stores/server-config';

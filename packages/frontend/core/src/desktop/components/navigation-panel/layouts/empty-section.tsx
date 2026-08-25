@@ -1,4 +1,4 @@
-import { Button } from '@affine/component';
+import { Button } from '@omnigraph/component';
 import clsx from 'clsx';
 import {
   cloneElement,

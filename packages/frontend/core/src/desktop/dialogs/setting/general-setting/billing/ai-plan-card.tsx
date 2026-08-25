@@ -1,9 +1,9 @@
-import { Skeleton } from '@affine/component';
-import { SettingRow } from '@affine/component/setting-components';
-import { SubscriptionService } from '@affine/core/modules/cloud';
-import { SubscriptionStatus } from '@affine/graphql';
-import { i18nTime, Trans, useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+import { Skeleton } from '@omnigraph/component';
+import { SettingRow } from '@omnigraph/component/setting-components';
+import { SubscriptionService } from '@omnigraph/core/modules/cloud';
+import { SubscriptionStatus } from '@omnigraph/graphql';
+import { i18nTime, Trans, useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useEffect, useMemo } from 'react';
 
 import { AICancel, AIResume, AISubscribe } from '../plans/ai/actions';

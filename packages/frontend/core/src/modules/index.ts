@@ -1,5 +1,5 @@
-import { configureQuotaModule } from '@affine/core/modules/quota';
-import { type Framework } from '@toeverything/infra';
+import { configureQuotaModule } from '@omnigraph/core/modules/quota';
+import { type Framework } from '@omnigraph/infra';
 
 import {
   configureAIButtonModule,

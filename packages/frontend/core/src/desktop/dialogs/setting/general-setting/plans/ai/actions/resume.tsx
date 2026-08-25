@@ -3,15 +3,15 @@ import {
   type ButtonProps,
   notify,
   useConfirmModal,
-} from '@affine/component';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { SubscriptionService } from '@affine/core/modules/cloud';
-import { SubscriptionPlan } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
+} from '@omnigraph/component';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { SubscriptionService } from '@omnigraph/core/modules/cloud';
+import { SubscriptionPlan } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import { SingleSelectCheckSolidIcon } from '@blocksuite/icons/rc';
-import { useService } from '@toeverything/infra';
-import { cssVar } from '@toeverything/theme';
+import { useService } from '@omnigraph/infra';
+import { cssVar } from '@omnigraph/theme';
 import { nanoid } from 'nanoid';
 import { useState } from 'react';
 

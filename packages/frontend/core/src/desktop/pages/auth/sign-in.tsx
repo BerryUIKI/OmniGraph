@@ -1,10 +1,10 @@
-import { notify } from '@affine/component';
-import { AffineOtherPageLayout } from '@affine/component/affine-other-page-layout';
-import { SignInPageContainer } from '@affine/component/auth-components';
-import { SignInPanel } from '@affine/core/components/sign-in';
-import { SignInBackgroundArts } from '@affine/core/components/sign-in/background-arts';
-import type { AuthSessionStatus } from '@affine/core/modules/cloud/entities/session';
-import { useI18n } from '@affine/i18n';
+import { notify } from '@omnigraph/component';
+import { AffineOtherPageLayout } from '@omnigraph/component/affine-other-page-layout';
+import { SignInPageContainer } from '@omnigraph/component/auth-components';
+import { SignInPanel } from '@omnigraph/core/components/sign-in';
+import { SignInBackgroundArts } from '@omnigraph/core/components/sign-in/background-arts';
+import type { AuthSessionStatus } from '@omnigraph/core/modules/cloud/entities/session';
+import { useI18n } from '@omnigraph/i18n';
 import { useCallback, useEffect } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 

@@ -1,12 +1,12 @@
-import { notify } from '@affine/component';
-import { DebugLogger } from '@affine/debug';
+import { notify } from '@omnigraph/component';
+import { DebugLogger } from '@omnigraph/debug';
 import {
   getOrCreateI18n,
   i18nCompletenesses,
   type Language,
   SUPPORTED_LANGUAGES,
-} from '@affine/i18n';
-import { effect, Entity, fromPromise, LiveData } from '@toeverything/infra';
+} from '@omnigraph/i18n';
+import { effect, Entity, fromPromise, LiveData } from '@omnigraph/infra';
 import { catchError, EMPTY, exhaustMap } from 'rxjs';
 
 import type { GlobalCache } from '../../storage';

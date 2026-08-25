@@ -1,19 +1,19 @@
-import { toReactNode } from '@affine/component';
-import { AIChatBlockPeekViewTemplate } from '@affine/core/blocksuite/ai';
-import type { AIChatBlockModel } from '@affine/core/blocksuite/ai/blocks/ai-chat-block/model/ai-chat-model';
-import { registerAIAppEffects } from '@affine/core/blocksuite/ai/effects/app';
-import { useAIChatConfig } from '@affine/core/components/hooks/affine/use-ai-chat-config';
-import { useAISubscribe } from '@affine/core/components/hooks/affine/use-ai-subscribe';
+import { toReactNode } from '@omnigraph/component';
+import { AIChatBlockPeekViewTemplate } from '@omnigraph/core/blocksuite/ai';
+import type { AIChatBlockModel } from '@omnigraph/core/blocksuite/ai/blocks/ai-chat-block/model/ai-chat-model';
+import { registerAIAppEffects } from '@omnigraph/core/blocksuite/ai/effects/app';
+import { useAIChatConfig } from '@omnigraph/core/components/hooks/affine/use-ai-chat-config';
+import { useAISubscribe } from '@omnigraph/core/components/hooks/affine/use-ai-subscribe';
 import {
   AIDraftService,
   AIModelService,
   AIToolsConfigService,
-} from '@affine/core/modules/ai-button';
-import { ServerService, SubscriptionService } from '@affine/core/modules/cloud';
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
-import { FeatureFlagService } from '@affine/core/modules/feature-flag';
+} from '@omnigraph/core/modules/ai-button';
+import { ServerService, SubscriptionService } from '@omnigraph/core/modules/cloud';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
+import { FeatureFlagService } from '@omnigraph/core/modules/feature-flag';
 import type { EditorHost } from '@blocksuite/affine/std';
-import { useFramework } from '@toeverything/infra';
+import { useFramework } from '@omnigraph/infra';
 import { useMemo } from 'react';
 
 registerAIAppEffects();

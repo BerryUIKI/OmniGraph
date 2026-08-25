@@ -1,15 +1,15 @@
 {
-  "name": "@affine/electron",
+  "name": "@omnigraph/electron",
   "private": true,
   "version": "0.27.0",
   "main": "./dist/main.js",
-  "author": "toeverything",
+  "author": "BerryUIKI",
   "repository": {
-    "url": "https://github.com/toeverything/AFFiNE",
+    "url": "https://github.com/BerryUIKI/OmniGraph.git",
     "type": "git"
   },
-  "description": "AFFiNE Desktop App",
-  "homepage": "https://github.com/toeverything/AFFiNE",
+  "description": "OmniGraph Desktop App",
+  "homepage": "https://github.com/BerryUIKI/OmniGraph",
   "exports": {
     "./helper/exposed": "./src/helper/exposed.ts",
     "./main/exposed": "./src/main/exposed.ts",
@@ -33,11 +33,11 @@
     "make-nsis": "node ./scripts/make-nsis.ts"
   },
   "devDependencies": {
-    "@affine-tools/utils": "workspace:*",
-    "@affine/auth": "workspace:*",
-    "@affine/i18n": "workspace:*",
-    "@affine/native": "workspace:*",
-    "@affine/nbstore": "workspace:*",
+    "@omnigraph-tools/utils": "workspace:*",
+    "@omnigraph/auth": "workspace:*",
+    "@omnigraph/i18n": "workspace:*",
+    "@omnigraph/native": "workspace:*",
+    "@omnigraph/nbstore": "workspace:*",
     "@electron-forge/cli": "^7.11.1",
     "@electron-forge/core": "^7.11.1",
     "@electron-forge/maker-deb": "^7.11.1",
@@ -51,7 +51,7 @@
     "@reforged/maker-appimage": "^5.2.0",
     "@sentry/electron": "^7.13.0",
     "@sentry/esbuild-plugin": "^5.3.0",
-    "@toeverything/infra": "workspace:*",
+    "@omnigraph/infra": "workspace:*",
     "@types/set-cookie-parser": "^2.4.10",
     "app-builder-lib": "^26.15.0",
     "builder-util-runtime": "^9.7.0",
@@ -85,8 +85,9 @@
   "build": {
     "protocols": [
       {
-        "name": "affine",
+        "name": "omnigraph",
         "schemes": [
+          "omnigraph",
           "affine"
         ]
       }

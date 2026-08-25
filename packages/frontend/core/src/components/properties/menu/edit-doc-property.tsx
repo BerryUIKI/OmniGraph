@@ -3,12 +3,12 @@ import {
   MenuItem,
   MenuSeparator,
   useConfirmModal,
-} from '@affine/component';
-import type { DocCustomPropertyInfo } from '@affine/core/modules/db';
-import { WorkspacePropertyService } from '@affine/core/modules/workspace-property';
-import { Trans, useI18n } from '@affine/i18n';
+} from '@omnigraph/component';
+import type { DocCustomPropertyInfo } from '@omnigraph/core/modules/db';
+import { WorkspacePropertyService } from '@omnigraph/core/modules/workspace-property';
+import { Trans, useI18n } from '@omnigraph/i18n';
 import { DeleteIcon, InvisibleIcon, ViewIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import {
   type KeyboardEventHandler,
   type MouseEvent,

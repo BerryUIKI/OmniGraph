@@ -1,10 +1,10 @@
-import { ConfirmModal, Input, notify } from '@affine/component';
-import { AuthService, ServerService } from '@affine/core/modules/cloud';
-import { WorkspacesService } from '@affine/core/modules/workspace';
-import { UserFriendlyError } from '@affine/error';
-import { Trans, useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
-import { LiveData, useLiveData, useService } from '@toeverything/infra';
+import { ConfirmModal, Input, notify } from '@omnigraph/component';
+import { AuthService, ServerService } from '@omnigraph/core/modules/cloud';
+import { WorkspacesService } from '@omnigraph/core/modules/workspace';
+import { UserFriendlyError } from '@omnigraph/error';
+import { Trans, useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
+import { LiveData, useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { combineLatest, map, of, switchMap } from 'rxjs';
 

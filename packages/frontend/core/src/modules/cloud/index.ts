@@ -47,7 +47,7 @@ export { WorkspaceSubscriptionService } from './services/workspace-subscription'
 export type { ServerConfig } from './types';
 
 // oxlint-disable-next-line simple-import-sort/imports
-import { type Framework } from '@toeverything/infra';
+import { type Framework } from '@omnigraph/infra';
 
 import { GlobalCache, GlobalState } from '../storage/providers/global';
 import { GlobalStateService } from '../storage/services/global';

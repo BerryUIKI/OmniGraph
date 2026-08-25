@@ -1,5 +1,5 @@
-import { type CommentChangeAction, DocMode } from '@affine/graphql';
-import { track } from '@affine/track';
+import { type CommentChangeAction, DocMode } from '@omnigraph/graphql';
+import { track } from '@omnigraph/track';
 import { InlineCommentManager } from '@blocksuite/affine/inlines/comment';
 import type {
   BaseSelection,
@@ -14,7 +14,7 @@ import {
   LiveData,
   onComplete,
   onStart,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import { nanoid } from 'nanoid';
 import { catchError, filter, first, of, Subject, switchMap, tap } from 'rxjs';
 

@@ -2,7 +2,7 @@ import {
   indexerSearchQuery,
   SearchQueryType,
   SearchTable,
-} from '@affine/graphql';
+} from '@omnigraph/graphql';
 
 import { Config } from '../../../base';
 import { BackendRuntimeProvider } from '../../../core/backend-runtime';

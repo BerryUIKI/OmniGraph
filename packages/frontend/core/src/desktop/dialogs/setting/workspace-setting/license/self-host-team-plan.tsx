@@ -1,8 +1,8 @@
-import { Button } from '@affine/component';
-import { WorkspacePermissionService } from '@affine/core/modules/permissions';
-import { useI18n } from '@affine/i18n';
+import { Button } from '@omnigraph/component';
+import { WorkspacePermissionService } from '@omnigraph/core/modules/permissions';
+import { useI18n } from '@omnigraph/i18n';
 import { DoneIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback } from 'react';
 
 import * as styles from './self-host-team-plan.css';

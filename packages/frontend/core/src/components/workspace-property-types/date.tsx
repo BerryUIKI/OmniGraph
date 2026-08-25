@@ -3,11 +3,11 @@ import {
   Menu,
   type MenuRef,
   PropertyValue,
-} from '@affine/component';
-import type { FilterParams } from '@affine/core/modules/collection-rules';
-import { i18nTime, useI18n } from '@affine/i18n';
+} from '@omnigraph/component';
+import type { FilterParams } from '@omnigraph/core/modules/collection-rules';
+import { i18nTime, useI18n } from '@omnigraph/i18n';
 import { DateTimeIcon } from '@blocksuite/icons/rc';
-import { cssVarV2 } from '@toeverything/theme/v2';
+import { cssVarV2 } from '@omnigraph/theme/v2';
 import {
   useCallback,
   useEffect,

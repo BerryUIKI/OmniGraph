@@ -1,5 +1,5 @@
-import type { WorkerInitOptions } from '@affine/nbstore/worker/client';
-import { Scope } from '@toeverything/infra';
+import type { WorkerInitOptions } from '@omnigraph/nbstore/worker/client';
+import { Scope } from '@omnigraph/infra';
 
 import type { WorkspaceOpenOptions } from '../open-options';
 

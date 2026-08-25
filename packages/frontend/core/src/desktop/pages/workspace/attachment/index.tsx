@@ -1,8 +1,8 @@
-import { Skeleton } from '@affine/component';
-import { AttachmentViewerView } from '@affine/core/blocksuite/attachment-viewer';
-import { type Doc, DocsService } from '@affine/core/modules/doc';
+import { Skeleton } from '@omnigraph/component';
+import { AttachmentViewerView } from '@omnigraph/core/blocksuite/attachment-viewer';
+import { type Doc, DocsService } from '@omnigraph/core/modules/doc';
 import { type AttachmentBlockModel } from '@blocksuite/affine/model';
-import { FrameworkScope, useLiveData, useService } from '@toeverything/infra';
+import { FrameworkScope, useLiveData, useService } from '@omnigraph/infra';
 import { type ReactElement, useLayoutEffect, useState } from 'react';
 import { useParams } from 'react-router-dom';
 

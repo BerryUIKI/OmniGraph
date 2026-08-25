@@ -1,6 +1,6 @@
-import type { Editor } from '@affine/core/modules/editor';
+import type { Editor } from '@omnigraph/core/modules/editor';
 import type { DocMode } from '@blocksuite/affine/model';
-import { useLiveData } from '@toeverything/infra';
+import { useLiveData } from '@omnigraph/infra';
 import { useEffect, useRef } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 

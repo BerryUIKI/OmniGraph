@@ -1,11 +1,11 @@
-import { test } from '@affine-test/kit/playwright';
-import { openHomePage } from '@affine-test/kit/utils/load-page';
-import { waitForEditorLoad } from '@affine-test/kit/utils/page-logic';
+import { test } from '@omnigraph-test/kit/playwright';
+import { openHomePage } from '@omnigraph-test/kit/utils/load-page';
+import { waitForEditorLoad } from '@omnigraph-test/kit/utils/page-logic';
 import {
   openSettingModal,
   openWorkspaceSettingPanel,
-} from '@affine-test/kit/utils/setting';
-import { createLocalWorkspace } from '@affine-test/kit/utils/workspace';
+} from '@omnigraph-test/kit/utils/setting';
+import { createLocalWorkspace } from '@omnigraph-test/kit/utils/workspace';
 import { expect } from '@playwright/test';
 
 test('Create new workspace, then delete it', async ({ page, workspace }) => {

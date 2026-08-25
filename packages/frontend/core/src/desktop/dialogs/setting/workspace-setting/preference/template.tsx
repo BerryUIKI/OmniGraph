@@ -3,18 +3,18 @@ import {
   MenuSeparator,
   MenuTrigger,
   Switch,
-} from '@affine/component';
+} from '@omnigraph/component';
 import {
   SettingRow,
   SettingWrapper,
-} from '@affine/component/setting-components';
-import { DocsService } from '@affine/core/modules/doc';
-import { DocDisplayMetaService } from '@affine/core/modules/doc-display-meta';
-import { TemplateDocService } from '@affine/core/modules/template-doc';
-import { TemplateListMenu } from '@affine/core/modules/template-doc/view/template-list-menu';
-import { useI18n } from '@affine/i18n';
+} from '@omnigraph/component/setting-components';
+import { DocsService } from '@omnigraph/core/modules/doc';
+import { DocDisplayMetaService } from '@omnigraph/core/modules/doc-display-meta';
+import { TemplateDocService } from '@omnigraph/core/modules/template-doc';
+import { TemplateListMenu } from '@omnigraph/core/modules/template-doc/view/template-list-menu';
+import { useI18n } from '@omnigraph/i18n';
 import { DeleteIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback } from 'react';
 
 import * as styles from './template.css';

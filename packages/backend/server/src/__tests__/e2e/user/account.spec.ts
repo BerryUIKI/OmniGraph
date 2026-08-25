@@ -3,7 +3,7 @@ import {
   disableUserMutation,
   getCurrentUserQuery,
   getWorkspaceQuery,
-} from '@affine/graphql';
+} from '@omnigraph/graphql';
 import { WorkspaceMemberStatus } from '@prisma/client';
 
 import { WorkspaceRole } from '../../../models';

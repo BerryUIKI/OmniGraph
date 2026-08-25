@@ -1,7 +1,7 @@
-import { MemberSearchService } from '@affine/core/modules/permissions';
-import { highlighter } from '@affine/core/modules/quicksearch/utils/highlighter';
-import { I18n } from '@affine/i18n';
-import track from '@affine/track';
+import { MemberSearchService } from '@omnigraph/core/modules/permissions';
+import { highlighter } from '@omnigraph/core/modules/quicksearch/utils/highlighter';
+import { I18n } from '@omnigraph/i18n';
+import track from '@omnigraph/track';
 import type { AffineInlineEditor } from '@blocksuite/affine/shared/types';
 import type {
   LinkedMenuItem,
@@ -11,8 +11,8 @@ import { unsafeHTML } from '@blocksuite/affine-shared/utils';
 import { UserIcon } from '@blocksuite/icons/lit';
 import { BLOCK_ID_ATTR, type BlockComponent } from '@blocksuite/std';
 import { computed } from '@preact/signals-core';
-import type { FrameworkProvider } from '@toeverything/infra';
-import { cssVarV2 } from '@toeverything/theme/v2';
+import type { FrameworkProvider } from '@omnigraph/infra';
+import { cssVarV2 } from '@omnigraph/theme/v2';
 import Fuse, { type FuseResultMatch } from 'fuse.js';
 import { html } from 'lit';
 import { styleMap } from 'lit/directives/style-map.js';

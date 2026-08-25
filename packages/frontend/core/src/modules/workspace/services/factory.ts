@@ -1,6 +1,6 @@
-import type { BlobStorage, DocStorage } from '@affine/nbstore';
+import type { BlobStorage, DocStorage } from '@omnigraph/nbstore';
 import type { Workspace } from '@blocksuite/affine/store';
-import { Service } from '@toeverything/infra';
+import { Service } from '@omnigraph/infra';
 
 import type { WorkspaceFlavoursService } from './flavours';
 

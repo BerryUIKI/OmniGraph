@@ -1,6 +1,6 @@
-import { useDropTarget } from '@affine/component';
-import type { AffineDNDData } from '@affine/core/types/dnd';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useDropTarget } from '@omnigraph/component';
+import type { AffineDNDData } from '@omnigraph/core/types/dnd';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useAtomValue } from 'jotai';
 import type { HTMLAttributes } from 'react';
 import { useCallback } from 'react';

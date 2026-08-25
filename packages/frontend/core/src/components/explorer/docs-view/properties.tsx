@@ -1,7 +1,7 @@
-import type { DocCustomPropertyInfo } from '@affine/core/modules/db';
-import { type DocRecord, DocsService } from '@affine/core/modules/doc';
-import { WorkspacePropertyService } from '@affine/core/modules/workspace-property';
-import { useLiveData, useService } from '@toeverything/infra';
+import type { DocCustomPropertyInfo } from '@omnigraph/core/modules/db';
+import { type DocRecord, DocsService } from '@omnigraph/core/modules/doc';
+import { WorkspacePropertyService } from '@omnigraph/core/modules/workspace-property';
+import { useLiveData, useService } from '@omnigraph/infra';
 import clsx from 'clsx';
 import { useContext, useMemo } from 'react';
 

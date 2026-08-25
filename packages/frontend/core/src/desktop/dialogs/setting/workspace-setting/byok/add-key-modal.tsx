@@ -1,4 +1,4 @@
-import { Button, Input, Modal, notify } from '@affine/component';
+import { Button, Input, Modal, notify } from '@omnigraph/component';
 import {
   ByokCustomEndpointMode,
   ByokEndpointKind,
@@ -7,8 +7,8 @@ import {
   createWorkspaceByokProfileMutation,
   probeWorkspaceByokDraftMutation,
   replaceWorkspaceByokProfileMutation,
-} from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
+} from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 
 import { logByokError } from './errors';

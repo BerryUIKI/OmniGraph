@@ -108,7 +108,7 @@ This also initializes the workspace (`yarn affine init`) and installs the git ho
 Run the following script. It will build the native module at [`packages/frontend/native`](../packages/frontend/native) and build Node.js binding using [NAPI.rs](https://napi.rs/). This could take a while if you build it for the first time.
 
 ```sh
-yarn affine @affine/native build
+yarn affine @omnigraph/native build
 ```
 
 > Note: use `strip` from system instead of `binutils` if you are running macOS. [See problem here](https://github.com/toeverything/AFFiNE/discussions/2840)
@@ -118,7 +118,7 @@ yarn affine @affine/native build
 Only needed if you plan to run the local server (cloud features) or the cloud E2E suites:
 
 ```sh
-yarn affine @affine/server-native build
+yarn affine @omnigraph/server-native build
 ```
 
 ## Start Development Server
@@ -127,17 +127,17 @@ yarn affine @affine/server-native build
 yarn dev
 ```
 
-You will be prompted to choose which package to run — pick **`@affine/web`** for the web app, then open **<http://localhost:8080>**.
+You will be prompted to choose which package to run — pick **`@omnigraph/web`** for the web app, then open **<http://localhost:8080>**.
 
 You can skip the prompt with the `-p` (`--package`) flag:
 
 ```sh
-yarn dev -p @affine/web
+yarn dev -p @omnigraph/web
 ```
 
-Other dev targets include `@affine/server`, `@affine/electron`, `@affine/mobile`, `@affine/admin`, `@affine/ios` and `@affine/android`.
+Other dev targets include `@omnigraph/server`, `@omnigraph/electron`, `@omnigraph/mobile`, `@omnigraph/admin`, `@omnigraph/ios` and `@omnigraph/android`.
 
-Running `@affine/web` alone is enough for most editor and UI work — workspaces are stored locally in the browser. To work on **cloud** features (accounts, sync, collaboration, AI), run the local server as well: follow [developing-server.md](./developing-server.md).
+Running `@omnigraph/web` alone is enough for most editor and UI work — workspaces are stored locally in the browser. To work on **cloud** features (accounts, sync, collaboration, AI), run the local server as well: follow [developing-server.md](./developing-server.md).
 
 ## Testing
 
@@ -163,14 +163,14 @@ The E2E suites live in [`tests`](../tests):
 
 | Suite                  | Run with                                               | Notes                                               |
 | ---------------------- | ------------------------------------------------------ | --------------------------------------------------- |
-| `affine-local`         | `yarn workspace @affine-test/affine-local e2e`         | Web app, no server needed                           |
-| `affine-cloud`         | `yarn workspace @affine-test/affine-cloud e2e`         | Requires the [local server](./developing-server.md) |
-| `affine-cloud-copilot` | `yarn workspace @affine-test/affine-cloud-copilot e2e` | Requires the local server                           |
-| `affine-desktop`       | `yarn workspace @affine-test/affine-desktop e2e`       | Desktop (Electron) app                              |
-| `affine-desktop-cloud` | `yarn workspace @affine-test/affine-desktop-cloud e2e` | Desktop + local server                              |
-| `affine-mobile`        | `yarn workspace @affine-test/affine-mobile e2e`        | Mobile UI                                           |
+| `affine-local`         | `yarn workspace @omnigraph-test/affine-local e2e`         | Web app, no server needed                           |
+| `affine-cloud`         | `yarn workspace @omnigraph-test/affine-cloud e2e`         | Requires the [local server](./developing-server.md) |
+| `affine-cloud-copilot` | `yarn workspace @omnigraph-test/affine-cloud-copilot e2e` | Requires the local server                           |
+| `affine-desktop`       | `yarn workspace @omnigraph-test/affine-desktop e2e`       | Desktop (Electron) app                              |
+| `affine-desktop-cloud` | `yarn workspace @omnigraph-test/affine-desktop-cloud e2e` | Desktop + local server                              |
+| `affine-mobile`        | `yarn workspace @omnigraph-test/affine-mobile e2e`        | Mobile UI                                           |
 
-There is also `@affine-test/blocksuite` (`yarn workspace @affine-test/blocksuite test`) for BlockSuite integration tests.
+There is also `@omnigraph-test/blocksuite` (`yarn workspace @omnigraph-test/blocksuite test`) for BlockSuite integration tests.
 
 ## Linting and Type Checking
 
@@ -217,7 +217,7 @@ yarn typecheck
 - **`yarn install` fails or complains about the Node/Yarn version** — check that `node -v` matches [`.nvmrc`](../.nvmrc) (`fnm use` / `nvm use`) and that Corepack is enabled (`yarn -v` should print `4.x`, not `1.x`).
 - **Native module fails to build on macOS** — make sure `strip` is the system one, not the one from `binutils` ([details](https://github.com/toeverything/AFFiNE/discussions/2840)).
 - **`EPERM: operation not permitted, symlink` on Windows** — enable Developer Mode and symlinks before cloning; see [Windows](#windows).
-- **App fails to start after pulling the latest `canary`** — dependencies or Rust bindings may have changed: re-run `yarn install` and `yarn affine @affine/native build`.
+- **App fails to start after pulling the latest `canary`** — dependencies or Rust bindings may have changed: re-run `yarn install` and `yarn affine @omnigraph/native build`.
 - **Playwright can't find browsers** — run `npx playwright install`.
 - **The `license/cla` check stays red** — see [Sign the CLA first](#sign-the-cla-first).
 

@@ -1,7 +1,7 @@
-import { MobileMenu } from '@affine/component';
-import type { NodeOperation } from '@affine/core/desktop/components/navigation-panel';
-import { WorkbenchService } from '@affine/core/modules/workbench';
-import { useLiveData, useService } from '@toeverything/infra';
+import { MobileMenu } from '@omnigraph/component';
+import type { NodeOperation } from '@omnigraph/core/desktop/components/navigation-panel';
+import { WorkbenchService } from '@omnigraph/core/modules/workbench';
+import { useLiveData, useService } from '@omnigraph/infra';
 import {
   createContext,
   Fragment,

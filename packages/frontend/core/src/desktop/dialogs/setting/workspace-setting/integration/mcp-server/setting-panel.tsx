@@ -4,18 +4,18 @@ import {
   notify,
   Skeleton,
   useConfirmModal,
-} from '@affine/component';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
+} from '@omnigraph/component';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
 import {
   McpCredentialService,
   ServerService,
-} from '@affine/core/modules/cloud';
-import type { McpCredential } from '@affine/core/modules/cloud/services/mcp-credential';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { UserFriendlyError } from '@affine/error';
-import { McpAccessMode } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/core/modules/cloud';
+import type { McpCredential } from '@omnigraph/core/modules/cloud/services/mcp-credential';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { UserFriendlyError } from '@omnigraph/error';
+import { McpAccessMode } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 
 import { IntegrationSettingHeader } from '../setting';

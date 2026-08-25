@@ -1,6 +1,6 @@
 import { EventEmitter } from 'node:events';
 
-import type { DelegatedToolRequest } from '@affine/realtime';
+import type { DelegatedToolRequest } from '@omnigraph/realtime';
 import type { PrismaClient } from '@prisma/client';
 import ava from 'ava';
 import { firstValueFrom } from 'rxjs';

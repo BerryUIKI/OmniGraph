@@ -1,5 +1,5 @@
 {
-  "name": "@affine/doc-diff",
+  "name": "@omnigraph/doc-diff",
   "version": "0.27.0",
   "private": true,
   "type": "module",
@@ -12,7 +12,7 @@
     "diff:favorite": "r ./src/index.ts favorite"
   },
   "dependencies": {
-    "@affine-tools/cli": "workspace:*",
+    "@omnigraph-tools/cli": "workspace:*",
     "yjs": "^13.6.27"
   },
   "devDependencies": {

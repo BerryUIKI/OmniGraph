@@ -1,6 +1,6 @@
-import { NotificationCenter } from '@affine/component';
-import { DefaultServerService } from '@affine/core/modules/cloud';
-import { FrameworkScope, useService } from '@toeverything/infra';
+import { NotificationCenter } from '@omnigraph/component';
+import { DefaultServerService } from '@omnigraph/core/modules/cloud';
+import { FrameworkScope, useService } from '@omnigraph/infra';
 import { useEffect, useState } from 'react';
 import { Outlet } from 'react-router-dom';
 

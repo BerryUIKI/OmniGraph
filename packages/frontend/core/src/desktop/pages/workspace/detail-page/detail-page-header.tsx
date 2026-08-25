@@ -4,30 +4,30 @@ import {
   type InlineEditHandle,
   observeResize,
   useDraggable,
-} from '@affine/component';
-import { FavoriteButton } from '@affine/core/blocksuite/block-suite-header/favorite';
-import { InfoButton } from '@affine/core/blocksuite/block-suite-header/info';
-import { JournalWeekDatePicker } from '@affine/core/blocksuite/block-suite-header/journal/date-picker';
-import { JournalTodayButton } from '@affine/core/blocksuite/block-suite-header/journal/today-button';
-import { PageHeaderMenuButton } from '@affine/core/blocksuite/block-suite-header/menu';
-import { DetailPageHeaderPresentButton } from '@affine/core/blocksuite/block-suite-header/present/detail-header-present-button';
-import { BlocksuiteHeaderTitle } from '@affine/core/blocksuite/block-suite-header/title';
-import { EditorModeSwitch } from '@affine/core/blocksuite/block-suite-mode-switch';
-import { useRegisterCopyLinkCommands } from '@affine/core/components/hooks/affine/use-register-copy-link-commands';
-import { HeaderDivider } from '@affine/core/components/pure/header';
-import { DocService } from '@affine/core/modules/doc';
-import { DocDisplayMetaService } from '@affine/core/modules/doc-display-meta';
-import { EditorService } from '@affine/core/modules/editor';
-import { JournalService } from '@affine/core/modules/journal';
-import { SharePageButton } from '@affine/core/modules/share-menu';
-import { TemplateDocService } from '@affine/core/modules/template-doc';
-import { ViewIcon, ViewTitle } from '@affine/core/modules/workbench';
-import type { Workspace } from '@affine/core/modules/workspace';
-import type { AffineDNDData } from '@affine/core/types/dnd';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
+} from '@omnigraph/component';
+import { FavoriteButton } from '@omnigraph/core/blocksuite/block-suite-header/favorite';
+import { InfoButton } from '@omnigraph/core/blocksuite/block-suite-header/info';
+import { JournalWeekDatePicker } from '@omnigraph/core/blocksuite/block-suite-header/journal/date-picker';
+import { JournalTodayButton } from '@omnigraph/core/blocksuite/block-suite-header/journal/today-button';
+import { PageHeaderMenuButton } from '@omnigraph/core/blocksuite/block-suite-header/menu';
+import { DetailPageHeaderPresentButton } from '@omnigraph/core/blocksuite/block-suite-header/present/detail-header-present-button';
+import { BlocksuiteHeaderTitle } from '@omnigraph/core/blocksuite/block-suite-header/title';
+import { EditorModeSwitch } from '@omnigraph/core/blocksuite/block-suite-mode-switch';
+import { useRegisterCopyLinkCommands } from '@omnigraph/core/components/hooks/affine/use-register-copy-link-commands';
+import { HeaderDivider } from '@omnigraph/core/components/pure/header';
+import { DocService } from '@omnigraph/core/modules/doc';
+import { DocDisplayMetaService } from '@omnigraph/core/modules/doc-display-meta';
+import { EditorService } from '@omnigraph/core/modules/editor';
+import { JournalService } from '@omnigraph/core/modules/journal';
+import { SharePageButton } from '@omnigraph/core/modules/share-menu';
+import { TemplateDocService } from '@omnigraph/core/modules/template-doc';
+import { ViewIcon, ViewTitle } from '@omnigraph/core/modules/workbench';
+import type { Workspace } from '@omnigraph/core/modules/workspace';
+import type { AffineDNDData } from '@omnigraph/core/types/dnd';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import type { Store } from '@blocksuite/affine/store';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import clsx from 'clsx';
 import {
   forwardRef,

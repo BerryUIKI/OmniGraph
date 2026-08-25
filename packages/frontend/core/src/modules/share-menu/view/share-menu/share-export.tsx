@@ -1,11 +1,11 @@
-import { useExportPage } from '@affine/core/components/hooks/affine/use-export-page';
+import { useExportPage } from '@omnigraph/core/components/hooks/affine/use-export-page';
 import {
   ExportMenuItems,
   PrintMenuItems,
-} from '@affine/core/components/page-list';
-import { EditorService } from '@affine/core/modules/editor';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/core/components/page-list';
+import { EditorService } from '@omnigraph/core/modules/editor';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 
 import * as styles from './index.css';
 

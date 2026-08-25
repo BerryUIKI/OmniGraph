@@ -1,5 +1,5 @@
 {
-  "name": "@affine/i18n",
+  "name": "@omnigraph/i18n",
   "version": "0.27.0",
   "description": "",
   "type": "module",
@@ -18,7 +18,7 @@
     "url": "git+https://github.com/toeverything/AFFiNE.git"
   },
   "dependencies": {
-    "@affine/debug": "workspace:*",
+    "@omnigraph/debug": "workspace:*",
     "@magic-works/i18n-codegen": "^0.6.1",
     "dayjs": "^1.11.13",
     "i18next": "^25.0.0",
@@ -26,8 +26,8 @@
     "react-i18next": "^15.2.0"
   },
   "devDependencies": {
-    "@affine-tools/cli": "workspace:*",
-    "@affine-tools/utils": "workspace:*",
+    "@omnigraph-tools/cli": "workspace:*",
+    "@omnigraph-tools/utils": "workspace:*",
     "glob": "^11.0.0",
     "typescript": "npm:@typescript/typescript6@6.0.2",
     "vitest": "^4.1.8"

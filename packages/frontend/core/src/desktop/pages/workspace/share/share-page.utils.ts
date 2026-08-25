@@ -1,4 +1,4 @@
-import { UserFriendlyError } from '@affine/error';
+import { UserFriendlyError } from '@omnigraph/error';
 import { type DocMode, DocModes } from '@blocksuite/affine/model';
 import { TimeoutError } from 'rxjs';
 

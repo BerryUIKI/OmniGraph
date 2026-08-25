@@ -5,7 +5,7 @@ import {
   getWorkspacePageByIdQuery,
   type GraphQLQuery,
   publishPageMutation,
-} from '@affine/graphql';
+} from '@omnigraph/graphql';
 
 import { DocRole, WorkspaceRole } from '../../../models';
 import { Mockers } from '../../mocks';

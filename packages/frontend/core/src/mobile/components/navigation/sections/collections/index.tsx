@@ -1,11 +1,11 @@
-import { NavigationPanelTreeRoot } from '@affine/core/desktop/components/navigation-panel';
-import { CollectionService } from '@affine/core/modules/collection';
-import { NavigationPanelService } from '@affine/core/modules/navigation-panel';
-import { WorkbenchService } from '@affine/core/modules/workbench';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
+import { NavigationPanelTreeRoot } from '@omnigraph/core/desktop/components/navigation-panel';
+import { CollectionService } from '@omnigraph/core/modules/collection';
+import { NavigationPanelService } from '@omnigraph/core/modules/navigation-panel';
+import { WorkbenchService } from '@omnigraph/core/modules/workbench';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import { AddCollectionIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useServices } from '@toeverything/infra';
+import { useLiveData, useServices } from '@omnigraph/infra';
 import { useCallback, useMemo, useState } from 'react';
 
 import { AddItemPlaceholder } from '../../layouts/add-item-placeholder';

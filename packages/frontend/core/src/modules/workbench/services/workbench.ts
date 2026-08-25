@@ -1,5 +1,5 @@
-import { tracker } from '@affine/track';
-import { createEvent, Service } from '@toeverything/infra';
+import { tracker } from '@omnigraph/track';
+import { createEvent, Service } from '@omnigraph/infra';
 import { combineLatest, distinctUntilChanged, map, skip } from 'rxjs';
 
 import { Workbench } from '../entities/workbench';

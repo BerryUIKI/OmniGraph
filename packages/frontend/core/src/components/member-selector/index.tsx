@@ -6,13 +6,13 @@ import {
   type MenuRef,
   RowInput,
   Scrollable,
-} from '@affine/component';
+} from '@omnigraph/component';
 import {
   type Member,
   MemberSearchService,
-} from '@affine/core/modules/permissions';
+} from '@omnigraph/core/modules/permissions';
 import { DoneIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import clsx from 'clsx';
 import { clamp, debounce } from 'lodash-es';
 import type { KeyboardEvent, ReactNode } from 'react';

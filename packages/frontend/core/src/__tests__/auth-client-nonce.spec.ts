@@ -1,13 +1,13 @@
-import { AuthSession } from '@affine/core/modules/cloud/entities/session';
-import { AuthService } from '@affine/core/modules/cloud/services/auth';
-import { FetchService } from '@affine/core/modules/cloud/services/fetch';
-import { ServerService } from '@affine/core/modules/cloud/services/server';
-import { AuthStore } from '@affine/core/modules/cloud/stores/auth';
-import { GlobalDialogService } from '@affine/core/modules/dialogs/services/dialog';
-import { NbstoreService } from '@affine/core/modules/storage';
-import { UrlService } from '@affine/core/modules/url/services/url';
-import { ServerDeploymentType } from '@affine/graphql';
-import { Framework } from '@toeverything/infra';
+import { AuthSession } from '@omnigraph/core/modules/cloud/entities/session';
+import { AuthService } from '@omnigraph/core/modules/cloud/services/auth';
+import { FetchService } from '@omnigraph/core/modules/cloud/services/fetch';
+import { ServerService } from '@omnigraph/core/modules/cloud/services/server';
+import { AuthStore } from '@omnigraph/core/modules/cloud/stores/auth';
+import { GlobalDialogService } from '@omnigraph/core/modules/dialogs/services/dialog';
+import { NbstoreService } from '@omnigraph/core/modules/storage';
+import { UrlService } from '@omnigraph/core/modules/url/services/url';
+import { ServerDeploymentType } from '@omnigraph/graphql';
+import { Framework } from '@omnigraph/infra';
 import { of } from 'rxjs';
 import { describe, expect, test, vi } from 'vitest';
 

@@ -1,26 +1,26 @@
-import { uniReactRoot } from '@affine/component';
-import { AffineErrorBoundary } from '@affine/core/components/affine/affine-error-boundary';
-import { AiLoginRequiredModal } from '@affine/core/components/affine/auth/ai-login-required';
-import { SWRConfigProvider } from '@affine/core/components/providers/swr-config-provider';
-import { WorkspaceSideEffects } from '@affine/core/components/providers/workspace-side-effects';
+import { uniReactRoot } from '@omnigraph/component';
+import { AffineErrorBoundary } from '@omnigraph/core/components/affine/affine-error-boundary';
+import { AiLoginRequiredModal } from '@omnigraph/core/components/affine/auth/ai-login-required';
+import { SWRConfigProvider } from '@omnigraph/core/components/providers/swr-config-provider';
+import { WorkspaceSideEffects } from '@omnigraph/core/components/providers/workspace-side-effects';
 import {
   DefaultServerService,
   WorkspaceServerService,
-} from '@affine/core/modules/cloud';
-import { GlobalContextService } from '@affine/core/modules/global-context';
-import { PeekViewManagerModal } from '@affine/core/modules/peek-view';
+} from '@omnigraph/core/modules/cloud';
+import { GlobalContextService } from '@omnigraph/core/modules/global-context';
+import { PeekViewManagerModal } from '@omnigraph/core/modules/peek-view';
 import type {
   Workspace,
   WorkspaceMetadata,
-} from '@affine/core/modules/workspace';
-import { WorkspacesService } from '@affine/core/modules/workspace';
+} from '@omnigraph/core/modules/workspace';
+import { WorkspacesService } from '@omnigraph/core/modules/workspace';
 import {
   FrameworkScope,
   LiveData,
   useLiveData,
   useService,
   useServices,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import {
   type PropsWithChildren,
   useEffect,

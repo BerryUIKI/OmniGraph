@@ -1,15 +1,15 @@
-import { Switch } from '@affine/component';
+import { Switch } from '@omnigraph/component';
 import {
   SettingHeader,
   SettingRow,
   SettingWrapper,
-} from '@affine/component/setting-components';
-import { useAppUpdater } from '@affine/core/components/hooks/use-app-updater';
-import { UrlService } from '@affine/core/modules/url';
-import { appIconMap, appNames } from '@affine/core/utils/channel';
-import { useI18n } from '@affine/i18n';
+} from '@omnigraph/component/setting-components';
+import { useAppUpdater } from '@omnigraph/core/components/hooks/use-app-updater';
+import { UrlService } from '@omnigraph/core/modules/url';
+import { appIconMap, appNames } from '@omnigraph/core/utils/channel';
+import { useI18n } from '@omnigraph/i18n';
 import { ArrowRightSmallIcon, OpenInNewIcon } from '@blocksuite/icons/rc';
-import { useServices } from '@toeverything/infra';
+import { useServices } from '@omnigraph/infra';
 import { useCallback } from 'react';
 
 import { useAppSettingHelper } from '../../../../../components/hooks/affine/use-app-setting-helper';

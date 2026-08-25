@@ -1,12 +1,12 @@
-import { Switch } from '@affine/component';
+import { Switch } from '@omnigraph/component';
 import {
   AFFINE_FLAGS,
   FeatureFlagService,
   type Flag,
-} from '@affine/core/modules/feature-flag';
-import { useI18n } from '@affine/i18n';
+} from '@omnigraph/core/modules/feature-flag';
+import { useI18n } from '@omnigraph/i18n';
 import { ArrowRightSmallIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useState } from 'react';
 
 import { SettingGroup } from '../group';

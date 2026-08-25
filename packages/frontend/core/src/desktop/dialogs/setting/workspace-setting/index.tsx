@@ -1,10 +1,10 @@
-import { useWorkspaceInfo } from '@affine/core/components/hooks/use-workspace-info';
-import { ServerService } from '@affine/core/modules/cloud';
-import type { SettingTab } from '@affine/core/modules/dialogs/constant';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { EmbeddingSettings } from '@affine/core/modules/workspace-indexer-embedding';
-import { ServerDeploymentType } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
+import { useWorkspaceInfo } from '@omnigraph/core/components/hooks/use-workspace-info';
+import { ServerService } from '@omnigraph/core/modules/cloud';
+import type { SettingTab } from '@omnigraph/core/modules/dialogs/constant';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { EmbeddingSettings } from '@omnigraph/core/modules/workspace-indexer-embedding';
+import { ServerDeploymentType } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
 import {
   AiEmbeddingIcon,
   CollaborationIcon,
@@ -14,7 +14,7 @@ import {
   SaveIcon,
   SettingsIcon,
 } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useMemo } from 'react';
 
 import type { SettingSidebarItem, SettingState } from '../types';

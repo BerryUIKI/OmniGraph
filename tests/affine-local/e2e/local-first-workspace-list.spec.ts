@@ -1,12 +1,12 @@
-import { test } from '@affine-test/kit/playwright';
-import { getPagesCount } from '@affine-test/kit/utils/filter';
-import { openHomePage } from '@affine-test/kit/utils/load-page';
-import { waitForEditorLoad } from '@affine-test/kit/utils/page-logic';
-import { clickSideBarAllPageButton } from '@affine-test/kit/utils/sidebar';
+import { test } from '@omnigraph-test/kit/playwright';
+import { getPagesCount } from '@omnigraph-test/kit/utils/filter';
+import { openHomePage } from '@omnigraph-test/kit/utils/load-page';
+import { waitForEditorLoad } from '@omnigraph-test/kit/utils/page-logic';
+import { clickSideBarAllPageButton } from '@omnigraph-test/kit/utils/sidebar';
 import {
   createLocalWorkspace,
   openWorkspaceListModal,
-} from '@affine-test/kit/utils/workspace';
+} from '@omnigraph-test/kit/utils/workspace';
 import { expect } from '@playwright/test';
 
 test('just one item in the workspace list at first', async ({

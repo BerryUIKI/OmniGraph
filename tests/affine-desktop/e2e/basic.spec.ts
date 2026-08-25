@@ -1,15 +1,15 @@
-import { test } from '@affine-test/kit/electron';
+import { test } from '@omnigraph-test/kit/electron';
 import {
   ensureInEdgelessMode,
   ensureInPageMode,
-} from '@affine-test/kit/utils/editor';
+} from '@omnigraph-test/kit/utils/editor';
 import {
   clickNewPageButton,
   getBlockSuiteEditorTitle,
   waitForEditorLoad,
-} from '@affine-test/kit/utils/page-logic';
-import { clickSideBarSettingButton } from '@affine-test/kit/utils/sidebar';
-import { createLocalWorkspace } from '@affine-test/kit/utils/workspace';
+} from '@omnigraph-test/kit/utils/page-logic';
+import { clickSideBarSettingButton } from '@omnigraph-test/kit/utils/sidebar';
+import { createLocalWorkspace } from '@omnigraph-test/kit/utils/workspace';
 import type { Page } from '@playwright/test';
 import { expect } from '@playwright/test';
 

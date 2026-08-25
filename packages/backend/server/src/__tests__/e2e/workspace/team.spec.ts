@@ -5,7 +5,7 @@ import {
   revokeMemberPermissionMutation,
   revokePublicPageMutation,
   WorkspaceMemberStatus,
-} from '@affine/graphql';
+} from '@omnigraph/graphql';
 import { PrismaClient, WorkspaceMemberSource } from '@prisma/client';
 
 import { WorkspacePolicyService } from '../../../core/permission';

@@ -1,5 +1,5 @@
-import { getDocSummaryQuery } from '@affine/graphql';
-import { Store } from '@toeverything/infra';
+import { getDocSummaryQuery } from '@omnigraph/graphql';
+import { Store } from '@omnigraph/infra';
 import { map, Observable } from 'rxjs';
 
 import type { WorkspaceServerService } from '../../cloud';

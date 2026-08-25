@@ -1,6 +1,6 @@
-import { DateValue } from '@affine/core/components/workspace-property-types/date';
-import type { LiveData } from '@toeverything/infra';
-import { useLiveData } from '@toeverything/infra';
+import { DateValue } from '@omnigraph/core/components/workspace-property-types/date';
+import type { LiveData } from '@omnigraph/infra';
+import { useLiveData } from '@omnigraph/infra';
 import dayjs from 'dayjs';
 
 import type { DatabaseCellRendererProps } from '../../../types';

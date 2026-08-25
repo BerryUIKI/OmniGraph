@@ -1,9 +1,9 @@
-import { generateSubscriptionCallbackLink } from '@affine/core/components/hooks/affine/use-subscription-notify';
-import { AuthService, SubscriptionService } from '@affine/core/modules/cloud';
-import { NativePaywallService } from '@affine/core/modules/paywall';
-import { UrlService } from '@affine/core/modules/url';
-import { SubscriptionPlan, SubscriptionRecurring } from '@affine/graphql';
-import { useFramework } from '@toeverything/infra';
+import { generateSubscriptionCallbackLink } from '@omnigraph/core/components/hooks/affine/use-subscription-notify';
+import { AuthService, SubscriptionService } from '@omnigraph/core/modules/cloud';
+import { NativePaywallService } from '@omnigraph/core/modules/paywall';
+import { UrlService } from '@omnigraph/core/modules/url';
+import { SubscriptionPlan, SubscriptionRecurring } from '@omnigraph/graphql';
+import { useFramework } from '@omnigraph/infra';
 import { nanoid } from 'nanoid';
 import { useCallback } from 'react';
 

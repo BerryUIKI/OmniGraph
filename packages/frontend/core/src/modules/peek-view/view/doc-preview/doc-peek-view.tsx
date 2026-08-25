@@ -1,13 +1,13 @@
-import { Scrollable } from '@affine/component';
-import { PageDetailLoading } from '@affine/component/page-detail-skeleton';
-import { AIAppEvents, type AIChatParams } from '@affine/core/blocksuite/ai';
-import type { AffineEditorContainer } from '@affine/core/blocksuite/block-suite-editor';
-import { EditorOutlineViewer } from '@affine/core/blocksuite/outline-viewer';
-import { AffineErrorBoundary } from '@affine/core/components/affine/affine-error-boundary';
-import { useGuard } from '@affine/core/components/guard';
-import { PageNotFound } from '@affine/core/desktop/pages/404';
-import { EditorService } from '@affine/core/modules/editor';
-import { DebugLogger } from '@affine/debug';
+import { Scrollable } from '@omnigraph/component';
+import { PageDetailLoading } from '@omnigraph/component/page-detail-skeleton';
+import { AIAppEvents, type AIChatParams } from '@omnigraph/core/blocksuite/ai';
+import type { AffineEditorContainer } from '@omnigraph/core/blocksuite/block-suite-editor';
+import { EditorOutlineViewer } from '@omnigraph/core/blocksuite/outline-viewer';
+import { AffineErrorBoundary } from '@omnigraph/core/components/affine/affine-error-boundary';
+import { useGuard } from '@omnigraph/core/components/guard';
+import { PageNotFound } from '@omnigraph/core/desktop/pages/404';
+import { EditorService } from '@omnigraph/core/modules/editor';
+import { DebugLogger } from '@omnigraph/debug';
 import { DisposableGroup } from '@blocksuite/affine/global/disposable';
 import { Bound } from '@blocksuite/affine/global/gfx';
 import { RefNodeSlotsProvider } from '@blocksuite/affine/inlines/reference';
@@ -17,7 +17,7 @@ import {
   useLiveData,
   useService,
   useServices,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import clsx from 'clsx';
 import { lazy, Suspense, useCallback, useEffect } from 'react';
 import type { Subscription } from 'rxjs';
@@ -32,7 +32,7 @@ const logger = new DebugLogger('doc-peek-view');
 
 // Lazy load BlockSuiteEditor to break circular dependency
 const BlockSuiteEditor = lazy(() =>
-  import('@affine/core/blocksuite/block-suite-editor').then(module => ({
+  import('@omnigraph/core/blocksuite/block-suite-editor').then(module => ({
     default: module.BlockSuiteEditor,
   }))
 );

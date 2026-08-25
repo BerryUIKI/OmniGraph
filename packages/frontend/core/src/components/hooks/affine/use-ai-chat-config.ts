@@ -1,20 +1,20 @@
 // packages/frontend/core/src/blocksuite/ai/hooks/useChatPanelConfig.ts
-import { AIPlaygroundService } from '@affine/core/modules/ai-button/services/playground';
-import { AIReasoningService } from '@affine/core/modules/ai-button/services/reasoning';
-import { CollectionService } from '@affine/core/modules/collection';
-import { DocsService } from '@affine/core/modules/doc';
-import { DocDisplayMetaService } from '@affine/core/modules/doc-display-meta';
-import { DocsSearchService } from '@affine/core/modules/docs-search';
+import { AIPlaygroundService } from '@omnigraph/core/modules/ai-button/services/playground';
+import { AIReasoningService } from '@omnigraph/core/modules/ai-button/services/reasoning';
+import { CollectionService } from '@omnigraph/core/modules/collection';
+import { DocsService } from '@omnigraph/core/modules/doc';
+import { DocDisplayMetaService } from '@omnigraph/core/modules/doc-display-meta';
+import { DocsSearchService } from '@omnigraph/core/modules/docs-search';
 import {
   type SearchCollectionMenuAction,
   type SearchDocMenuAction,
   SearchMenuService,
   type SearchTagMenuAction,
-} from '@affine/core/modules/search-menu/services';
-import { TagService } from '@affine/core/modules/tag';
-import { WorkspaceService } from '@affine/core/modules/workspace';
+} from '@omnigraph/core/modules/search-menu/services';
+import { TagService } from '@omnigraph/core/modules/tag';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
 import { createSignalFromObservable } from '@blocksuite/affine/shared/utils';
-import { useFramework } from '@toeverything/infra';
+import { useFramework } from '@omnigraph/infra';
 
 export function useAIChatConfig() {
   const framework = useFramework();

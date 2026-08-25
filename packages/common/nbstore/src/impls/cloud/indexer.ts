@@ -3,7 +3,7 @@ import {
   indexerAggregateQuery,
   indexerSearchQuery,
   type SearchInput,
-} from '@affine/graphql';
+} from '@omnigraph/graphql';
 import { Observable } from 'rxjs';
 
 import {

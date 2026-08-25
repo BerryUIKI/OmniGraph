@@ -1,12 +1,12 @@
-import { MenuItem } from '@affine/component';
-import type { FilterParams } from '@affine/core/modules/collection-rules';
-import type { DocRecord } from '@affine/core/modules/doc';
-import { IntegrationTypeIcon } from '@affine/core/modules/integration';
-import { INTEGRATION_TYPE_NAME_MAP } from '@affine/core/modules/integration/constant';
-import type { IntegrationType } from '@affine/core/modules/integration/type';
-import { useI18n } from '@affine/i18n';
+import { MenuItem } from '@omnigraph/component';
+import type { FilterParams } from '@omnigraph/core/modules/collection-rules';
+import type { DocRecord } from '@omnigraph/core/modules/doc';
+import { IntegrationTypeIcon } from '@omnigraph/core/modules/integration';
+import { INTEGRATION_TYPE_NAME_MAP } from '@omnigraph/core/modules/integration/constant';
+import type { IntegrationType } from '@omnigraph/core/modules/integration/type';
+import { useI18n } from '@omnigraph/i18n';
 import { IntegrationsIcon, ReadwiseIcon } from '@blocksuite/icons/rc';
-import { useLiveData } from '@toeverything/infra';
+import { useLiveData } from '@omnigraph/infra';
 
 import { PlainTextDocGroupHeader } from '../explorer/docs-view/group-header';
 import { StackProperty } from '../explorer/docs-view/stack-property';

@@ -1,11 +1,11 @@
-import { IconButton } from '@affine/component';
-import { useSharingUrl } from '@affine/core/components/hooks/affine/use-share-url';
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { useI18n } from '@affine/i18n';
+import { IconButton } from '@omnigraph/component';
+import { useSharingUrl } from '@omnigraph/core/components/hooks/affine/use-share-url';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { useI18n } from '@omnigraph/i18n';
 import { type DocMode } from '@blocksuite/affine/model';
 import { InformationIcon, LinkIcon } from '@blocksuite/icons/rc';
-import { useService } from '@toeverything/infra';
+import { useService } from '@omnigraph/infra';
 import { useCallback } from 'react';
 
 import * as styles from './edgeless-block-header.css';

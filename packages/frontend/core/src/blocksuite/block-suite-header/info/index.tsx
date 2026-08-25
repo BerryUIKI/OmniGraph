@@ -1,9 +1,9 @@
-import { IconButton } from '@affine/component';
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
+import { IconButton } from '@omnigraph/component';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import { InformationIcon } from '@blocksuite/icons/rc';
-import { useService } from '@toeverything/infra';
+import { useService } from '@omnigraph/infra';
 import { useCallback } from 'react';
 
 export const InfoButton = ({ docId }: { docId: string }) => {

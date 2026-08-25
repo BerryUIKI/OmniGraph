@@ -3,14 +3,14 @@ import {
   MenuTrigger,
   RadioGroup,
   type RadioItem,
-} from '@affine/component';
-import { SettingRow } from '@affine/component/setting-components';
-import { EditorSettingService } from '@affine/core/modules/editor-setting';
-import { useI18n } from '@affine/i18n';
+} from '@omnigraph/component';
+import { SettingRow } from '@omnigraph/component/setting-components';
+import { EditorSettingService } from '@omnigraph/core/modules/editor-setting';
+import { useI18n } from '@omnigraph/i18n';
 import { getSurfaceBlock } from '@blocksuite/affine/blocks/surface';
 import { LayoutType, MindmapStyle } from '@blocksuite/affine/model';
 import type { Store } from '@blocksuite/affine/store';
-import { useFramework, useLiveData } from '@toeverything/infra';
+import { useFramework, useLiveData } from '@omnigraph/infra';
 import { useCallback, useMemo } from 'react';
 
 import { DropdownMenu } from '../menu';

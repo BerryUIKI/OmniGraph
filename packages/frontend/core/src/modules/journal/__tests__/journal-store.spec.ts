@@ -1,4 +1,4 @@
-import { Framework, LiveData } from '@toeverything/infra';
+import { Framework, LiveData } from '@omnigraph/infra';
 import { describe, expect, test } from 'vitest';
 
 import type { DocsService } from '../../doc';

@@ -1,7 +1,7 @@
-import { Skeleton } from '@affine/component';
-import { useWorkspaceInfo } from '@affine/core/components/hooks/use-workspace-info';
-import type { WorkspaceMetadata } from '@affine/core/modules/workspace';
-import { UNTITLED_WORKSPACE_NAME } from '@affine/env/constant';
+import { Skeleton } from '@omnigraph/component';
+import { useWorkspaceInfo } from '@omnigraph/core/components/hooks/use-workspace-info';
+import type { WorkspaceMetadata } from '@omnigraph/core/modules/workspace';
+import { UNTITLED_WORKSPACE_NAME } from '@omnigraph/env/constant';
 import { DoneIcon } from '@blocksuite/icons/rc';
 import clsx from 'clsx';
 import type { HTMLAttributes } from 'react';

@@ -1,15 +1,15 @@
-import { Button, ErrorMessage, Skeleton } from '@affine/component';
-import { SettingRow } from '@affine/component/setting-components';
+import { Button, ErrorMessage, Skeleton } from '@omnigraph/component';
+import { SettingRow } from '@omnigraph/component/setting-components';
 import {
   ServerService,
   SubscriptionService,
   UserCopilotQuotaService,
-} from '@affine/core/modules/cloud';
-import { SubscriptionPlan } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
-import { useLiveData, useService } from '@toeverything/infra';
-import { cssVar } from '@toeverything/theme';
+} from '@omnigraph/core/modules/cloud';
+import { SubscriptionPlan } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
+import { useLiveData, useService } from '@omnigraph/infra';
+import { cssVar } from '@omnigraph/theme';
 import { useCallback, useEffect } from 'react';
 
 import { AIResume, AISubscribe } from '../general-setting/plans/ai/actions';

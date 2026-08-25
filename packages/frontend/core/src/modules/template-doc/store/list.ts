@@ -1,4 +1,4 @@
-import { Store } from '@toeverything/infra';
+import { Store } from '@omnigraph/infra';
 import { map } from 'rxjs';
 
 import type { WorkspaceDBService } from '../../db';

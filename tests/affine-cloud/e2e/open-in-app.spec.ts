@@ -1,11 +1,11 @@
-import { test } from '@affine-test/kit/playwright';
+import { test } from '@omnigraph-test/kit/playwright';
 import {
   createRandomUser,
   deleteUser,
   enableCloudWorkspace,
   loginUser,
-} from '@affine-test/kit/utils/cloud';
-import { waitForEditorLoad } from '@affine-test/kit/utils/page-logic';
+} from '@omnigraph-test/kit/utils/cloud';
+import { waitForEditorLoad } from '@omnigraph-test/kit/utils/page-logic';
 import { expect } from '@playwright/test';
 
 let user: {

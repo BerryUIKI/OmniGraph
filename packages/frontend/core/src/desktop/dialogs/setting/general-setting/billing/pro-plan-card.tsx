@@ -1,13 +1,13 @@
-import { Button } from '@affine/component';
-import { SettingRow } from '@affine/component/setting-components';
-import { SubscriptionService } from '@affine/core/modules/cloud';
+import { Button } from '@omnigraph/component';
+import { SettingRow } from '@omnigraph/component/setting-components';
+import { SubscriptionService } from '@omnigraph/core/modules/cloud';
 import {
   SubscriptionPlan,
   SubscriptionRecurring,
   SubscriptionStatus,
-} from '@affine/graphql';
-import { type I18nString, i18nTime, Trans, useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/graphql';
+import { type I18nString, i18nTime, Trans, useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useEffect } from 'react';
 
 import { CardNameLabelRow } from './card-name-label-row';

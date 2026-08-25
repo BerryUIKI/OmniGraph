@@ -3,15 +3,15 @@ import {
   SafeArea,
   startScopedViewTransition,
   useThemeColorV2,
-} from '@affine/component';
-import { CollectionService } from '@affine/core/modules/collection';
+} from '@omnigraph/component';
+import { CollectionService } from '@omnigraph/core/modules/collection';
 import {
   type QuickSearchItem,
   QuickSearchTagIcon,
-} from '@affine/core/modules/quicksearch';
-import { TagService } from '@affine/core/modules/tag';
-import { UserFriendlyError } from '@affine/error';
-import { useI18n } from '@affine/i18n';
+} from '@omnigraph/core/modules/quicksearch';
+import { TagService } from '@omnigraph/core/modules/tag';
+import { UserFriendlyError } from '@omnigraph/error';
+import { useI18n } from '@omnigraph/i18n';
 import { sleep } from '@blocksuite/affine/global/utils';
 import { ViewLayersIcon } from '@blocksuite/icons/rc';
 import {
@@ -19,8 +19,8 @@ import {
   useLiveData,
   useService,
   useServices,
-} from '@toeverything/infra';
-import { bodyEmphasized } from '@toeverything/theme/typography';
+} from '@omnigraph/infra';
+import { bodyEmphasized } from '@omnigraph/theme/typography';
 import { useCallback, useEffect, useMemo } from 'react';
 
 import {

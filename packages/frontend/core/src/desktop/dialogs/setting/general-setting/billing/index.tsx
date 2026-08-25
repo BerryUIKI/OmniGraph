@@ -1,12 +1,12 @@
-import { Skeleton } from '@affine/component';
+import { Skeleton } from '@omnigraph/component';
 import {
   SettingHeader,
   SettingWrapper,
-} from '@affine/component/setting-components';
-import { SubscriptionService } from '@affine/core/modules/cloud';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/component/setting-components';
+import { SubscriptionService } from '@omnigraph/core/modules/cloud';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useEffect } from 'react';
 
 import type { SettingState } from '../../types';

@@ -1,24 +1,24 @@
-import { Button, type ButtonProps } from '@affine/component/ui/button';
-import { Tooltip } from '@affine/component/ui/tooltip';
-import { generateSubscriptionCallbackLink } from '@affine/core/components/hooks/affine/use-subscription-notify';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
+import { Button, type ButtonProps } from '@omnigraph/component/ui/button';
+import { Tooltip } from '@omnigraph/component/ui/tooltip';
+import { generateSubscriptionCallbackLink } from '@omnigraph/core/components/hooks/affine/use-subscription-notify';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
 import {
   AuthService,
   ServerService,
   SubscriptionService,
-} from '@affine/core/modules/cloud';
-import { GlobalDialogService } from '@affine/core/modules/dialogs';
-import { UrlService } from '@affine/core/modules/url';
+} from '@omnigraph/core/modules/cloud';
+import { GlobalDialogService } from '@omnigraph/core/modules/dialogs';
+import { UrlService } from '@omnigraph/core/modules/url';
 import {
   type CreateCheckoutSessionInput,
   SubscriptionPlan,
   type SubscriptionRecurring,
   SubscriptionStatus,
-} from '@affine/graphql';
-import { Trans, useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
+} from '@omnigraph/graphql';
+import { Trans, useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import { DoneIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import clsx from 'clsx';
 import { nanoid } from 'nanoid';
 import type { PropsWithChildren } from 'react';

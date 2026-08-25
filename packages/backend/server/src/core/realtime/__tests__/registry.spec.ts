@@ -1,7 +1,7 @@
 import {
   getRealtimeInputKey,
   type WorkspaceQuotaStateSnapshot,
-} from '@affine/realtime';
+} from '@omnigraph/realtime';
 import test from 'ava';
 import { z } from 'zod';
 

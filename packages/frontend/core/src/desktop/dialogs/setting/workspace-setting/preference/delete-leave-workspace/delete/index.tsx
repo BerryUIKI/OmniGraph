@@ -1,10 +1,10 @@
-import { Input } from '@affine/component';
-import type { ConfirmModalProps } from '@affine/component/ui/modal';
-import { ConfirmModal } from '@affine/component/ui/modal';
-import { useWorkspaceInfo } from '@affine/core/components/hooks/use-workspace-info';
-import type { WorkspaceMetadata } from '@affine/core/modules/workspace';
-import { UNTITLED_WORKSPACE_NAME } from '@affine/env/constant';
-import { Trans, useI18n } from '@affine/i18n';
+import { Input } from '@omnigraph/component';
+import type { ConfirmModalProps } from '@omnigraph/component/ui/modal';
+import { ConfirmModal } from '@omnigraph/component/ui/modal';
+import { useWorkspaceInfo } from '@omnigraph/core/components/hooks/use-workspace-info';
+import type { WorkspaceMetadata } from '@omnigraph/core/modules/workspace';
+import { UNTITLED_WORKSPACE_NAME } from '@omnigraph/env/constant';
+import { Trans, useI18n } from '@omnigraph/i18n';
 import { useCallback, useState } from 'react';
 
 import * as styles from './style.css';

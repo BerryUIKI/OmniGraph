@@ -1,8 +1,8 @@
-import { useThemeColorV2 } from '@affine/component';
-import { PageNotFound } from '@affine/core/desktop/pages/404';
-import { GlobalContextService } from '@affine/core/modules/global-context';
-import { TagService } from '@affine/core/modules/tag';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useThemeColorV2 } from '@omnigraph/component';
+import { PageNotFound } from '@omnigraph/core/desktop/pages/404';
+import { GlobalContextService } from '@omnigraph/core/modules/global-context';
+import { TagService } from '@omnigraph/core/modules/tag';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useEffect } from 'react';
 import { useParams } from 'react-router-dom';
 

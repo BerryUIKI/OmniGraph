@@ -1,8 +1,8 @@
 import type {
   Permission,
   WorkspaceInviteLinkExpireTime,
-} from '@affine/graphql';
-import { Service } from '@toeverything/infra';
+} from '@omnigraph/graphql';
+import { Service } from '@omnigraph/infra';
 
 import type { WorkspaceService } from '../../workspace';
 import { WorkspaceMembers } from '../entities/members';

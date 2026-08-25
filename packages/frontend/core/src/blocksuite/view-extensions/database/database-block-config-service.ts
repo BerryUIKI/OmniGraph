@@ -4,7 +4,7 @@ import {
 } from '@blocksuite/affine/blocks/database';
 import type { ExtensionType } from '@blocksuite/affine/store';
 import { CalendarExternalSourceProvider } from '@blocksuite/data-view/view-presets';
-import type { FrameworkProvider } from '@toeverything/infra';
+import type { FrameworkProvider } from '@omnigraph/infra';
 
 import { createWorkspaceCalendarExternalSource } from '../../database-block/calendar/workspace-calendar-source';
 import { groupByConfigList } from '../../database-block/group-by';

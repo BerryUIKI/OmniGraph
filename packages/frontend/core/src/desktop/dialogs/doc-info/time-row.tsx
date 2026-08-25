@@ -1,8 +1,8 @@
-import { PropertyName, PropertyRoot, PropertyValue } from '@affine/component';
-import { DocsService } from '@affine/core/modules/doc';
-import { i18nTime, useI18n } from '@affine/i18n';
+import { PropertyName, PropertyRoot, PropertyValue } from '@omnigraph/component';
+import { DocsService } from '@omnigraph/core/modules/doc';
+import { i18nTime, useI18n } from '@omnigraph/i18n';
 import { DateTimeIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import clsx from 'clsx';
 import type { ConfigType } from 'dayjs';
 import { useDebouncedValue } from 'foxact/use-debounced-value';

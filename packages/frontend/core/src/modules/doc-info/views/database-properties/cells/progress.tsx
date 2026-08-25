@@ -1,8 +1,8 @@
-import { Progress, PropertyValue } from '@affine/component';
-import { ConfigModal } from '@affine/core/components/mobile';
+import { Progress, PropertyValue } from '@omnigraph/component';
+import { ConfigModal } from '@omnigraph/core/components/mobile';
 import { ProgressIcon } from '@blocksuite/icons/rc';
-import type { LiveData } from '@toeverything/infra';
-import { useLiveData } from '@toeverything/infra';
+import type { LiveData } from '@omnigraph/infra';
+import { useLiveData } from '@omnigraph/infra';
 import { useEffect, useState } from 'react';
 
 import type { DatabaseCellRendererProps } from '../../../types';

@@ -1,4 +1,4 @@
-import { Service } from '@toeverything/infra';
+import { Service } from '@omnigraph/infra';
 
 import { Doc } from '../entities/doc';
 

@@ -1,23 +1,23 @@
 import './setup-worker';
 
-import { MessagePortAuthProvider } from '@affine/mobile-shared/auth/channel';
-import { installAuthRequestProxy } from '@affine/mobile-shared/auth/request';
-import { broadcastChannelStorages } from '@affine/nbstore/broadcast-channel';
+import { MessagePortAuthProvider } from '@omnigraph/mobile-shared/auth/channel';
+import { installAuthRequestProxy } from '@omnigraph/mobile-shared/auth/request';
+import { broadcastChannelStorages } from '@omnigraph/nbstore/broadcast-channel';
 import {
   cloudStorages,
   configureSocketAuthMethod,
-} from '@affine/nbstore/cloud';
-import { idbStoragesIndexerOnly } from '@affine/nbstore/idb';
+} from '@omnigraph/nbstore/cloud';
+import { idbStoragesIndexerOnly } from '@omnigraph/nbstore/idb';
 import {
   bindNativeDBApis,
   type NativeDBApis,
   sqliteStorages,
-} from '@affine/nbstore/sqlite';
+} from '@omnigraph/nbstore/sqlite';
 import {
   StoreManagerConsumer,
   type WorkerManagerOps,
-} from '@affine/nbstore/worker/consumer';
-import { type MessageCommunicapable, OpConsumer } from '@toeverything/infra/op';
+} from '@omnigraph/nbstore/worker/consumer';
+import { type MessageCommunicapable, OpConsumer } from '@omnigraph/infra/op';
 import { AsyncCall } from 'async-call-rpc';
 
 const authProvider = new MessagePortAuthProvider();

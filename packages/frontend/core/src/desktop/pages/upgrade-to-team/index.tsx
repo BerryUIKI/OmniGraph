@@ -10,24 +10,24 @@ import {
   Modal,
   notify,
   Scrollable,
-} from '@affine/component';
-import { AuthPageContainer } from '@affine/component/auth-components';
-import { useSignOut } from '@affine/core/components/hooks/affine/use-sign-out';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { useNavigateHelper } from '@affine/core/components/hooks/use-navigate-helper';
-import { useWorkspaceInfo } from '@affine/core/components/hooks/use-workspace-info';
-import { PureWorkspaceCard } from '@affine/core/components/workspace-selector/workspace-card';
-import { AuthService } from '@affine/core/modules/cloud';
+} from '@omnigraph/component';
+import { AuthPageContainer } from '@omnigraph/component/auth-components';
+import { useSignOut } from '@omnigraph/core/components/hooks/affine/use-sign-out';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { useNavigateHelper } from '@omnigraph/core/components/hooks/use-navigate-helper';
+import { useWorkspaceInfo } from '@omnigraph/core/components/hooks/use-workspace-info';
+import { PureWorkspaceCard } from '@omnigraph/core/components/workspace-selector/workspace-card';
+import { AuthService } from '@omnigraph/core/modules/cloud';
 import {
   type WorkspaceMetadata,
   WorkspacesService,
-} from '@affine/core/modules/workspace';
-import { buildShowcaseWorkspace } from '@affine/core/utils/first-app-data';
-import { UNTITLED_WORKSPACE_NAME } from '@affine/env/constant';
-import { SubscriptionPlan, SubscriptionRecurring } from '@affine/graphql';
-import { type I18nString, Trans, useI18n } from '@affine/i18n';
+} from '@omnigraph/core/modules/workspace';
+import { buildShowcaseWorkspace } from '@omnigraph/core/utils/first-app-data';
+import { UNTITLED_WORKSPACE_NAME } from '@omnigraph/env/constant';
+import { SubscriptionPlan, SubscriptionRecurring } from '@omnigraph/graphql';
+import { type I18nString, Trans, useI18n } from '@omnigraph/i18n';
 import { DoneIcon, NewPageIcon, SignOutIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 

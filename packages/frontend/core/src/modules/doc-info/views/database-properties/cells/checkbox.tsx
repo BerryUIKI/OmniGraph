@@ -1,6 +1,6 @@
-import { CheckboxValue } from '@affine/core/components/workspace-property-types/checkbox';
-import type { LiveData } from '@toeverything/infra';
-import { useLiveData } from '@toeverything/infra';
+import { CheckboxValue } from '@omnigraph/core/components/workspace-property-types/checkbox';
+import type { LiveData } from '@omnigraph/infra';
+import { useLiveData } from '@omnigraph/infra';
 
 import type { DatabaseCellRendererProps } from '../../../types';
 

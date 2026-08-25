@@ -1,28 +1,28 @@
-import { Button, notify } from '@affine/component';
+import { Button, notify } from '@omnigraph/component';
 import {
   AuthContainer,
   AuthContent,
   AuthFooter,
   AuthHeader,
   AuthInput,
-} from '@affine/component/auth-components';
-import { OAuth } from '@affine/core/components/affine/auth/oauth';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
+} from '@omnigraph/component/auth-components';
+import { OAuth } from '@omnigraph/core/components/affine/auth/oauth';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
 import {
   AuthService,
   getSelfHostedServerName,
   ServerService,
-} from '@affine/core/modules/cloud';
-import type { AuthSessionStatus } from '@affine/core/modules/cloud/entities/session';
-import { ServerDeploymentType } from '@affine/graphql';
-import { Trans, useI18n } from '@affine/i18n';
+} from '@omnigraph/core/modules/cloud';
+import type { AuthSessionStatus } from '@omnigraph/core/modules/cloud/entities/session';
+import { ServerDeploymentType } from '@omnigraph/graphql';
+import { Trans, useI18n } from '@omnigraph/i18n';
 import {
   ArrowRightBigIcon,
   LocalWorkspaceIcon,
   PublishIcon,
 } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
-import { cssVar } from '@toeverything/theme';
+import { useLiveData, useService } from '@omnigraph/infra';
+import { cssVar } from '@omnigraph/theme';
 import {
   type Dispatch,
   type SetStateAction,

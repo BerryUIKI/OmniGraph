@@ -1,10 +1,10 @@
-import { Loading } from '@affine/component';
-import type { NodeOperation } from '@affine/core/desktop/components/navigation-panel';
-import { DocDisplayMetaService } from '@affine/core/modules/doc-display-meta';
-import { FeatureFlagService } from '@affine/core/modules/feature-flag';
-import { NavigationPanelService } from '@affine/core/modules/navigation-panel';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService, useServices } from '@toeverything/infra';
+import { Loading } from '@omnigraph/component';
+import type { NodeOperation } from '@omnigraph/core/desktop/components/navigation-panel';
+import { DocDisplayMetaService } from '@omnigraph/core/modules/doc-display-meta';
+import { FeatureFlagService } from '@omnigraph/core/modules/feature-flag';
+import { NavigationPanelService } from '@omnigraph/core/modules/navigation-panel';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService, useServices } from '@omnigraph/infra';
 import { useCallback, useEffect, useMemo } from 'react';
 
 import { MobileShellDataProjection } from '../../../../modules/navigation-projection';

@@ -1,7 +1,7 @@
-import { observeResize } from '@affine/component';
-import { AppSidebarService } from '@affine/core/modules/app-sidebar';
-import { WorkbenchService } from '@affine/core/modules/workbench';
-import { useService } from '@toeverything/infra';
+import { observeResize } from '@omnigraph/component';
+import { AppSidebarService } from '@omnigraph/core/modules/app-sidebar';
+import { WorkbenchService } from '@omnigraph/core/modules/workbench';
+import { useService } from '@omnigraph/infra';
 import { useCallback, useEffect, useRef } from 'react';
 
 let OBSERVED = false;

@@ -2,15 +2,15 @@ import {
   type DropTargetDropEvent,
   type DropTargetOptions,
   toast,
-} from '@affine/component';
-import { GlobalContextService } from '@affine/core/modules/global-context';
-import { NavigationPanelService } from '@affine/core/modules/navigation-panel';
-import type { Tag } from '@affine/core/modules/tag';
-import { TagService } from '@affine/core/modules/tag';
-import type { AffineDNDData } from '@affine/core/types/dnd';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
-import { useLiveData, useService, useServices } from '@toeverything/infra';
+} from '@omnigraph/component';
+import { GlobalContextService } from '@omnigraph/core/modules/global-context';
+import { NavigationPanelService } from '@omnigraph/core/modules/navigation-panel';
+import type { Tag } from '@omnigraph/core/modules/tag';
+import { TagService } from '@omnigraph/core/modules/tag';
+import type { AffineDNDData } from '@omnigraph/core/types/dnd';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
+import { useLiveData, useService, useServices } from '@omnigraph/infra';
 import clsx from 'clsx';
 import { useCallback, useMemo } from 'react';
 

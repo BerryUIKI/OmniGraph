@@ -1,15 +1,15 @@
-import type { RadioItem } from '@affine/component';
-import { RadioGroup, Switch } from '@affine/component';
+import type { RadioItem } from '@omnigraph/component';
+import { RadioGroup, Switch } from '@omnigraph/component';
 import {
   SettingHeader,
   SettingRow,
   SettingWrapper,
-} from '@affine/component/setting-components';
-import { LanguageMenu } from '@affine/core/components/affine/language-menu';
-import { TraySettingService } from '@affine/core/modules/editor-setting/services/tray-settings';
-import { FeatureFlagService } from '@affine/core/modules/feature-flag';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/component/setting-components';
+import { LanguageMenu } from '@omnigraph/core/components/affine/language-menu';
+import { TraySettingService } from '@omnigraph/core/modules/editor-setting/services/tray-settings';
+import { FeatureFlagService } from '@omnigraph/core/modules/feature-flag';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useTheme } from 'next-themes';
 import { useCallback, useMemo } from 'react';
 

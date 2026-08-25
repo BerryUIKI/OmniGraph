@@ -1,18 +1,18 @@
-import { Menu, MenuItem, MenuTrigger, notify } from '@affine/component';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { EditorService } from '@affine/core/modules/editor';
-import { ShareInfoService } from '@affine/core/modules/share-doc';
-import { UserFriendlyError } from '@affine/error';
-import { PublicDocMode } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
-import track from '@affine/track';
+import { Menu, MenuItem, MenuTrigger, notify } from '@omnigraph/component';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { EditorService } from '@omnigraph/core/modules/editor';
+import { ShareInfoService } from '@omnigraph/core/modules/share-doc';
+import { UserFriendlyError } from '@omnigraph/error';
+import { PublicDocMode } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
+import track from '@omnigraph/track';
 import {
   LockIcon,
   SingleSelectCheckSolidIcon,
   ViewIcon,
 } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
-import { cssVar } from '@toeverything/theme';
+import { useLiveData, useService } from '@omnigraph/infra';
+import { cssVar } from '@omnigraph/theme';
 import clsx from 'clsx';
 import { useEffect } from 'react';
 

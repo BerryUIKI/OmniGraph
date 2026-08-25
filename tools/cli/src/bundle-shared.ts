@@ -1,14 +1,14 @@
 import type { Configuration as RspackDevServerConfiguration } from '@rspack/dev-server';
 
 export const RSPACK_SUPPORTED_PACKAGES = [
-  '@affine/admin',
-  '@affine/web',
-  '@affine/mobile',
-  '@affine/ios',
-  '@affine/android',
-  '@affine/electron-renderer',
-  '@affine/server',
-  '@affine/reader',
+  '@omnigraph/admin',
+  '@omnigraph/web',
+  '@omnigraph/mobile',
+  '@omnigraph/ios',
+  '@omnigraph/android',
+  '@omnigraph/electron-renderer',
+  '@omnigraph/server',
+  '@omnigraph/reader',
 ] as const;
 
 const rspackSupportedPackageSet = new Set<string>(RSPACK_SUPPORTED_PACKAGES);

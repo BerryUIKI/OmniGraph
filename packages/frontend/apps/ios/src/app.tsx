@@ -1,15 +1,15 @@
-import { notify } from '@affine/component';
-import { getStoreManager } from '@affine/core/blocksuite/manager/store';
-import { AffineContext } from '@affine/core/components/context';
-import { AppFallback } from '@affine/core/mobile/components/app-fallback';
-import { MobileModalConfigProvider } from '@affine/core/mobile/components/mobile-modal-config-provider';
-import { configureMobileModules } from '@affine/core/mobile/modules';
-import { MobileBackCoordinator } from '@affine/core/mobile/modules/back-coordinator';
-import { HapticProvider } from '@affine/core/mobile/modules/haptics';
-import { VirtualKeyboardProvider } from '@affine/core/mobile/modules/virtual-keyboard';
-import { router } from '@affine/core/mobile/router';
-import { getCurrentNativeUserIdentifier } from '@affine/core/mobile/utils/native-user-identifier';
-import { configureCommonModules } from '@affine/core/modules';
+import { notify } from '@omnigraph/component';
+import { getStoreManager } from '@omnigraph/core/blocksuite/manager/store';
+import { AffineContext } from '@omnigraph/core/components/context';
+import { AppFallback } from '@omnigraph/core/mobile/components/app-fallback';
+import { MobileModalConfigProvider } from '@omnigraph/core/mobile/components/mobile-modal-config-provider';
+import { configureMobileModules } from '@omnigraph/core/mobile/modules';
+import { MobileBackCoordinator } from '@omnigraph/core/mobile/modules/back-coordinator';
+import { HapticProvider } from '@omnigraph/core/mobile/modules/haptics';
+import { VirtualKeyboardProvider } from '@omnigraph/core/mobile/modules/virtual-keyboard';
+import { router } from '@omnigraph/core/mobile/router';
+import { getCurrentNativeUserIdentifier } from '@omnigraph/core/mobile/utils/native-user-identifier';
+import { configureCommonModules } from '@omnigraph/core/modules';
 import {
   AuthProvider,
   AuthService,
@@ -19,40 +19,40 @@ import {
   ServersService,
   SubscriptionService,
   ValidatorProvider,
-} from '@affine/core/modules/cloud';
-import { registerNativePreviewHandlers } from '@affine/core/modules/code-block-preview-renderer';
-import { GlobalDialogService } from '@affine/core/modules/dialogs';
-import { DocsService } from '@affine/core/modules/doc';
-import { FeatureFlagService } from '@affine/core/modules/feature-flag';
-import { GlobalContextService } from '@affine/core/modules/global-context';
-import { I18nProvider } from '@affine/core/modules/i18n';
-import { LifecycleService } from '@affine/core/modules/lifecycle';
-import { NativePaywallProvider } from '@affine/core/modules/paywall';
+} from '@omnigraph/core/modules/cloud';
+import { registerNativePreviewHandlers } from '@omnigraph/core/modules/code-block-preview-renderer';
+import { GlobalDialogService } from '@omnigraph/core/modules/dialogs';
+import { DocsService } from '@omnigraph/core/modules/doc';
+import { FeatureFlagService } from '@omnigraph/core/modules/feature-flag';
+import { GlobalContextService } from '@omnigraph/core/modules/global-context';
+import { I18nProvider } from '@omnigraph/core/modules/i18n';
+import { LifecycleService } from '@omnigraph/core/modules/lifecycle';
+import { NativePaywallProvider } from '@omnigraph/core/modules/paywall';
 import {
   configureLocalStorageStateStorageImpls,
   NbstoreProvider,
-} from '@affine/core/modules/storage';
-import { PopupWindowProvider, UrlService } from '@affine/core/modules/url';
-import { ClientSchemeProvider } from '@affine/core/modules/url/providers/client-schema';
+} from '@omnigraph/core/modules/storage';
+import { PopupWindowProvider, UrlService } from '@omnigraph/core/modules/url';
+import { ClientSchemeProvider } from '@omnigraph/core/modules/url/providers/client-schema';
 import {
   configureBrowserWorkbenchModule,
   WorkbenchService,
-} from '@affine/core/modules/workbench';
+} from '@omnigraph/core/modules/workbench';
 import {
   getAFFiNEWorkspaceSchema,
   WorkspacesService,
-} from '@affine/core/modules/workspace';
-import { configureBrowserWorkspaceFlavours } from '@affine/core/modules/workspace-engine';
-import { getWorkerUrl } from '@affine/env/worker';
+} from '@omnigraph/core/modules/workspace';
+import { configureBrowserWorkspaceFlavours } from '@omnigraph/core/modules/workspace-engine';
+import { getWorkerUrl } from '@omnigraph/env/worker';
 import {
   OAuthProviderType,
   refreshSubscriptionMutation,
   requestApplySubscriptionMutation,
-} from '@affine/graphql';
-import { I18n } from '@affine/i18n';
-import { serveAuthRequests } from '@affine/mobile-shared/auth/channel';
-import { StoreManagerClient } from '@affine/nbstore/worker/client';
-import { setTelemetryTransport } from '@affine/track';
+} from '@omnigraph/graphql';
+import { I18n } from '@omnigraph/i18n';
+import { serveAuthRequests } from '@omnigraph/mobile-shared/auth/channel';
+import { StoreManagerClient } from '@omnigraph/nbstore/worker/client';
+import { setTelemetryTransport } from '@omnigraph/track';
 import { Container } from '@blocksuite/affine/global/di';
 import {
   docLinkBaseURLMiddleware,
@@ -72,8 +72,8 @@ import {
   getCurrentStore,
   useLiveData,
   useService,
-} from '@toeverything/infra';
-import { OpClient } from '@toeverything/infra/op';
+} from '@omnigraph/infra';
+import { OpClient } from '@omnigraph/infra/op';
 import { AsyncCall } from 'async-call-rpc';
 import { AppTrackingTransparency } from 'capacitor-plugin-app-tracking-transparency';
 import { useTheme } from 'next-themes';

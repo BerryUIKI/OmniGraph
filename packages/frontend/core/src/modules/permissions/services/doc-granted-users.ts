@@ -1,5 +1,5 @@
-import { DocRole } from '@affine/graphql';
-import type { DocGrantedUserSnapshot } from '@affine/realtime';
+import { DocRole } from '@omnigraph/graphql';
+import type { DocGrantedUserSnapshot } from '@omnigraph/realtime';
 import {
   catchErrorInto,
   effect,
@@ -9,7 +9,7 @@ import {
   onStart,
   Service,
   smartRetry,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import type { Subscription } from 'rxjs';
 import { EMPTY, exhaustMap, tap } from 'rxjs';
 

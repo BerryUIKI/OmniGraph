@@ -4,17 +4,17 @@ import {
   Menu,
   MenuItem,
   Tooltip,
-} from '@affine/component';
-import { AddFilterMenu } from '@affine/core/components/filter/add-filter';
+} from '@omnigraph/component';
+import { AddFilterMenu } from '@omnigraph/core/components/filter/add-filter';
 import {
   CollectionService,
   type PinnedCollectionRecord,
   PinnedCollectionService,
-} from '@affine/core/modules/collection';
-import type { FilterParams } from '@affine/core/modules/collection-rules';
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
-import { useI18n } from '@affine/i18n';
-import track from '@affine/track';
+} from '@omnigraph/core/modules/collection';
+import type { FilterParams } from '@omnigraph/core/modules/collection-rules';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
+import { useI18n } from '@omnigraph/i18n';
+import track from '@omnigraph/track';
 import {
   CloseIcon,
   CollectionsIcon,
@@ -22,7 +22,7 @@ import {
   FilterIcon,
   PlusIcon,
 } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useMemo, useState } from 'react';
 
 import * as styles from './pinned-collections.css';

@@ -1,5 +1,5 @@
-import { UserFriendlyError } from '@affine/error';
-import { gqlFetcherFactory } from '@affine/graphql';
+import { UserFriendlyError } from '@omnigraph/error';
+import { gqlFetcherFactory } from '@omnigraph/graphql';
 
 import { DummyConnection } from '../../connection';
 

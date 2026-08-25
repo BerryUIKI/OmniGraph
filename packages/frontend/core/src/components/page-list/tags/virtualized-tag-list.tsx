@@ -1,7 +1,7 @@
-import type { Tag } from '@affine/core/modules/tag';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { Trans } from '@affine/i18n';
-import { useService } from '@toeverything/infra';
+import type { Tag } from '@omnigraph/core/modules/tag';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { Trans } from '@omnigraph/i18n';
+import { useService } from '@omnigraph/infra';
 import { useCallback, useMemo, useRef, useState } from 'react';
 
 import { ListFloatingToolbar } from '../components/list-floating-toolbar';

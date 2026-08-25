@@ -1,16 +1,16 @@
-import { ConfirmModal, Input, notify } from '@affine/component';
+import { ConfirmModal, Input, notify } from '@omnigraph/component';
 import {
   SettingRow,
   SettingWrapper,
-} from '@affine/component/setting-components';
-import { AuthService, ServerService } from '@affine/core/modules/cloud';
-import { WorkspacesService } from '@affine/core/modules/workspace';
-import { UserFriendlyError } from '@affine/error';
-import { Trans, useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
+} from '@omnigraph/component/setting-components';
+import { AuthService, ServerService } from '@omnigraph/core/modules/cloud';
+import { WorkspacesService } from '@omnigraph/core/modules/workspace';
+import { UserFriendlyError } from '@omnigraph/error';
+import { Trans, useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import { ArrowRightSmallIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
-import { cssVarV2 } from '@toeverything/theme/v2';
+import { useLiveData, useService } from '@omnigraph/infra';
+import { cssVarV2 } from '@omnigraph/theme/v2';
 import { useCallback, useState } from 'react';
 
 import * as styles from './style.css';

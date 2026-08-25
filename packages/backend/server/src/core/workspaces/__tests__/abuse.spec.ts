@@ -4,7 +4,7 @@ import {
   createInviteLinkMutation,
   inviteByEmailsMutation,
   WorkspaceInviteLinkExpireTime,
-} from '@affine/graphql';
+} from '@omnigraph/graphql';
 import { PrismaClient, WorkspaceMemberStatus } from '@prisma/client';
 import test from 'ava';
 import type { Request } from 'express';

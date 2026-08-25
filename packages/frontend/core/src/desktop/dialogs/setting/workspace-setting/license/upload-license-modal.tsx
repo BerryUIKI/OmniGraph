@@ -1,18 +1,18 @@
-import { Button, Modal, notify, useConfirmModal } from '@affine/component';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { Upload } from '@affine/core/components/pure/file-upload';
+import { Button, Modal, notify, useConfirmModal } from '@omnigraph/component';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { Upload } from '@omnigraph/core/components/pure/file-upload';
 import {
   SelfhostLicenseService,
   WorkspaceSubscriptionService,
-} from '@affine/core/modules/cloud';
-import { WorkspacePermissionService } from '@affine/core/modules/permissions';
-import { WorkspaceQuotaService } from '@affine/core/modules/quota';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { copyTextToClipboard } from '@affine/core/utils/clipboard';
-import { UserFriendlyError } from '@affine/error';
-import { Trans, useI18n } from '@affine/i18n';
+} from '@omnigraph/core/modules/cloud';
+import { WorkspacePermissionService } from '@omnigraph/core/modules/permissions';
+import { WorkspaceQuotaService } from '@omnigraph/core/modules/quota';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { copyTextToClipboard } from '@omnigraph/core/utils/clipboard';
+import { UserFriendlyError } from '@omnigraph/error';
+import { Trans, useI18n } from '@omnigraph/i18n';
 import { CopyIcon, FileIcon } from '@blocksuite/icons/rc';
-import { useService } from '@toeverything/infra';
+import { useService } from '@omnigraph/infra';
 import { useCallback, useEffect, useState } from 'react';
 
 import * as styles from './upload-license-modal.css';

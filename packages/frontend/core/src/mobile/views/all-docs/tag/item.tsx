@@ -1,9 +1,9 @@
-import { IconButton } from '@affine/component';
-import { IsFavoriteIcon } from '@affine/core/components/pure/icons';
-import { CompatibleFavoriteItemsAdapter } from '@affine/core/modules/favorite';
-import type { Tag } from '@affine/core/modules/tag';
-import { WorkbenchLink } from '@affine/core/modules/workbench';
-import { useLiveData, useService } from '@toeverything/infra';
+import { IconButton } from '@omnigraph/component';
+import { IsFavoriteIcon } from '@omnigraph/core/components/pure/icons';
+import { CompatibleFavoriteItemsAdapter } from '@omnigraph/core/modules/favorite';
+import type { Tag } from '@omnigraph/core/modules/tag';
+import { WorkbenchLink } from '@omnigraph/core/modules/workbench';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { type MouseEvent, useCallback } from 'react';
 
 import { content, item, prefixIcon, suffixIcon } from './styles.css';

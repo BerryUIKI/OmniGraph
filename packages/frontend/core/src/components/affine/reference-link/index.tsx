@@ -1,13 +1,13 @@
-import { DocsService } from '@affine/core/modules/doc';
-import { DocDisplayMetaService } from '@affine/core/modules/doc-display-meta';
-import { JournalService } from '@affine/core/modules/journal';
-import { PeekViewService } from '@affine/core/modules/peek-view/services/peek-view';
-import { useInsidePeekView } from '@affine/core/modules/peek-view/view/modal-container';
-import { WorkbenchLink } from '@affine/core/modules/workbench';
-import { track } from '@affine/track';
+import { DocsService } from '@omnigraph/core/modules/doc';
+import { DocDisplayMetaService } from '@omnigraph/core/modules/doc-display-meta';
+import { JournalService } from '@omnigraph/core/modules/journal';
+import { PeekViewService } from '@omnigraph/core/modules/peek-view/services/peek-view';
+import { useInsidePeekView } from '@omnigraph/core/modules/peek-view/view/modal-container';
+import { WorkbenchLink } from '@omnigraph/core/modules/workbench';
+import { track } from '@omnigraph/track';
 import type { DocMode } from '@blocksuite/affine/model';
 import type { Workspace } from '@blocksuite/affine/store';
-import { LiveData, useLiveData, useService } from '@toeverything/infra';
+import { LiveData, useLiveData, useService } from '@omnigraph/infra';
 import clsx from 'clsx';
 import { nanoid } from 'nanoid';
 import {

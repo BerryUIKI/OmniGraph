@@ -3,8 +3,8 @@ import {
   deactivateLicenseMutation,
   getLicenseQuery,
   installLicenseMutation,
-} from '@affine/graphql';
-import { Store } from '@toeverything/infra';
+} from '@omnigraph/graphql';
+import { Store } from '@omnigraph/infra';
 
 import type { WorkspaceServerService } from '../services/workspace-server';
 

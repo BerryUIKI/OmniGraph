@@ -1,5 +1,5 @@
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useEffect } from 'react';
 import type { FallbackProps } from 'react-error-boundary';
 

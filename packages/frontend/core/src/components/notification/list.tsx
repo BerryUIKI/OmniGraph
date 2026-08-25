@@ -8,17 +8,17 @@ import {
   observeIntersection,
   Scrollable,
   Skeleton,
-} from '@affine/component';
-import { AuthService, InvitationService } from '@affine/core/modules/cloud';
-import { GlobalDialogService } from '@affine/core/modules/dialogs';
+} from '@omnigraph/component';
+import { AuthService, InvitationService } from '@omnigraph/core/modules/cloud';
+import { GlobalDialogService } from '@omnigraph/core/modules/dialogs';
 import {
   type Notification,
   NotificationListService,
   NotificationType,
-} from '@affine/core/modules/notification';
-import { WorkspacesService } from '@affine/core/modules/workspace';
-import { extractEmojiIcon } from '@affine/core/utils';
-import { UserFriendlyError } from '@affine/error';
+} from '@omnigraph/core/modules/notification';
+import { WorkspacesService } from '@omnigraph/core/modules/workspace';
+import { extractEmojiIcon } from '@omnigraph/core/utils';
+import { UserFriendlyError } from '@omnigraph/error';
 import type {
   InvitationAcceptedNotificationBodyType,
   InvitationBlockedNotificationBodyType,
@@ -27,9 +27,9 @@ import type {
   InvitationReviewDeclinedNotificationBodyType,
   InvitationReviewRequestNotificationBodyType,
   MentionNotificationBodyType,
-} from '@affine/graphql';
-import { i18nTime, Trans, useI18n } from '@affine/i18n';
-import track from '@affine/track';
+} from '@omnigraph/graphql';
+import { i18nTime, Trans, useI18n } from '@omnigraph/i18n';
+import track from '@omnigraph/track';
 import {
   CollaborationIcon,
   DeleteIcon,
@@ -38,7 +38,7 @@ import {
   NotificationIcon,
   PageIcon,
 } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import clsx from 'clsx';
 import {
   useCallback,

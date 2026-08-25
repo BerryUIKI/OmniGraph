@@ -1,5 +1,5 @@
-import { getMermaidRenderer } from '@affine/core/modules/mermaid/renderer';
-import { getTypstRenderer } from '@affine/core/modules/typst/renderer';
+import { getMermaidRenderer } from '@omnigraph/core/modules/mermaid/renderer';
+import { getTypstRenderer } from '@omnigraph/core/modules/typst/renderer';
 
 import { renderClassicMermaidSvg } from './classic-mermaid';
 import { isMermaidWasmNativeRendererEnabled } from './runtime-config';

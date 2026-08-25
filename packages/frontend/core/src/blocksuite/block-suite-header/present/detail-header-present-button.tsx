@@ -1,7 +1,7 @@
-import { IconButton } from '@affine/component';
-import { EditorService } from '@affine/core/modules/editor';
+import { IconButton } from '@omnigraph/component';
+import { EditorService } from '@omnigraph/core/modules/editor';
 import { PresentationIcon } from '@blocksuite/icons/rc';
-import { useService } from '@toeverything/infra';
+import { useService } from '@omnigraph/infra';
 
 export const DetailPageHeaderPresentButton = () => {
   const editorService = useService(EditorService);

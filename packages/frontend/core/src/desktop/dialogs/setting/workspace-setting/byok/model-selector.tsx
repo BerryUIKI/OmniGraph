@@ -5,8 +5,8 @@ import {
   Menu,
   MenuItem,
   Switch,
-} from '@affine/component';
-import { useI18n } from '@affine/i18n';
+} from '@omnigraph/component';
+import { useI18n } from '@omnigraph/i18n';
 import { MoreHorizontalIcon } from '@blocksuite/icons/rc';
 import { useState } from 'react';
 

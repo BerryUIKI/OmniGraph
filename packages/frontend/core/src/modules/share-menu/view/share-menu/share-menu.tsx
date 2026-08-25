@@ -1,17 +1,17 @@
-import { Tabs, Tooltip, useConfirmModal } from '@affine/component';
-import { Button } from '@affine/component/ui/button';
-import { Menu } from '@affine/component/ui/menu';
-import { ServerService } from '@affine/core/modules/cloud';
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
-import { WorkspacePermissionService } from '@affine/core/modules/permissions';
-import { WorkspaceQuotaService } from '@affine/core/modules/quota';
-import { ShareInfoService } from '@affine/core/modules/share-doc';
-import type { WorkspaceMetadata } from '@affine/core/modules/workspace';
-import { ServerDeploymentType, SubscriptionPlan } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
+import { Tabs, Tooltip, useConfirmModal } from '@omnigraph/component';
+import { Button } from '@omnigraph/component/ui/button';
+import { Menu } from '@omnigraph/component/ui/menu';
+import { ServerService } from '@omnigraph/core/modules/cloud';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
+import { WorkspacePermissionService } from '@omnigraph/core/modules/permissions';
+import { WorkspaceQuotaService } from '@omnigraph/core/modules/quota';
+import { ShareInfoService } from '@omnigraph/core/modules/share-doc';
+import type { WorkspaceMetadata } from '@omnigraph/core/modules/workspace';
+import { ServerDeploymentType, SubscriptionPlan } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
 import type { Store } from '@blocksuite/affine/store';
 import { LockIcon, PublishIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import {
   forwardRef,
   type PropsWithChildren,

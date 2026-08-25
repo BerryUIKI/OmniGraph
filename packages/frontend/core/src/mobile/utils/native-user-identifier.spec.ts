@@ -1,4 +1,4 @@
-import { LiveData } from '@toeverything/infra';
+import { LiveData } from '@omnigraph/infra';
 import { afterEach, describe, expect, test, vi } from 'vitest';
 
 import type { NativeUserIdentifierAuthService } from './native-user-identifier';

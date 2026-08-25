@@ -2,9 +2,9 @@ import {
   Avatar,
   AvatarFallback,
   AvatarImage,
-} from '@affine/admin/components/ui/avatar';
-import { cn } from '@affine/admin/utils';
-import { FeatureType } from '@affine/graphql';
+} from '@omnigraph/admin/components/ui/avatar';
+import { cn } from '@omnigraph/admin/utils';
+import { FeatureType } from '@omnigraph/graphql';
 import {
   AccountIcon,
   EmailIcon,

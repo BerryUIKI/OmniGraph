@@ -1,15 +1,15 @@
-import { IconButton, Skeleton } from '@affine/component';
-import { useCatchEventCallback } from '@affine/core/components/hooks/use-catch-event-hook';
-import { PagePreview } from '@affine/core/components/page-list/page-content-preview';
-import { IsFavoriteIcon } from '@affine/core/components/pure/icons';
-import { DocDisplayMetaService } from '@affine/core/modules/doc-display-meta';
-import { CompatibleFavoriteItemsAdapter } from '@affine/core/modules/favorite';
+import { IconButton, Skeleton } from '@omnigraph/component';
+import { useCatchEventCallback } from '@omnigraph/core/components/hooks/use-catch-event-hook';
+import { PagePreview } from '@omnigraph/core/components/page-list/page-content-preview';
+import { IsFavoriteIcon } from '@omnigraph/core/components/pure/icons';
+import { DocDisplayMetaService } from '@omnigraph/core/modules/doc-display-meta';
+import { CompatibleFavoriteItemsAdapter } from '@omnigraph/core/modules/favorite';
 import {
   WorkbenchLink,
   type WorkbenchLinkProps,
-} from '@affine/core/modules/workbench';
+} from '@omnigraph/core/modules/workbench';
 import type { DocMeta } from '@blocksuite/affine/store';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import clsx from 'clsx';
 import { forwardRef, type ReactNode, useMemo, useRef } from 'react';
 

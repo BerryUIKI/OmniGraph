@@ -1,8 +1,8 @@
-import { Button } from '@affine/component';
-import { AuthService, SubscriptionService } from '@affine/core/modules/cloud';
-import { SubscriptionPlan, SubscriptionRecurring } from '@affine/graphql';
-import { Trans, useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+import { Button } from '@omnigraph/component';
+import { AuthService, SubscriptionService } from '@omnigraph/core/modules/cloud';
+import { SubscriptionPlan, SubscriptionRecurring } from '@omnigraph/graphql';
+import { Trans, useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 
 import { SignUpAction, Upgrade } from '../plan-card';
 import { BelieverCard } from './believer-card';

@@ -1,10 +1,10 @@
-import { toDocSearchParams } from '@affine/core/modules/navigation';
-import type { IndexerPreferOptions, IndexerSyncState } from '@affine/nbstore';
+import { toDocSearchParams } from '@omnigraph/core/modules/navigation';
+import type { IndexerPreferOptions, IndexerSyncState } from '@omnigraph/nbstore';
 import {
   type ReferenceParams,
   ReferenceParamsSchema,
 } from '@blocksuite/affine/model';
-import { fromPromise, LiveData, Service } from '@toeverything/infra';
+import { fromPromise, LiveData, Service } from '@omnigraph/infra';
 import { isEmpty, omit } from 'lodash-es';
 import {
   distinctUntilChanged,

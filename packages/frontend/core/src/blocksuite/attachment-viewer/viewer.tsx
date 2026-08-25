@@ -1,4 +1,4 @@
-import { IconButton, Menu, MenuItem } from '@affine/component';
+import { IconButton, Menu, MenuItem } from '@omnigraph/component';
 import type { AttachmentBlockModel } from '@blocksuite/affine/model';
 import {
   //EditIcon,

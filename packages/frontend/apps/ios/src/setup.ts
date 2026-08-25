@@ -1,5 +1,5 @@
-import '@affine/core/bootstrap/browser';
-import '@affine/core/bootstrap/cleanup';
+import '@omnigraph/core/bootstrap/browser';
+import '@omnigraph/core/bootstrap/cleanup';
 import './proxy';
 
 import { viewportRuntimeConfig } from '@blocksuite/affine/std/gfx';

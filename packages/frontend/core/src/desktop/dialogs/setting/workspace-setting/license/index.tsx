@@ -1,28 +1,28 @@
-import { Button, notify } from '@affine/component';
+import { Button, notify } from '@omnigraph/component';
 import {
   SettingHeader,
   SettingRow,
-} from '@affine/component/setting-components';
-import { getUpgradeQuestionnaireLink } from '@affine/core/components/hooks/affine/use-subscription-notify';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { useMutation } from '@affine/core/components/hooks/use-mutation';
+} from '@omnigraph/component/setting-components';
+import { getUpgradeQuestionnaireLink } from '@omnigraph/core/components/hooks/affine/use-subscription-notify';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { useMutation } from '@omnigraph/core/components/hooks/use-mutation';
 import {
   AuthService,
   SelfhostLicenseService,
   WorkspaceSubscriptionService,
-} from '@affine/core/modules/cloud';
-import { WorkspacePermissionService } from '@affine/core/modules/permissions';
-import { UrlService } from '@affine/core/modules/url';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { UserFriendlyError } from '@affine/error';
+} from '@omnigraph/core/modules/cloud';
+import { WorkspacePermissionService } from '@omnigraph/core/modules/permissions';
+import { UrlService } from '@omnigraph/core/modules/url';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { UserFriendlyError } from '@omnigraph/error';
 import {
   createSelfhostCustomerPortalMutation,
   SubscriptionPlan,
   SubscriptionRecurring,
   SubscriptionVariant,
-} from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
-import { FrameworkScope, useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
+import { FrameworkScope, useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useEffect, useState } from 'react';
 
 import { EnableCloudPanel } from '../preference/enable-cloud';

@@ -1,16 +1,16 @@
-import { Avatar, IconButton, Loading, Menu, notify } from '@affine/component';
-import { Pagination } from '@affine/component/setting-components';
-import { type AuthAccountInfo, AuthService } from '@affine/core/modules/cloud';
+import { Avatar, IconButton, Loading, Menu, notify } from '@omnigraph/component';
+import { Pagination } from '@omnigraph/component/setting-components';
+import { type AuthAccountInfo, AuthService } from '@omnigraph/core/modules/cloud';
 import {
   type Member,
   WorkspaceMembersService,
-} from '@affine/core/modules/permissions';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { UserFriendlyError } from '@affine/error';
-import { Permission, WorkspaceMemberStatus } from '@affine/graphql';
-import { type I18nString, useI18n } from '@affine/i18n';
+} from '@omnigraph/core/modules/permissions';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { UserFriendlyError } from '@omnigraph/error';
+import { Permission, WorkspaceMemberStatus } from '@omnigraph/graphql';
+import { type I18nString, useI18n } from '@omnigraph/i18n';
 import { MoreVerticalIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import clsx from 'clsx';
 import { clamp } from 'lodash-es';
 import { useCallback, useEffect, useMemo, useState } from 'react';

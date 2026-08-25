@@ -1,6 +1,6 @@
-import { apis } from '@affine/electron-api';
-import type { AppConfigSchema } from '@toeverything/infra';
-import { AppConfigStorage, defaultAppConfig } from '@toeverything/infra';
+import { apis } from '@omnigraph/electron-api';
+import type { AppConfigSchema } from '@omnigraph/infra';
+import { AppConfigStorage, defaultAppConfig } from '@omnigraph/infra';
 import type { Dispatch } from 'react';
 import { useEffect, useMemo, useState } from 'react';
 

@@ -1,9 +1,9 @@
-import { MenuItem } from '@affine/component/ui/menu';
-import { DefaultServerService } from '@affine/core/modules/cloud';
-import { ServerFeature } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
+import { MenuItem } from '@omnigraph/component/ui/menu';
+import { DefaultServerService } from '@omnigraph/core/modules/cloud';
+import { ServerFeature } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
 import { ImportIcon, PlusIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 
 import * as styles from './index.css';
 

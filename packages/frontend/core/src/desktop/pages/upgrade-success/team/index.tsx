@@ -1,7 +1,7 @@
-import { Button } from '@affine/component';
-import { AuthPageContainer } from '@affine/component/auth-components';
-import { useNavigateHelper } from '@affine/core/components/hooks/use-navigate-helper';
-import { Trans, useI18n } from '@affine/i18n';
+import { Button } from '@omnigraph/component';
+import { AuthPageContainer } from '@omnigraph/component/auth-components';
+import { useNavigateHelper } from '@omnigraph/core/components/hooks/use-navigate-helper';
+import { Trans, useI18n } from '@omnigraph/i18n';
 import { useCallback } from 'react';
 
 import * as styles from './styles.css';

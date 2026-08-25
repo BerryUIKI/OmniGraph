@@ -1,12 +1,12 @@
-import { Button, Loading } from '@affine/component';
-import { Pagination, SettingRow } from '@affine/component/setting-components';
-import { WorkspaceInvoicesService } from '@affine/core/modules/cloud';
-import { UrlService } from '@affine/core/modules/url';
-import { UserFriendlyError } from '@affine/error';
-import { type InvoicesQuery, InvoiceStatus } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
-import { cssVar } from '@toeverything/theme';
+import { Button, Loading } from '@omnigraph/component';
+import { Pagination, SettingRow } from '@omnigraph/component/setting-components';
+import { WorkspaceInvoicesService } from '@omnigraph/core/modules/cloud';
+import { UrlService } from '@omnigraph/core/modules/url';
+import { UserFriendlyError } from '@omnigraph/error';
+import { type InvoicesQuery, InvoiceStatus } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
+import { cssVar } from '@omnigraph/theme';
 import { useCallback, useEffect } from 'react';
 
 import * as styles from './styles.css';

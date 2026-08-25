@@ -1,14 +1,14 @@
-import { DocsService } from '@affine/core/modules/doc';
+import { DocsService } from '@omnigraph/core/modules/doc';
 import {
   CreationQuickSearchSession,
   DocsQuickSearchSession,
   LinksQuickSearchSession,
   QuickSearchService,
   RecentDocsQuickSearchSession,
-} from '@affine/core/modules/quicksearch';
-import { ExternalLinksQuickSearchSession } from '@affine/core/modules/quicksearch/impls/external-links';
-import { JournalsQuickSearchSession } from '@affine/core/modules/quicksearch/impls/journals';
-import { track } from '@affine/track';
+} from '@omnigraph/core/modules/quicksearch';
+import { ExternalLinksQuickSearchSession } from '@omnigraph/core/modules/quicksearch/impls/external-links';
+import { JournalsQuickSearchSession } from '@omnigraph/core/modules/quicksearch/impls/journals';
+import { track } from '@omnigraph/track';
 import {
   BookmarkSlashMenuConfigIdentifier,
   insertLinkByQuickSearchCommand,
@@ -24,7 +24,7 @@ import type {
   SlashMenuConfig,
   SlashMenuItem,
 } from '@blocksuite/affine/widgets/slash-menu';
-import type { FrameworkProvider } from '@toeverything/infra';
+import type { FrameworkProvider } from '@omnigraph/infra';
 import { pick } from 'lodash-es';
 
 export function patchQuickSearchService(framework: FrameworkProvider) {

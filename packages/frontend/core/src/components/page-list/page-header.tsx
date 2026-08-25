@@ -1,7 +1,7 @@
-import type { CheckboxProps } from '@affine/component';
-import { Checkbox } from '@affine/component';
-import { useCatchEventCallback } from '@affine/core/components/hooks/use-catch-event-hook';
-import { useI18n } from '@affine/i18n';
+import type { CheckboxProps } from '@omnigraph/component';
+import { Checkbox } from '@omnigraph/component';
+import { useCatchEventCallback } from '@omnigraph/core/components/hooks/use-catch-event-hook';
+import { useI18n } from '@omnigraph/i18n';
 import { MultiSelectIcon } from '@blocksuite/icons/rc';
 import clsx from 'clsx';
 import { selectAtom } from 'jotai/utils';

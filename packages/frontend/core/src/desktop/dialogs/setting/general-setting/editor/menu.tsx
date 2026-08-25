@@ -1,4 +1,4 @@
-import { Menu } from '@affine/component';
+import { Menu } from '@omnigraph/component';
 import { type ReactNode } from 'react';
 
 export const DropdownMenu = ({

@@ -1,4 +1,4 @@
-import { cssVar } from '@toeverything/theme';
+import { cssVar } from '@omnigraph/theme';
 import { globalStyle, style } from '@vanilla-extract/css';
 export const wrapper = style({
   width: '100%',

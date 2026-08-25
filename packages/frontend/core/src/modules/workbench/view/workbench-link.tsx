@@ -1,8 +1,8 @@
-import { useDraggable } from '@affine/component';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import type { AffineDNDData, AffineDNDEntity } from '@affine/core/types/dnd';
-import { inferOpenMode as inferOpenAt } from '@affine/core/utils';
-import { useLiveData, useServices } from '@toeverything/infra';
+import { useDraggable } from '@omnigraph/component';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import type { AffineDNDData, AffineDNDEntity } from '@omnigraph/core/types/dnd';
+import { inferOpenMode as inferOpenAt } from '@omnigraph/core/utils';
+import { useLiveData, useServices } from '@omnigraph/infra';
 import { type To } from 'history';
 import { forwardRef, type MouseEvent } from 'react';
 

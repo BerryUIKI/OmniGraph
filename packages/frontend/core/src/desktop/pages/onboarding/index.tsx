@@ -1,5 +1,5 @@
-import { DesktopApiService } from '@affine/core/modules/desktop-api';
-import { useServiceOptional } from '@toeverything/infra';
+import { DesktopApiService } from '@omnigraph/core/modules/desktop-api';
+import { useServiceOptional } from '@omnigraph/infra';
 import { useCallback } from 'react';
 import { redirect } from 'react-router-dom';
 

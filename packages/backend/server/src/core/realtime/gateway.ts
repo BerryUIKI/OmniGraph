@@ -2,8 +2,8 @@ import type {
   RealtimeRequestEnvelope,
   RealtimeSubscribeEnvelope,
   RealtimeUnsubscribeEnvelope,
-} from '@affine/realtime';
-import { getRealtimeInputKey } from '@affine/realtime';
+} from '@omnigraph/realtime';
+import { getRealtimeInputKey } from '@omnigraph/realtime';
 import {
   applyDecorators,
   Logger,

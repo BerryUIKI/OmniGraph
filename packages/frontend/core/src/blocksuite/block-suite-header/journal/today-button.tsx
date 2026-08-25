@@ -1,6 +1,6 @@
-import { Button } from '@affine/component';
-import { useJournalRouteHelper } from '@affine/core/components/hooks/use-journal';
-import { useI18n } from '@affine/i18n';
+import { Button } from '@omnigraph/component';
+import { useJournalRouteHelper } from '@omnigraph/core/components/hooks/use-journal';
+import { useI18n } from '@omnigraph/i18n';
 import { useCallback } from 'react';
 
 export const JournalTodayButton = () => {

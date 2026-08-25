@@ -1,5 +1,5 @@
 {
-  "name": "@affine-tools/cli",
+  "name": "@omnigraph-tools/cli",
   "version": "0.27.0",
   "type": "module",
   "private": true,
@@ -15,8 +15,8 @@
     "affine": "r ./src/affine.ts"
   },
   "dependencies": {
-    "@affine-tools/utils": "workspace:*",
-    "@affine/s3-compat": "workspace:*",
+    "@omnigraph-tools/utils": "workspace:*",
+    "@omnigraph/s3-compat": "workspace:*",
     "@napi-rs/simple-git": "^1.0.0",
     "@rspack/core": "^2.0.8",
     "@rspack/dev-server": "^2.1.0",

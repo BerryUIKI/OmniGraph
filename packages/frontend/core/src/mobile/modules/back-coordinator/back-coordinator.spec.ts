@@ -1,4 +1,4 @@
-import { Framework } from '@toeverything/infra';
+import { Framework } from '@omnigraph/infra';
 import { describe, expect, it, vi } from 'vitest';
 
 import { MobileBackCoordinator } from './back-coordinator';

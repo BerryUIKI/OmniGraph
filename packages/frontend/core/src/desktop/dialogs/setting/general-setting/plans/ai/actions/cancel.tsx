@@ -1,12 +1,12 @@
-import { Button, type ButtonProps, useConfirmModal } from '@affine/component';
-import { useDowngradeNotify } from '@affine/core/components/affine/subscription-landing/notify';
-import { getDowngradeQuestionnaireLink } from '@affine/core/components/hooks/affine/use-subscription-notify';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { AuthService, SubscriptionService } from '@affine/core/modules/cloud';
-import { SubscriptionPlan } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
-import { useService } from '@toeverything/infra';
+import { Button, type ButtonProps, useConfirmModal } from '@omnigraph/component';
+import { useDowngradeNotify } from '@omnigraph/core/components/affine/subscription-landing/notify';
+import { getDowngradeQuestionnaireLink } from '@omnigraph/core/components/hooks/affine/use-subscription-notify';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { AuthService, SubscriptionService } from '@omnigraph/core/modules/cloud';
+import { SubscriptionPlan } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
+import { useService } from '@omnigraph/infra';
 import { nanoid } from 'nanoid';
 import { useState } from 'react';
 

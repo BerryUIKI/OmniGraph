@@ -1,8 +1,8 @@
-import { useConfirmModal } from '@affine/component';
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
-import { type I18nString, useI18n } from '@affine/i18n';
+import { useConfirmModal } from '@omnigraph/component';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
+import { type I18nString, useI18n } from '@omnigraph/i18n';
 import { InformationFillDuotoneIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useEffect } from 'react';
 
 import { type WorkspaceMetadata, WorkspacesService } from '../../workspace';

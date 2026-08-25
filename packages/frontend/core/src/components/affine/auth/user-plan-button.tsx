@@ -1,7 +1,7 @@
-import { Tooltip } from '@affine/component/ui/tooltip';
-import { SubscriptionPlan } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+import { Tooltip } from '@omnigraph/component/ui/tooltip';
+import { SubscriptionPlan } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { type SyntheticEvent, useEffect } from 'react';
 
 import { ServerService, SubscriptionService } from '../../../modules/cloud';

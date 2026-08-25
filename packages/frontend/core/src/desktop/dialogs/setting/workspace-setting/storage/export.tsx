@@ -1,14 +1,14 @@
-import { notify } from '@affine/component';
-import { SettingRow } from '@affine/component/setting-components';
-import { Button } from '@affine/component/ui/button';
-import { useAsyncCallback } from '@affine/core/components/hooks/affine-async-hooks';
-import { DesktopApiService } from '@affine/core/modules/desktop-api';
-import type { Workspace } from '@affine/core/modules/workspace';
-import { useI18n } from '@affine/i18n';
-import { universalId } from '@affine/nbstore';
-import track from '@affine/track';
+import { notify } from '@omnigraph/component';
+import { SettingRow } from '@omnigraph/component/setting-components';
+import { Button } from '@omnigraph/component/ui/button';
+import { useAsyncCallback } from '@omnigraph/core/components/hooks/affine-async-hooks';
+import { DesktopApiService } from '@omnigraph/core/modules/desktop-api';
+import type { Workspace } from '@omnigraph/core/modules/workspace';
+import { useI18n } from '@omnigraph/i18n';
+import { universalId } from '@omnigraph/nbstore';
+import track from '@omnigraph/track';
 import { ExportIcon } from '@blocksuite/icons/rc';
-import { useService } from '@toeverything/infra';
+import { useService } from '@omnigraph/infra';
 import { useState } from 'react';
 
 interface ExportPanelProps {

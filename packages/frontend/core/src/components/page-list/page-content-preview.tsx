@@ -1,5 +1,5 @@
-import { DocSummaryService } from '@affine/core/modules/doc-summary';
-import { LiveData, useLiveData, useService } from '@toeverything/infra';
+import { DocSummaryService } from '@omnigraph/core/modules/doc-summary';
+import { LiveData, useLiveData, useService } from '@omnigraph/infra';
 import { type ReactNode, useMemo } from 'react';
 
 interface PagePreviewProps {

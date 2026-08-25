@@ -1,14 +1,14 @@
-import { useThemeColorV2 } from '@affine/component';
-import { usePageHelper } from '@affine/core/blocksuite/block-suite-page-list/utils';
+import { useThemeColorV2 } from '@omnigraph/component';
+import { usePageHelper } from '@omnigraph/core/blocksuite/block-suite-page-list/utils';
 import {
   createDocExplorerContext,
   DocExplorerContext,
-} from '@affine/core/components/explorer/context';
-import { DocsExplorer } from '@affine/core/components/explorer/docs-view/docs-list';
-import { CollectionRulesService } from '@affine/core/modules/collection-rules';
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { inferOpenMode } from '@affine/core/utils';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/core/components/explorer/context';
+import { DocsExplorer } from '@omnigraph/core/components/explorer/docs-view/docs-list';
+import { CollectionRulesService } from '@omnigraph/core/modules/collection-rules';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { inferOpenMode } from '@omnigraph/core/utils';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { type MouseEvent, useCallback, useEffect, useState } from 'react';
 
 import { Page } from '../../components/page';

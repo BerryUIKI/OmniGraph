@@ -1,4 +1,4 @@
-import { Store } from '@toeverything/infra';
+import { Store } from '@omnigraph/infra';
 
 export class TemplateDownloaderStore extends Store {
   constructor() {

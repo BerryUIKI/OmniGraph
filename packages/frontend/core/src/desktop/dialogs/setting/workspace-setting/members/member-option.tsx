@@ -1,12 +1,12 @@
-import { MenuItem, notify, useConfirmModal } from '@affine/component';
+import { MenuItem, notify, useConfirmModal } from '@omnigraph/component';
 import {
   type Member,
   WorkspaceMembersService,
   WorkspacePermissionService,
-} from '@affine/core/modules/permissions';
-import { Permission, WorkspaceMemberStatus } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/core/modules/permissions';
+import { Permission, WorkspaceMemberStatus } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useMemo } from 'react';
 
 export const MemberOptions = ({

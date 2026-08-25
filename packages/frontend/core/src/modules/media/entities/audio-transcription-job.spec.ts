@@ -1,8 +1,8 @@
 /** @vitest-environment happy-dom */
 
-import type { TranscriptionBlockProps } from '@affine/core/blocksuite/ai/blocks/transcription-block/model';
-import { AiJobStatus } from '@affine/graphql';
-import { Framework } from '@toeverything/infra';
+import type { TranscriptionBlockProps } from '@omnigraph/core/blocksuite/ai/blocks/transcription-block/model';
+import { AiJobStatus } from '@omnigraph/graphql';
+import { Framework } from '@omnigraph/infra';
 import { describe, expect, test, vi } from 'vitest';
 
 import { AuthService } from '../../cloud/services/auth';

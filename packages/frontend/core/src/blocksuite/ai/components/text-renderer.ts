@@ -1,5 +1,5 @@
-import { createReactComponentFromLit } from '@affine/component';
-import type { FeatureFlagService } from '@affine/core/modules/feature-flag';
+import { createReactComponentFromLit } from '@omnigraph/component';
+import type { FeatureFlagService } from '@omnigraph/core/modules/feature-flag';
 import { PeekViewProvider } from '@blocksuite/affine/components/peek';
 import { SignalWatcher, WithDisposable } from '@blocksuite/affine/global/lit';
 import { RefNodeSlotsProvider } from '@blocksuite/affine/inlines/reference';
@@ -25,7 +25,7 @@ import type { Signal } from '@preact/signals-core';
 import {
   darkCssVariablesV2,
   lightCssVariablesV2,
-} from '@toeverything/theme/v2';
+} from '@omnigraph/theme/v2';
 import { css, html, nothing, type PropertyValues, unsafeCSS } from 'lit';
 import { property, query } from 'lit/decorators.js';
 import { classMap } from 'lit/directives/class-map.js';

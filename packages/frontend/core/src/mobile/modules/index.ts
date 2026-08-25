@@ -1,4 +1,4 @@
-import type { Framework } from '@toeverything/infra';
+import type { Framework } from '@omnigraph/infra';
 
 import { configureMobileBackCoordinator } from './back-coordinator';
 import { configureMobileHapticsModule } from './haptics';

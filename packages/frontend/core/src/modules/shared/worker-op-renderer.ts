@@ -1,5 +1,5 @@
-import { getWorkerUrl } from '@affine/env/worker';
-import { OpClient, type OpSchema } from '@toeverything/infra/op';
+import { getWorkerUrl } from '@omnigraph/env/worker';
+import { OpClient, type OpSchema } from '@omnigraph/infra/op';
 
 type InitTask = () => Promise<unknown>;
 

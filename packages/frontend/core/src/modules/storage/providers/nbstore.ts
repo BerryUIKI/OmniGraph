@@ -2,8 +2,8 @@ import type {
   StoreClient,
   StoreManagerClient,
   WorkerInitOptions,
-} from '@affine/nbstore/worker/client';
-import { createIdentifier } from '@toeverything/infra';
+} from '@omnigraph/nbstore/worker/client';
+import { createIdentifier } from '@omnigraph/infra';
 
 export interface NbstoreProvider {
   readonly realtime: StoreManagerClient['realtime'];

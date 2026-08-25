@@ -1,11 +1,11 @@
-import type { CrawlResult, DocIndexedClock } from '@affine/nbstore';
+import type { CrawlResult, DocIndexedClock } from '@omnigraph/nbstore';
 import type {
   NativeIndexField,
   NativeIndexHit,
   NativeIndexQuery,
   NativeIndexSearchOptions,
   NativeIndexSearchResult,
-} from '@affine/nbstore/sqlite';
+} from '@omnigraph/nbstore/sqlite';
 
 type NativeIndexDocument = { id: string; fields: NativeIndexField[] };
 type NativeIndexAggregateResult = {

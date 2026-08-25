@@ -1,9 +1,9 @@
-import { Button } from '@affine/component/ui/button';
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
-import { appIconMap, appNames } from '@affine/core/utils/channel';
-import { Trans, useI18n } from '@affine/i18n';
+import { Button } from '@omnigraph/component/ui/button';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
+import { appIconMap, appNames } from '@omnigraph/core/utils/channel';
+import { Trans, useI18n } from '@omnigraph/i18n';
 import { LocalWorkspaceIcon, Logo1Icon } from '@blocksuite/icons/rc';
-import { useServiceOptional } from '@toeverything/infra';
+import { useServiceOptional } from '@omnigraph/infra';
 import type { MouseEvent } from 'react';
 import { useCallback } from 'react';
 

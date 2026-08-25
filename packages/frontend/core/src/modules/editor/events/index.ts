@@ -1,4 +1,4 @@
-import { createEvent } from '@toeverything/infra';
+import { createEvent } from '@omnigraph/infra';
 
 import type { Editor } from '../entities/editor';
 

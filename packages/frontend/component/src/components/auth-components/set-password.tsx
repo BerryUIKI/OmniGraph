@@ -1,5 +1,5 @@
-import type { PasswordLimitsFragment } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
+import type { PasswordLimitsFragment } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
 import type { FC } from 'react';
 import { useCallback, useRef, useState } from 'react';
 

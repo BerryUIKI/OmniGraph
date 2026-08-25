@@ -1,9 +1,9 @@
-import { notify } from '@affine/component';
-import { ServerService } from '@affine/core/modules/cloud';
-import { toDocSearchParams } from '@affine/core/modules/navigation';
-import { copyTextToClipboard } from '@affine/core/utils/clipboard';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
+import { notify } from '@omnigraph/component';
+import { ServerService } from '@omnigraph/core/modules/cloud';
+import { toDocSearchParams } from '@omnigraph/core/modules/navigation';
+import { copyTextToClipboard } from '@omnigraph/core/utils/clipboard';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import type { SerializedXYWH } from '@blocksuite/affine/global/gfx';
 import { type DocMode } from '@blocksuite/affine/model';
 import {
@@ -17,7 +17,7 @@ import {
   GfxBlockElementModel,
   GfxControllerIdentifier,
 } from '@blocksuite/affine/std/gfx';
-import { useService } from '@toeverything/infra';
+import { useService } from '@omnigraph/infra';
 import { useCallback } from 'react';
 
 export type UseSharingUrl = {

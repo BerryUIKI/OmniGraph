@@ -1,20 +1,20 @@
-import { skipOnboarding, test } from '@affine-test/kit/playwright';
-import { importAttachment } from '@affine-test/kit/utils/attachment';
+import { skipOnboarding, test } from '@omnigraph-test/kit/playwright';
+import { importAttachment } from '@omnigraph-test/kit/utils/attachment';
 import {
   createRandomUser,
   enableCloudWorkspaceFromShareButton,
   enableShare,
   loginUser,
-} from '@affine-test/kit/utils/cloud';
-import { getParagraphIds, locateToolbar } from '@affine-test/kit/utils/editor';
-import { copyByKeyboard } from '@affine-test/kit/utils/keyboard';
+} from '@omnigraph-test/kit/utils/cloud';
+import { getParagraphIds, locateToolbar } from '@omnigraph-test/kit/utils/editor';
+import { copyByKeyboard } from '@omnigraph-test/kit/utils/keyboard';
 import {
   clickNewPageButton,
   getBlockSuiteEditorTitle,
   waitForEditorLoad,
-} from '@affine-test/kit/utils/page-logic';
-import { setSelection } from '@affine-test/kit/utils/selection';
-import { createLocalWorkspace } from '@affine-test/kit/utils/workspace';
+} from '@omnigraph-test/kit/utils/page-logic';
+import { setSelection } from '@omnigraph-test/kit/utils/selection';
+import { createLocalWorkspace } from '@omnigraph-test/kit/utils/workspace';
 import { expect } from '@playwright/test';
 
 let user: {

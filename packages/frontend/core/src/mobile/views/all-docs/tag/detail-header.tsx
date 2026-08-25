@@ -1,6 +1,6 @@
-import { PageHeader } from '@affine/core/mobile/components';
-import type { Tag } from '@affine/core/modules/tag';
-import { useLiveData } from '@toeverything/infra';
+import { PageHeader } from '@omnigraph/core/mobile/components';
+import type { Tag } from '@omnigraph/core/modules/tag';
+import { useLiveData } from '@omnigraph/infra';
 
 import * as styles from './detail.css';
 

@@ -1,5 +1,5 @@
-import type { AIToolsConfig } from '@affine/core/modules/ai-button';
-import type { CopilotChatHistoryFragment } from '@affine/graphql';
+import type { AIToolsConfig } from '@omnigraph/core/modules/ai-button';
+import type { CopilotChatHistoryFragment } from '@omnigraph/graphql';
 
 export type AIChatScope =
   | {

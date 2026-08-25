@@ -1,17 +1,17 @@
-import { skipOnboarding, test } from '@affine-test/kit/playwright';
+import { skipOnboarding, test } from '@omnigraph-test/kit/playwright';
 import {
   createRandomUser,
   enableCloudWorkspaceFromShareButton,
   enableShare,
   loginUser,
-} from '@affine-test/kit/utils/cloud';
-import { clickEdgelessModeButton } from '@affine-test/kit/utils/editor';
-import { importImage } from '@affine-test/kit/utils/image';
+} from '@omnigraph-test/kit/utils/cloud';
+import { clickEdgelessModeButton } from '@omnigraph-test/kit/utils/editor';
+import { importImage } from '@omnigraph-test/kit/utils/image';
 import {
   getBlockSuiteEditorTitle,
   waitForEditorLoad,
-} from '@affine-test/kit/utils/page-logic';
-import { createLocalWorkspace } from '@affine-test/kit/utils/workspace';
+} from '@omnigraph-test/kit/utils/page-logic';
+import { createLocalWorkspace } from '@omnigraph-test/kit/utils/workspace';
 import { expect } from '@playwright/test';
 
 let user: {

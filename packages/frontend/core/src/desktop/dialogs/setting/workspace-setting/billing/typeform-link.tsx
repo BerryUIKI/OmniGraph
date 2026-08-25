@@ -1,13 +1,13 @@
-import { Button } from '@affine/component';
-import { SettingRow } from '@affine/component/setting-components';
-import { getUpgradeQuestionnaireLink } from '@affine/core/components/hooks/affine/use-subscription-notify';
+import { Button } from '@omnigraph/component';
+import { SettingRow } from '@omnigraph/component/setting-components';
+import { getUpgradeQuestionnaireLink } from '@omnigraph/core/components/hooks/affine/use-subscription-notify';
 import {
   AuthService,
   WorkspaceSubscriptionService,
-} from '@affine/core/modules/cloud';
-import { SubscriptionPlan, SubscriptionRecurring } from '@affine/graphql';
-import { useI18n } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+} from '@omnigraph/core/modules/cloud';
+import { SubscriptionPlan, SubscriptionRecurring } from '@omnigraph/graphql';
+import { useI18n } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 
 import * as styles from './styles.css';
 

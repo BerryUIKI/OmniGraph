@@ -1,11 +1,11 @@
-import type { CreateMcpCredentialMutationVariables } from '@affine/graphql';
+import type { CreateMcpCredentialMutationVariables } from '@omnigraph/graphql';
 import {
   createMcpCredentialMutation,
   mcpCredentialsQuery,
   revokeMcpCredentialMutation,
   rotateMcpCredentialMutation,
-} from '@affine/graphql';
-import { Store } from '@toeverything/infra';
+} from '@omnigraph/graphql';
+import { Store } from '@omnigraph/infra';
 
 import type { GraphQLService } from '../services/graphql';
 

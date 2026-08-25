@@ -1,7 +1,7 @@
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
-import type { SettingTab } from '@affine/core/modules/dialogs/constant';
-import { WorkbenchService } from '@affine/core/modules/workbench';
-import { useService } from '@toeverything/infra';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
+import type { SettingTab } from '@omnigraph/core/modules/dialogs/constant';
+import { WorkbenchService } from '@omnigraph/core/modules/workbench';
+import { useService } from '@omnigraph/infra';
 import { useEffect, useRef } from 'react';
 import { useSearchParams } from 'react-router-dom';
 

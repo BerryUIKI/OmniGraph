@@ -1,7 +1,7 @@
-import { toArrayBuffer } from '@affine/core/utils/array-buffer';
+import { toArrayBuffer } from '@omnigraph/core/utils/array-buffer';
 import type { DocMode } from '@blocksuite/affine/model';
 import { ZipTransformer } from '@blocksuite/affine/widgets/linked-doc';
-import { Service } from '@toeverything/infra';
+import { Service } from '@omnigraph/infra';
 
 import { DocsService } from '../../doc';
 import {

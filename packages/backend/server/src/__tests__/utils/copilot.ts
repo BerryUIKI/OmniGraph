@@ -7,7 +7,7 @@ import {
   settleTranscriptTaskMutation,
   submitTranscriptTaskMutation,
   updateCopilotSessionMutation,
-} from '@affine/graphql';
+} from '@omnigraph/graphql';
 
 import { TestingApp } from './testing-app';
 

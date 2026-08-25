@@ -7,7 +7,7 @@ import {
   LiveData,
   onComplete,
   onStart,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import type { Subscription } from 'rxjs';
 import { tap } from 'rxjs';
 

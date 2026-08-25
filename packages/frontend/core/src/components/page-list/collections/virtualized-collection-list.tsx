@@ -1,6 +1,6 @@
-import { WorkspaceService } from '@affine/core/modules/workspace';
-import { Trans } from '@affine/i18n';
-import { useLiveData, useService } from '@toeverything/infra';
+import { WorkspaceService } from '@omnigraph/core/modules/workspace';
+import { Trans } from '@omnigraph/i18n';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useMemo, useRef, useState } from 'react';
 
 import {

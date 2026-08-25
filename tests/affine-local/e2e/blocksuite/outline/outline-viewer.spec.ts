@@ -1,21 +1,21 @@
-import { test } from '@affine-test/kit/playwright';
+import { test } from '@omnigraph-test/kit/playwright';
 import {
   clickEdgelessModeButton,
   clickPageModeButton,
   createEdgelessNoteBlock,
-} from '@affine-test/kit/utils/editor';
+} from '@omnigraph-test/kit/utils/editor';
 import {
   pressBackspace,
   pressEnter,
   selectAllByKeyboard,
-} from '@affine-test/kit/utils/keyboard';
-import { openHomePage } from '@affine-test/kit/utils/load-page';
+} from '@omnigraph-test/kit/utils/keyboard';
+import { openHomePage } from '@omnigraph-test/kit/utils/load-page';
 import {
   clickNewPageButton,
   createLinkedPage,
   type,
   waitForEditorLoad,
-} from '@affine-test/kit/utils/page-logic';
+} from '@omnigraph-test/kit/utils/page-logic';
 import { expect, type Locator, type Page } from '@playwright/test';
 
 import {

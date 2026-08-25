@@ -6,7 +6,7 @@ export { DocScope } from './scopes/doc';
 export { DocService } from './services/doc';
 export { DocsService } from './services/docs';
 
-import type { Framework } from '@toeverything/infra';
+import type { Framework } from '@omnigraph/infra';
 
 import { WorkspaceDBService } from '../db/services/db';
 import { WorkspaceScope } from '../workspace/scopes/workspace';

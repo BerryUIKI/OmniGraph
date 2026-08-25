@@ -5,14 +5,14 @@ import {
   MenuItem,
   type MenuProps,
   useConfirmModal,
-} from '@affine/component';
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
-import { DocsService } from '@affine/core/modules/doc';
-import { CompatibleFavoriteItemsAdapter } from '@affine/core/modules/favorite';
-import { GuardService } from '@affine/core/modules/permissions';
-import { WorkbenchService } from '@affine/core/modules/workbench';
-import { useI18n } from '@affine/i18n';
-import track from '@affine/track';
+} from '@omnigraph/component';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
+import { DocsService } from '@omnigraph/core/modules/doc';
+import { CompatibleFavoriteItemsAdapter } from '@omnigraph/core/modules/favorite';
+import { GuardService } from '@omnigraph/core/modules/permissions';
+import { WorkbenchService } from '@omnigraph/core/modules/workbench';
+import { useI18n } from '@omnigraph/i18n';
+import track from '@omnigraph/track';
 import {
   DeleteIcon,
   DuplicateIcon,
@@ -21,7 +21,7 @@ import {
   OpenInNewIcon,
   SplitViewIcon,
 } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useContext } from 'react';
 
 import { useBlockSuiteMetaHelper } from '../../hooks/affine/use-block-suite-meta-helper';

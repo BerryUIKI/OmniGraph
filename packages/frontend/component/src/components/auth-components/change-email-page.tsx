@@ -1,4 +1,4 @@
-import { useI18n } from '@affine/i18n';
+import { useI18n } from '@omnigraph/i18n';
 import { useCallback, useState } from 'react';
 
 import { Button } from '../../ui/button';

@@ -1,10 +1,10 @@
-import { MenuItem } from '@affine/component';
-import { ServerService, UserFeatureService } from '@affine/core/modules/cloud';
-import { WorkspaceDialogService } from '@affine/core/modules/dialogs';
-import { useI18n } from '@affine/i18n';
-import { track } from '@affine/track';
+import { MenuItem } from '@omnigraph/component';
+import { ServerService, UserFeatureService } from '@omnigraph/core/modules/cloud';
+import { WorkspaceDialogService } from '@omnigraph/core/modules/dialogs';
+import { useI18n } from '@omnigraph/i18n';
+import { track } from '@omnigraph/track';
 import { AccountIcon, AdminIcon, SignOutIcon } from '@blocksuite/icons/rc';
-import { useLiveData, useService } from '@toeverything/infra';
+import { useLiveData, useService } from '@omnigraph/infra';
 import { useCallback, useEffect } from 'react';
 
 import { useSignOut } from '../../hooks/affine/use-sign-out';

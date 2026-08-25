@@ -1,4 +1,4 @@
-import { ROUTES } from '@affine/routes';
+import { ROUTES } from '@omnigraph/routes';
 import { SettingsIcon } from '@blocksuite/icons/rc';
 
 import { NavItem } from './nav-item';

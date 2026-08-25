@@ -1,5 +1,5 @@
-import type { SubscriptionQuery, SubscriptionRecurring } from '@affine/graphql';
-import { SubscriptionPlan } from '@affine/graphql';
+import type { SubscriptionQuery, SubscriptionRecurring } from '@omnigraph/graphql';
+import { SubscriptionPlan } from '@omnigraph/graphql';
 import {
   catchErrorInto,
   effect,
@@ -10,7 +10,7 @@ import {
   onComplete,
   onStart,
   smartRetry,
-} from '@toeverything/infra';
+} from '@omnigraph/infra';
 import { tap } from 'rxjs';
 
 import type { WorkspaceService } from '../../workspace';
