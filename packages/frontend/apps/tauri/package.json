@@ -7,15 +7,15 @@
   "author": "BerryUIKI",
   "homepage": "https://github.com/BerryUIKI/OmniGraph",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
-    "preview": "vite preview",
+    "dev": "npx vite",
+    "build": "npx vite build",
+    "preview": "npx vite preview",
     "tauri": "npx @tauri-apps/cli",
     "tauri:dev": "npx @tauri-apps/cli dev",
     "tauri:build": "npx @tauri-apps/cli build"
   },
   "dependencies": {
-    "@omnigraph/canvas": "workspace:*",
+    "@omnigraph/canvas": "file:../../canvas",
     "@tauri-apps/api": "^2.2.0",
     "@tauri-apps/plugin-clipboard-manager": "^2.2.0",
     "@tauri-apps/plugin-dialog": "^2.2.0",
