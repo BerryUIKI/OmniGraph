@@ -1,4 +1,12 @@
+use crate::storage::{GraphNodeRecord, SearchResult, StorageManager};
 use serde::{Deserialize, Serialize};
+use std::sync::OnceLock;
+
+static STORAGE: OnceLock<StorageManager> = OnceLock::new();
+
+fn get_storage() -> &'static StorageManager {
+    STORAGE.get_or_init(|| StorageManager::new().expect("Failed to initialize SQLite FTS5 database"))
+}
 
 #[derive(Debug, Serialize, Deserialize)]
 pub struct SystemInfo {
@@ -6,14 +14,7 @@ pub struct SystemInfo {
     pub version: String,
     pub os_name: String,
     pub arch: String,
-}
-
-#[derive(Debug, Serialize, Deserialize)]
-pub struct WorkspaceMeta {
-    pub id: String,
-    pub name: String,
-    pub path: String,
-    pub created_at: u64,
+    pub storage_engine: String,
 }
 
 #[tauri::command]
@@ -23,19 +24,30 @@ pub fn get_system_info() -> SystemInfo {
         version: env!("CARGO_PKG_VERSION").into(),
         os_name: std::env::consts::OS.into(),
         arch: std::env::consts::ARCH.into(),
+        storage_engine: "SQLite WAL + FTS5 Full-Text Search".into(),
     }
 }
 
 #[tauri::command]
-pub async fn list_local_workspaces() -> Result<Vec<WorkspaceMeta>, String> {
-    Ok(vec![
-        WorkspaceMeta {
-            id: "default-workspace".into(),
-            name: "OmniGraph Primary Workspace".into(),
-            path: "~/.omnigraph/workspaces/primary".into(),
-            created_at: 1700000000,
-        }
-    ])
+pub async fn save_canvas_nodes(workspace_id: String, nodes: Vec<GraphNodeRecord>) -> Result<bool, String> {
+    get_storage()
+        .save_nodes(&workspace_id, &nodes)
+        .map(|_| true)
+        .map_err(|e| e.to_string())
+}
+
+#[tauri::command]
+pub async fn load_canvas_nodes(workspace_id: String) -> Result<Vec<GraphNodeRecord>, String> {
+    get_storage()
+        .load_nodes(&workspace_id)
+        .map_err(|e| e.to_string())
+}
+
+#[tauri::command]
+pub async fn search_canvas_nodes(query: String) -> Result<Vec<SearchResult>, String> {
+    get_storage()
+        .search_fts(&query)
+        .map_err(|e| e.to_string())
 }
 
 #[tauri::command]

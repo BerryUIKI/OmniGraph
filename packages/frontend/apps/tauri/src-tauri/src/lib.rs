@@ -1,4 +1,5 @@
 mod commands;
+mod storage;
 
 pub use commands::*;
 
@@ -12,7 +13,9 @@ pub fn run() {
         .plugin(tauri_plugin_clipboard_manager::init())
         .invoke_handler(tauri::generate_handler![
             commands::get_system_info,
-            commands::list_local_workspaces,
+            commands::save_canvas_nodes,
+            commands::load_canvas_nodes,
+            commands::search_canvas_nodes,
             commands::greet
         ])
         .run(tauri::generate_context!())

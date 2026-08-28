@@ -1,0 +1,25 @@
+{
+  "name": "@omnigraph/canvas",
+  "version": "0.27.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./types": "./src/types/canvas.ts",
+    "./core": "./src/core/index.ts",
+    "./components": "./src/components/index.ts"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "nanoid": "^5.1.6",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "zustand": "^5.0.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "typescript": "npm:@typescript/typescript6@6.0.2"
+  }
+}
