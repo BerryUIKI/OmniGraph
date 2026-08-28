@@ -39,7 +39,7 @@ zstd = "0.13"
 uniffi = { workspace = true }
 
 [build-dependencies]
-affine_schema = { path = "../schema" }
+omnigraph_schema = { path = "../schema" }
 dotenvy = { workspace = true }
 napi-build = { workspace = true }
 sqlx = { workspace = true, default-features = false, features = [

@@ -79,7 +79,11 @@ impl StorageManager {
     }
 
     fn get_db_path() -> PathBuf {
-        let mut path = dirs::home_dir().unwrap_or_else(|| PathBuf::from("."));
+        let home = std::env::var_os("USERPROFILE")
+            .or_else(|| std::env::var_os("HOME"))
+            .map(PathBuf::from)
+            .unwrap_or_else(|| PathBuf::from("."));
+        let mut path = home;
         path.push(".omnigraph");
         path.push("omnigraph.db");
         path
