@@ -1,0 +1,41 @@
+{
+  "name": "@omnigraph/tauri",
+  "private": true,
+  "version": "0.27.0",
+  "type": "module",
+  "description": "OmniGraph Ultra-Fast Desktop Application powered by Tauri 2.0 & Rust",
+  "author": "BerryUIKI",
+  "homepage": "https://github.com/BerryUIKI/OmniGraph",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build"
+  },
+  "dependencies": {
+    "@omnigraph/core": "workspace:*",
+    "@omnigraph/infra": "workspace:*",
+    "@omnigraph/i18n": "workspace:*",
+    "@omnigraph/theme": "workspace:*",
+    "@tauri-apps/api": "^2.2.0",
+    "@tauri-apps/plugin-clipboard-manager": "^2.2.0",
+    "@tauri-apps/plugin-dialog": "^2.2.0",
+    "@tauri-apps/plugin-fs": "^2.2.0",
+    "@tauri-apps/plugin-os": "^2.2.0",
+    "@tauri-apps/plugin-shell": "^2.2.0",
+    "clsx": "^2.1.1",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "zustand": "^5.0.3"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.2.0",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "npm:@typescript/typescript6@6.0.2",
+    "vite": "^7.3.5"
+  }
+}
