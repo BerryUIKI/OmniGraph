@@ -22,10 +22,19 @@ export class CanvasRenderer {
     // Sort nodes by zIndex
     const sortedNodes = [...nodes].sort((a, b) => a.zIndex - b.zIndex);
 
-    // Render nodes
+    // First pass: render connectors
     for (const node of sortedNodes) {
-      const isSelected = selectedNodeIds.includes(node.id);
-      this.drawNode(ctx, node, isSelected);
+      if (node.type === "connector") {
+        this.drawConnector(ctx, node, nodes, selectedNodeIds.includes(node.id));
+      }
+    }
+
+    // Second pass: render shapes & cards
+    for (const node of sortedNodes) {
+      if (node.type !== "connector") {
+        const isSelected = selectedNodeIds.includes(node.id);
+        this.drawNode(ctx, node, isSelected);
+      }
     }
 
     ctx.restore();
@@ -51,6 +60,84 @@ export class CanvasRenderer {
         ctx.fill();
       }
     }
+  }
+
+  private static drawConnector(
+    ctx: CanvasRenderingContext2D,
+    connector: CanvasNode,
+    allNodes: CanvasNode[],
+    isSelected: boolean
+  ) {
+    let startX = connector.x;
+    let startY = connector.y;
+    let endX = connector.x + connector.width;
+    let endY = connector.y + connector.height;
+
+    // If connected to source/target nodes, dynamically compute center/edge anchor points
+    if (connector.sourceNodeId) {
+      const src = allNodes.find((n) => n.id === connector.sourceNodeId);
+      if (src) {
+        startX = src.x + src.width;
+        startY = src.y + src.height / 2;
+      }
+    }
+
+    if (connector.targetNodeId) {
+      const tgt = allNodes.find((n) => n.id === connector.targetNodeId);
+      if (tgt) {
+        endX = tgt.x;
+        endY = tgt.y + tgt.height / 2;
+      }
+    }
+
+    ctx.save();
+    ctx.strokeStyle = isSelected ? "#60a5fa" : (connector.strokeColor || "#818cf8");
+    ctx.lineWidth = isSelected ? 3 : (connector.strokeWidth || 2);
+    ctx.fillStyle = ctx.strokeStyle;
+
+    const dx = endX - startX;
+    const dy = endY - startY;
+    const cp1x = startX + dx / 2;
+    const cp1y = startY;
+    const cp2x = startX + dx / 2;
+    const cp2y = endY;
+
+    // Draw cubic Bézier curve
+    ctx.beginPath();
+    ctx.moveTo(startX, startY);
+    ctx.bezierCurveTo(cp1x, cp1y, cp2x, cp2y, endX, endY);
+    ctx.stroke();
+
+    // Draw Arrowhead at end
+    const angle = Math.atan2(endY - cp2y, endX - cp2x);
+    const arrowLen = 10;
+    ctx.beginPath();
+    ctx.moveTo(endX, endY);
+    ctx.lineTo(
+      endX - arrowLen * Math.cos(angle - Math.PI / 6),
+      endY - arrowLen * Math.sin(angle - Math.PI / 6)
+    );
+    ctx.lineTo(
+      endX - arrowLen * Math.cos(angle + Math.PI / 6),
+      endY - arrowLen * Math.sin(angle + Math.PI / 6)
+    );
+    ctx.closePath();
+    ctx.fill();
+
+    // Render connector text if present
+    if (connector.text) {
+      const midX = (startX + endX) / 2;
+      const midY = (startY + endY) / 2;
+      ctx.fillStyle = "#1e1e24";
+      ctx.fillRect(midX - 30, midY - 12, 60, 24);
+      ctx.fillStyle = "#f4f4f6";
+      ctx.font = "12px sans-serif";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText(connector.text, midX, midY);
+    }
+
+    ctx.restore();
   }
 
   private static drawNode(

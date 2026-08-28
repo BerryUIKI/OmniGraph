@@ -10,6 +10,9 @@ interface CanvasToolbarProps {
   canRedo: boolean;
   zoom: number;
   onResetZoom: () => void;
+  onExportPng: () => void;
+  onExportJson: () => void;
+  onImportJson: () => void;
 }
 
 const TOOLS: { type: ToolType; label: string; icon: string; key: string }[] = [
@@ -21,6 +24,7 @@ const TOOLS: { type: ToolType; label: string; icon: string; key: string }[] = [
   { type: "diamond", label: "Diamond (D)", icon: "◇", key: "D" },
   { type: "sticky_note", label: "Sticky Note (N)", icon: "📝", key: "N" },
   { type: "text", label: "Text Card (T)", icon: "T", key: "T" },
+  { type: "connector", label: "Connector Arrow (C)", icon: "➔", key: "C" },
 ];
 
 export const CanvasToolbar: React.FC<CanvasToolbarProps> = ({
@@ -32,6 +36,9 @@ export const CanvasToolbar: React.FC<CanvasToolbarProps> = ({
   canRedo,
   zoom,
   onResetZoom,
+  onExportPng,
+  onExportJson,
+  onImportJson,
 }) => {
   return (
     <div
@@ -44,7 +51,7 @@ export const CanvasToolbar: React.FC<CanvasToolbarProps> = ({
         alignItems: "center",
         gap: "6px",
         padding: "6px 12px",
-        backgroundColor: "rgba(26, 26, 30, 0.9)",
+        backgroundColor: "rgba(26, 26, 30, 0.92)",
         border: "1px solid #3f3f46",
         borderRadius: "12px",
         backdropFilter: "blur(16px)",
@@ -136,6 +143,59 @@ export const CanvasToolbar: React.FC<CanvasToolbarProps> = ({
       >
         {Math.round(zoom * 100)}%
       </button>
+
+      <div style={{ width: "1px", height: "20px", backgroundColor: "#3f3f46", margin: "0 4px" }} />
+
+      <div style={{ display: "flex", gap: "4px" }}>
+        <button
+          onClick={onExportPng}
+          title="Export High-Res PNG"
+          style={{
+            padding: "4px 8px",
+            borderRadius: "6px",
+            border: "1px solid #3f3f46",
+            backgroundColor: "transparent",
+            color: "#60a5fa",
+            fontSize: "11px",
+            fontWeight: 600,
+            cursor: "pointer",
+          }}
+        >
+          Export PNG
+        </button>
+        <button
+          onClick={onExportJson}
+          title="Export OmniGraph JSON File"
+          style={{
+            padding: "4px 8px",
+            borderRadius: "6px",
+            border: "1px solid #3f3f46",
+            backgroundColor: "transparent",
+            color: "#a855f7",
+            fontSize: "11px",
+            fontWeight: 600,
+            cursor: "pointer",
+          }}
+        >
+          Export JSON
+        </button>
+        <button
+          onClick={onImportJson}
+          title="Import OmniGraph Graph"
+          style={{
+            padding: "4px 8px",
+            borderRadius: "6px",
+            border: "1px solid #3f3f46",
+            backgroundColor: "transparent",
+            color: "#34d399",
+            fontSize: "11px",
+            fontWeight: 600,
+            cursor: "pointer",
+          }}
+        >
+          Import
+        </button>
+      </div>
     </div>
   );
 };

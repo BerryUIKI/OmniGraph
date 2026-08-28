@@ -1,13 +1,47 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import { useWorkspaceStore } from "../store/workspace-store";
 import { InfiniteCanvas, CanvasNode } from "@omnigraph/canvas";
 
 export const WorkspaceView: React.FC = () => {
   const { activeDocId, documents, currentMode, currentWorkspaceId } = useWorkspaceStore();
   const currentDoc = documents.find((d) => d.id === activeDocId);
+  const [loadedNodes, setLoadedNodes] = useState<CanvasNode[] | undefined>(undefined);
+
+  // Auto-hydrate from SQLite database on mount or workspace change
+  useEffect(() => {
+    if (typeof window !== "undefined" && (window as any).__TAURI_INTERNALS__) {
+      import("@tauri-apps/api/core")
+        .then(({ invoke }) => {
+          invoke<any[]>("load_canvas_nodes", { workspaceId: currentWorkspaceId })
+            .then((records) => {
+              if (records && records.length > 0) {
+                const parsedNodes: CanvasNode[] = records.map((r) => {
+                  try {
+                    return JSON.parse(r.raw_json);
+                  } catch {
+                    return {
+                      id: r.id,
+                      type: r.node_type as any,
+                      x: r.x,
+                      y: r.y,
+                      width: r.width,
+                      height: r.height,
+                      text: r.title,
+                      zIndex: r.z_index,
+                    };
+                  }
+                });
+                setLoadedNodes(parsedNodes);
+              }
+            })
+            .catch(console.error);
+        })
+        .catch(() => {});
+    }
+  }, [currentWorkspaceId]);
 
   const handleNodesChange = (nodes: CanvasNode[]) => {
-    // Sync to Rust native SQLite storage in background
+    // Auto-save to native Rust SQLite database in background
     if (typeof window !== "undefined" && (window as any).__TAURI_INTERNALS__) {
       const records = nodes.map((n) => ({
         id: n.id,
@@ -46,7 +80,7 @@ export const WorkspaceView: React.FC = () => {
       }}
     >
       {currentMode === "edgeless" ? (
-        <InfiniteCanvas onNodesChange={handleNodesChange} />
+        <InfiniteCanvas initialNodes={loadedNodes} onNodesChange={handleNodesChange} />
       ) : (
         <div
           style={{
