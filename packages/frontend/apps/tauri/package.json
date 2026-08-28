@@ -10,15 +10,12 @@
     "dev": "vite",
     "build": "tsc && vite build",
     "preview": "vite preview",
-    "tauri": "tauri",
-    "tauri:dev": "tauri dev",
-    "tauri:build": "tauri build"
+    "tauri": "npx @tauri-apps/cli",
+    "tauri:dev": "npx @tauri-apps/cli dev",
+    "tauri:build": "npx @tauri-apps/cli build"
   },
   "dependencies": {
-    "@omnigraph/core": "workspace:*",
-    "@omnigraph/infra": "workspace:*",
-    "@omnigraph/i18n": "workspace:*",
-    "@omnigraph/theme": "workspace:*",
+    "@omnigraph/canvas": "workspace:*",
     "@tauri-apps/api": "^2.2.0",
     "@tauri-apps/plugin-clipboard-manager": "^2.2.0",
     "@tauri-apps/plugin-dialog": "^2.2.0",
@@ -28,8 +25,7 @@
     "clsx": "^2.1.1",
     "react": "^19.2.1",
     "react-dom": "^19.2.1",
-    "zustand": "^5.0.3",
-    "@omnigraph/canvas": "workspace:*"
+    "zustand": "^5.0.3"
   },
   "devDependencies": {
     "@tauri-apps/cli": "^2.2.0",

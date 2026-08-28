@@ -18,6 +18,8 @@
     "node": ">=22.12.0"
   },
   "scripts": {
+    "desktop:run": "cargo run -p omnigraph_tauri",
+    "desktop:dev": "pnpm --filter @omnigraph/tauri tauri:dev",
     "omnigraph": "r affine.ts",
     "omni": "r affine.ts",
     "dev": "pnpm omnigraph dev",
@@ -148,9 +150,9 @@
     "ws@npm:^8.19.0": "^8.21.0",
     "ws@npm:8.20.1": "^8.21.0",
     "ws@npm:~8.17.1": "^8.21.0",
-    "@magic-works/i18n-codegen": "patch:@magic-works/i18n-codegen@npm%3A0.6.1#~/.yarn/patches/@magic-works-i18n-codegen-virtual-25e53a17d6.patch",
-    "decode-named-character-reference@npm:^1.0.0": "patch:decode-named-character-reference@npm%3A1.0.2#~/.yarn/patches/decode-named-character-reference-npm-1.0.2-db17a755fd.patch",
-    "@atlaskit/pragmatic-drag-and-drop": "patch:@atlaskit/pragmatic-drag-and-drop@npm%3A1.4.0#~/.yarn/patches/@atlaskit-pragmatic-drag-and-drop-npm-1.4.0-75c45f52d3.patch",
-    "yjs": "patch:yjs@npm%3A13.6.21#~/.yarn/patches/yjs-npm-13.6.21-c9f1f3397c.patch"
+    "@magic-works/i18n-codegen": "latest",
+    "decode-named-character-reference@npm:^1.0.0": "^1.0.2",
+    "@atlaskit/pragmatic-drag-and-drop": "latest",
+    "yjs": "^13.6.21"
   }
 }
