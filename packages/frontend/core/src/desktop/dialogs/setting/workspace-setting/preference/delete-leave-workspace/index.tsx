@@ -11,7 +11,7 @@ import {
 import { useI18n } from '@omnigraph/i18n';
 import { ArrowRightSmallIcon } from '@blocksuite/icons/rc';
 import { useLiveData, useServices } from '@omnigraph/infra';
-import { cssVarV2 } from '@omnigraph/theme/v2';
+import { cssVarV2 } from '@toeverything/theme/v2';
 import { useCallback, useEffect, useState } from 'react';
 
 import {

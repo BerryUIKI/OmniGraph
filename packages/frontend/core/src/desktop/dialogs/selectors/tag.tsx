@@ -18,7 +18,7 @@ import { TagService } from '@omnigraph/core/modules/tag';
 import { WorkspaceService } from '@omnigraph/core/modules/workspace';
 import { useI18n } from '@omnigraph/i18n';
 import { useLiveData, useService } from '@omnigraph/infra';
-import { cssVar } from '@omnigraph/theme';
+import { cssVar } from '@toeverything/theme';
 import { useCallback, useMemo, useState } from 'react';
 
 const FavoriteOperation = ({ tag }: { tag: ListItem }) => {

@@ -22,7 +22,7 @@ import {
   PublishIcon,
 } from '@blocksuite/icons/rc';
 import { useLiveData, useService } from '@omnigraph/infra';
-import { cssVar } from '@omnigraph/theme';
+import { cssVar } from '@toeverything/theme';
 import {
   type Dispatch,
   type SetStateAction,

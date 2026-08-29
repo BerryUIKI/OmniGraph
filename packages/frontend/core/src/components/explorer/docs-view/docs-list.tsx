@@ -8,7 +8,7 @@ import { DocsService } from '@omnigraph/core/modules/doc';
 import { WorkspacePropertyService } from '@omnigraph/core/modules/workspace-property';
 import { Trans, useI18n } from '@omnigraph/i18n';
 import { useLiveData, useService } from '@omnigraph/infra';
-import { cssVarV2 } from '@omnigraph/theme/v2';
+import { cssVarV2 } from '@toeverything/theme/v2';
 import { memo, useCallback, useContext, useEffect, useMemo } from 'react';
 
 import { EmptyDocs } from '../../affine/empty';

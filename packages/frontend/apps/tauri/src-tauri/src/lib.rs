@@ -16,6 +16,8 @@ pub fn run() {
             commands::save_canvas_nodes,
             commands::load_canvas_nodes,
             commands::search_canvas_nodes,
+            commands::save_graph_links,
+            commands::get_all_graph_links,
             commands::greet
         ])
         .run(tauri::generate_context!())

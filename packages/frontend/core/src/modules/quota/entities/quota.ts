@@ -4,7 +4,7 @@ import type {
   WorkspaceQuotaStateSnapshot,
 } from '@omnigraph/realtime';
 import { Entity, LiveData } from '@omnigraph/infra';
-import { cssVarV2 } from '@omnigraph/theme/v2';
+import { cssVarV2 } from '@toeverything/theme/v2';
 import bytes from 'bytes';
 
 import { RealtimeLiveQuery } from '../../cloud/realtime/live-query';

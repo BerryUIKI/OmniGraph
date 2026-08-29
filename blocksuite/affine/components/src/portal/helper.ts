@@ -4,7 +4,7 @@ import {
   computePosition,
   type ComputePositionReturn,
 } from '@floating-ui/dom';
-import { cssVar } from '@omnigraph/theme';
+import { cssVar } from '@toeverything/theme';
 import { render } from 'lit';
 import { Subject } from 'rxjs';
 

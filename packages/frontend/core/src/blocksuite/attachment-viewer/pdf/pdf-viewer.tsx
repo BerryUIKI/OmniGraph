@@ -21,7 +21,7 @@ import {
   InformationIcon,
 } from '@blocksuite/icons/rc';
 import { LiveData, useLiveData, useService } from '@omnigraph/infra';
-import { cssVar } from '@omnigraph/theme';
+import { cssVar } from '@toeverything/theme';
 import clsx from 'clsx';
 import { nanoid } from 'nanoid';
 import {

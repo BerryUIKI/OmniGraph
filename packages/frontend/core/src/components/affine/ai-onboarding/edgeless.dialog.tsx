@@ -7,7 +7,7 @@ import { useI18n } from '@omnigraph/i18n';
 import { track } from '@omnigraph/track';
 import { AiIcon } from '@blocksuite/icons/rc';
 import { useLiveData, useService, useServices } from '@omnigraph/infra';
-import { cssVar } from '@omnigraph/theme';
+import { cssVar } from '@toeverything/theme';
 import Lottie from 'lottie-react';
 import { useTheme } from 'next-themes';
 import { useCallback, useEffect, useMemo, useRef } from 'react';

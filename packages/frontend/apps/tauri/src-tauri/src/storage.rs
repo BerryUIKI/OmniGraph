@@ -18,6 +18,13 @@ pub struct GraphNodeRecord {
 }
 
 #[derive(Debug, Serialize, Deserialize)]
+pub struct GraphLinkRecord {
+    pub source_id: String,
+    pub target_id: String,
+    pub link_type: String,
+}
+
+#[derive(Debug, Serialize, Deserialize)]
 pub struct SearchResult {
     pub node_id: String,
     pub title: String,
@@ -65,6 +72,14 @@ impl StorageManager {
                  updated_at INTEGER NOT NULL
              );
 
+             CREATE TABLE IF NOT EXISTS graph_links (
+                 source_id TEXT NOT NULL,
+                 target_id TEXT NOT NULL,
+                 link_type TEXT NOT NULL,
+                 created_at INTEGER NOT NULL,
+                 PRIMARY KEY (source_id, target_id)
+             );
+
              CREATE VIRTUAL TABLE IF NOT EXISTS graph_nodes_fts USING fts5(
                  node_id UNINDEXED,
                  title,
@@ -93,7 +108,6 @@ impl StorageManager {
         let mut conn = self.conn.lock().unwrap();
         let tx = conn.transaction()?;
 
-        // Clean previous FTS & nodes for workspace
         tx.execute(
             "DELETE FROM graph_nodes_fts WHERE node_id IN (SELECT id FROM graph_nodes WHERE workspace_id = ?1)",
             params![workspace_id],
@@ -128,7 +142,6 @@ impl StorageManager {
                 ],
             )?;
 
-            // Index in FTS5
             tx.execute(
                 "INSERT INTO graph_nodes_fts (node_id, title, content) VALUES (?1, ?2, ?3)",
                 params![node.id, node.title, node.content],
@@ -166,6 +179,45 @@ impl StorageManager {
             result.push(r?);
         }
         Ok(result)
+    }
+
+    pub fn save_links(&self, links: &[GraphLinkRecord]) -> Result<()> {
+        let mut conn = self.conn.lock().unwrap();
+        let tx = conn.transaction()?;
+
+        let now = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .unwrap()
+            .as_secs() as i64;
+
+        for link in links {
+            tx.execute(
+                "INSERT OR REPLACE INTO graph_links (source_id, target_id, link_type, created_at)
+                 VALUES (?1, ?2, ?3, ?4)",
+                params![link.source_id, link.target_id, link.link_type, now],
+            )?;
+        }
+
+        tx.commit()?;
+        Ok(())
+    }
+
+    pub fn get_all_links(&self) -> Result<Vec<GraphLinkRecord>> {
+        let conn = self.conn.lock().unwrap();
+        let mut stmt = conn.prepare("SELECT source_id, target_id, link_type FROM graph_links")?;
+        let rows = stmt.query_map([], |row| {
+            Ok(GraphLinkRecord {
+                source_id: row.get(0)?,
+                target_id: row.get(1)?,
+                link_type: row.get(2)?,
+            })
+        })?;
+
+        let mut results = Vec::new();
+        for r in rows {
+            results.push(r?);
+        }
+        Ok(results)
     }
 
     pub fn search_fts(&self, query: &str) -> Result<Vec<SearchResult>> {

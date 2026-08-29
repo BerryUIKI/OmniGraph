@@ -7,7 +7,7 @@ import { AuthService } from '@omnigraph/core/modules/cloud';
 import { useI18n } from '@omnigraph/i18n';
 import { AiIcon } from '@blocksuite/icons/rc';
 import { useLiveData, useService } from '@omnigraph/infra';
-import { cssVar } from '@omnigraph/theme';
+import { cssVar } from '@toeverything/theme';
 import { useEffect, useMemo, useRef } from 'react';
 
 import { toggleLocalAIOnboarding } from './apis';

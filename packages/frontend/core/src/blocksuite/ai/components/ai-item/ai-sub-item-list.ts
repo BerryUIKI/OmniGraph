@@ -6,7 +6,7 @@ import {
   PropTypes,
   requiredProperties,
 } from '@blocksuite/affine/std';
-import { baseTheme } from '@omnigraph/theme';
+import { baseTheme } from '@toeverything/theme';
 import { css, html, LitElement, nothing, unsafeCSS } from 'lit';
 import { property } from 'lit/decorators.js';
 import { repeat } from 'lit/directives/repeat.js';

@@ -7,7 +7,7 @@ import type {
 import { useI18n } from '@omnigraph/i18n';
 import { ViewLayersIcon } from '@blocksuite/icons/rc';
 import { useLiveData, useService } from '@omnigraph/infra';
-import { cssVarV2 } from '@omnigraph/theme/v2';
+import { cssVarV2 } from '@toeverything/theme/v2';
 import { useMemo } from 'react';
 
 import { GenericSelector } from './generic-selector';

@@ -1,5 +1,5 @@
 import { useI18n } from '@omnigraph/i18n';
-import { cssVar } from '@omnigraph/theme';
+import { cssVar } from '@toeverything/theme';
 
 import Input from '../../../ui/input';
 import * as styles from './styles.css';

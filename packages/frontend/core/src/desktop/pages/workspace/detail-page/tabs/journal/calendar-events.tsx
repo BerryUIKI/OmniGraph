@@ -13,7 +13,7 @@ import { useI18n } from '@omnigraph/i18n';
 import track from '@omnigraph/track';
 import { FullDayIcon, PeriodIcon, PlusIcon } from '@blocksuite/icons/rc';
 import { useLiveData, useService } from '@omnigraph/infra';
-import { cssVarV2 } from '@omnigraph/theme/v2';
+import { cssVarV2 } from '@toeverything/theme/v2';
 import { assignInlineVars } from '@vanilla-extract/dynamic';
 import type { Dayjs } from 'dayjs';
 import { useMemo, useState } from 'react';

@@ -2,7 +2,7 @@ import { WorkspacePermissionService } from '@omnigraph/core/modules/permissions'
 import { WorkspaceService } from '@omnigraph/core/modules/workspace';
 import { useI18n } from '@omnigraph/i18n';
 import { useLiveData, useService } from '@omnigraph/infra';
-import { cssVarV2 } from '@omnigraph/theme/v2';
+import { cssVarV2 } from '@toeverything/theme/v2';
 import { useEffect, useMemo } from 'react';
 
 import * as style from './style.css';

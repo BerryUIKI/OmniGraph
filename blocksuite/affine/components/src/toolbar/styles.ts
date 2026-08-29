@@ -2,7 +2,7 @@ import {
   type AffineCssVariables,
   combinedDarkCssVariables,
   combinedLightCssVariables,
-} from '@omnigraph/theme';
+} from '@toeverything/theme';
 import { unsafeCSS } from 'lit';
 
 const toolbarColorKeys: Array<keyof AffineCssVariables> = [

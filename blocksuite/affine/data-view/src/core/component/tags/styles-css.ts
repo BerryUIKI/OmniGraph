@@ -1,6 +1,6 @@
 import { css } from '@emotion/css';
-import { baseTheme } from '@omnigraph/theme';
-import { cssVarV2 } from '@omnigraph/theme/v2';
+import { baseTheme } from '@toeverything/theme';
+import { cssVarV2 } from '@toeverything/theme/v2';
 
 export const tagSelectContainerStyle = css({
   position: 'absolute',

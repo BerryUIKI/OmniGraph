@@ -1,5 +1,5 @@
 import { Service } from '@omnigraph/infra';
-import { cssVar } from '@omnigraph/theme';
+import { cssVar } from '@toeverything/theme';
 
 import { TagList } from '../entities/tag-list';
 

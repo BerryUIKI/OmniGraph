@@ -6,7 +6,7 @@ import { UserFriendlyError } from '@omnigraph/error';
 import { type InvoicesQuery, InvoiceStatus } from '@omnigraph/graphql';
 import { useI18n } from '@omnigraph/i18n';
 import { useLiveData, useService } from '@omnigraph/infra';
-import { cssVar } from '@omnigraph/theme';
+import { cssVar } from '@toeverything/theme';
 import { useCallback, useEffect } from 'react';
 
 import * as styles from './styles.css';

@@ -5,7 +5,7 @@ import { type DocRecord, DocService } from '@omnigraph/core/modules/doc';
 import { WorkspaceService } from '@omnigraph/core/modules/workspace';
 import { useI18n } from '@omnigraph/i18n';
 import { useLiveData, useService } from '@omnigraph/infra';
-import { cssVarV2 } from '@omnigraph/theme/v2';
+import { cssVarV2 } from '@toeverything/theme/v2';
 import { type ReactNode, useCallback, useEffect, useMemo, useRef } from 'react';
 
 import { PlainTextDocGroupHeader } from '../explorer/docs-view/group-header';

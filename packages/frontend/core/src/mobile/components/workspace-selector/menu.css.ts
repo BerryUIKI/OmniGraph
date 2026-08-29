@@ -1,10 +1,10 @@
-import { cssVar } from '@omnigraph/theme';
+import { cssVar } from '@toeverything/theme';
 import {
   bodyEmphasized,
   bodyRegular,
   footnoteRegular,
-} from '@omnigraph/theme/typography';
-import { cssVarV2 } from '@omnigraph/theme/v2';
+} from '@toeverything/theme/typography';
+import { cssVarV2 } from '@toeverything/theme/v2';
 import { style } from '@vanilla-extract/css';
 
 export const root = style({

@@ -1,7 +1,7 @@
 import { ConfirmModal, Input } from '@omnigraph/component';
 import type { Member } from '@omnigraph/core/modules/permissions';
 import { useI18n } from '@omnigraph/i18n';
-import { cssVar } from '@omnigraph/theme';
+import { cssVar } from '@toeverything/theme';
 
 import * as styles from './styles.css';
 

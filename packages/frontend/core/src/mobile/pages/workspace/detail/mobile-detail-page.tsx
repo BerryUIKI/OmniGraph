@@ -32,7 +32,7 @@ import {
   useService,
   useServices,
 } from '@omnigraph/infra';
-import { cssVarV2 } from '@omnigraph/theme/v2';
+import { cssVarV2 } from '@toeverything/theme/v2';
 import clsx from 'clsx';
 import dayjs from 'dayjs';
 import type { CSSProperties, PointerEvent as ReactPointerEvent } from 'react';

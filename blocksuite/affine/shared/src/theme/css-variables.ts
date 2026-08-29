@@ -5,11 +5,11 @@ import {
   type AffineCssVariables,
   type AffineTheme,
   cssVar,
-} from '@omnigraph/theme';
-export { cssVar } from '@omnigraph/theme';
-import { type AffineThemeKeyV2, cssVarV2 } from '@omnigraph/theme/v2';
+} from '@toeverything/theme';
+export { cssVar } from '@toeverything/theme';
+import { type AffineThemeKeyV2, cssVarV2 } from '@toeverything/theme/v2';
 import { unsafeCSS } from 'lit';
-export { cssVarV2 } from '@omnigraph/theme/v2';
+export { cssVarV2 } from '@toeverything/theme/v2';
 export const ColorVariables = [
   '--affine-brand-color',
   '--affine-primary-color',

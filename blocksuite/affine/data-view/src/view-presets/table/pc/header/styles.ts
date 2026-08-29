@@ -1,6 +1,6 @@
 import { unsafeCSSVarV2 } from '@blocksuite/affine-shared/theme';
-import { baseTheme } from '@omnigraph/theme';
-import { cssVarV2 } from '@omnigraph/theme/v2';
+import { baseTheme } from '@toeverything/theme';
+import { cssVarV2 } from '@toeverything/theme/v2';
 import { css, unsafeCSS } from 'lit';
 
 import {

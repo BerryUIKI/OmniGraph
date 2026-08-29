@@ -10,7 +10,7 @@ import { Trans, useI18n } from '@omnigraph/i18n';
 import { track } from '@omnigraph/track';
 import { ArrowRightSmallIcon } from '@blocksuite/icons/rc';
 import { useLiveData, useService } from '@omnigraph/infra';
-import { cssVarV2 } from '@omnigraph/theme/v2';
+import { cssVarV2 } from '@toeverything/theme/v2';
 import { useCallback, useState } from 'react';
 
 import * as styles from './style.css';

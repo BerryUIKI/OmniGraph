@@ -10,7 +10,7 @@ import {
   useService,
   useServiceOptional,
 } from '@omnigraph/infra';
-import { cssVar } from '@omnigraph/theme';
+import { cssVar } from '@toeverything/theme';
 import { useCallback } from 'react';
 
 export const ThemeEditorSetting = () => {

@@ -20,7 +20,7 @@ import { useI18n } from '@omnigraph/i18n';
 import type { DocMode } from '@blocksuite/affine/model';
 import { AllDocsIcon } from '@blocksuite/icons/rc';
 import { useLiveData, useService } from '@omnigraph/infra';
-import { cssVar } from '@omnigraph/theme';
+import { cssVar } from '@toeverything/theme';
 import { useCallback, useEffect, useState } from 'react';
 
 import * as styles from './dialog.css';

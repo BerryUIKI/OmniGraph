@@ -1,6 +1,6 @@
 import { Button, SafeArea, Skeleton } from '@omnigraph/component';
 import { useI18n } from '@omnigraph/i18n';
-import { cssVarV2 } from '@omnigraph/theme/v2';
+import { cssVarV2 } from '@toeverything/theme/v2';
 
 const SectionTitleFallback = () => {
   return (

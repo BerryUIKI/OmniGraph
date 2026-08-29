@@ -1,4 +1,4 @@
-import { cssVar } from '@omnigraph/theme';
+import { cssVar } from '@toeverything/theme';
 import { createVar, globalStyle, style } from '@vanilla-extract/css';
 
 export const affineIconGradientStart = createVar();

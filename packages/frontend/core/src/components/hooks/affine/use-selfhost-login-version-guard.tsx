@@ -5,7 +5,7 @@ import {
 } from '@omnigraph/core/modules/cloud/stores/server-config';
 import { useI18n } from '@omnigraph/i18n';
 import { useLiveData } from '@omnigraph/infra';
-import { cssVarV2 } from '@omnigraph/theme/v2';
+import { cssVarV2 } from '@toeverything/theme/v2';
 
 const rules = [
   {

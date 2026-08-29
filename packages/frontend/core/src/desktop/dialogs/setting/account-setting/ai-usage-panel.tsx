@@ -9,7 +9,7 @@ import { SubscriptionPlan } from '@omnigraph/graphql';
 import { useI18n } from '@omnigraph/i18n';
 import { track } from '@omnigraph/track';
 import { useLiveData, useService } from '@omnigraph/infra';
-import { cssVar } from '@omnigraph/theme';
+import { cssVar } from '@toeverything/theme';
 import { useCallback, useEffect } from 'react';
 
 import { AIResume, AISubscribe } from '../general-setting/plans/ai/actions';

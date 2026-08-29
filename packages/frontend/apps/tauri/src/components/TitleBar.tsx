@@ -77,6 +77,23 @@ export const TitleBar: React.FC = () => {
         >
           Document Mode
         </button>
+        <button
+          onClick={() => setMode("graph")}
+          style={{
+            padding: "4px 10px",
+            borderRadius: "6px",
+            fontSize: "12px",
+            border: "1px solid",
+            borderColor: currentMode === "graph" ? "var(--accent-primary)" : "transparent",
+            backgroundColor: currentMode === "graph" ? "rgba(59, 130, 246, 0.15)" : "transparent",
+            color: currentMode === "graph" ? "#a855f7" : "var(--text-secondary)",
+            cursor: "pointer",
+            fontWeight: 600,
+            transition: "all 0.15s ease",
+          }}
+        >
+          🌐 Global Graph
+        </button>
       </div>
     </div>
   );

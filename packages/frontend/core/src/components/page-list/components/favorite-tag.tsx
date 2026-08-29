@@ -2,7 +2,7 @@ import type { IconButtonProps } from '@omnigraph/component';
 import { IconButton } from '@omnigraph/component';
 import { useI18n } from '@omnigraph/i18n';
 import { FavoritedIcon, FavoriteIcon } from '@blocksuite/icons/rc';
-import { cssVar } from '@omnigraph/theme';
+import { cssVar } from '@toeverything/theme';
 import Lottie from 'lottie-react';
 import { forwardRef, useCallback, useState } from 'react';
 

@@ -1,6 +1,6 @@
 import { WorkbenchService } from '@omnigraph/core/modules/workbench';
 import { useLiveData, useService } from '@omnigraph/infra';
-import { cssVarV2 } from '@omnigraph/theme/v2';
+import { cssVarV2 } from '@toeverything/theme/v2';
 import {
   createContext,
   type PropsWithChildren,

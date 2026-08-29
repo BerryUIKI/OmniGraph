@@ -1,7 +1,7 @@
 import { Input } from '@omnigraph/component';
 import { useI18n } from '@omnigraph/i18n';
 import { SearchIcon } from '@blocksuite/icons/rc';
-import { cssVar } from '@omnigraph/theme';
+import { cssVar } from '@toeverything/theme';
 
 import * as styles from './styles.css';
 

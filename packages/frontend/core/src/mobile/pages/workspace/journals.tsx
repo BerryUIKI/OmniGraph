@@ -6,7 +6,7 @@ import { JournalService } from '@omnigraph/core/modules/journal';
 import { ViewService, WorkbenchService } from '@omnigraph/core/modules/workbench';
 import { i18nTime } from '@omnigraph/i18n';
 import { useLiveData, useService } from '@omnigraph/infra';
-import { cssVarV2 } from '@omnigraph/theme/v2';
+import { cssVarV2 } from '@toeverything/theme/v2';
 import dayjs from 'dayjs';
 import { useCallback, useLayoutEffect, useState } from 'react';
 

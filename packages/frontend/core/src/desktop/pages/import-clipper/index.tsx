@@ -16,7 +16,7 @@ import { useI18n } from '@omnigraph/i18n';
 import track from '@omnigraph/track';
 import { AllDocsIcon } from '@blocksuite/icons/rc';
 import { LiveData, useLiveData, useService } from '@omnigraph/infra';
-import { cssVar } from '@omnigraph/theme';
+import { cssVar } from '@toeverything/theme';
 import { useCallback, useEffect, useRef, useState } from 'react';
 
 import * as styles from './style.css';

@@ -4,8 +4,8 @@ import {
 } from '@omnigraph/graphql';
 import { useI18n } from '@omnigraph/i18n';
 import { CloseIcon } from '@blocksuite/icons/rc';
-import { cssVar } from '@omnigraph/theme';
-import { cssVarV2 } from '@omnigraph/theme/v2';
+import { cssVar } from '@toeverything/theme';
+import { cssVarV2 } from '@toeverything/theme/v2';
 import { useCallback, useMemo, useState } from 'react';
 
 import { Button, IconButton } from '../../../ui/button';

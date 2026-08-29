@@ -40,8 +40,8 @@ import {
   ZipIcon,
 } from '@blocksuite/icons/rc';
 import { useService } from '@omnigraph/infra';
-import { cssVar } from '@omnigraph/theme';
-import { cssVarV2 } from '@omnigraph/theme/v2';
+import { cssVar } from '@toeverything/theme';
+import { cssVarV2 } from '@toeverything/theme/v2';
 import {
   type ReactElement,
   type SVGAttributes,

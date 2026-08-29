@@ -20,7 +20,7 @@ import {
   useService,
   useServices,
 } from '@omnigraph/infra';
-import { bodyEmphasized } from '@omnigraph/theme/typography';
+import { bodyEmphasized } from '@toeverything/theme/typography';
 import { useCallback, useEffect, useMemo } from 'react';
 
 import {
