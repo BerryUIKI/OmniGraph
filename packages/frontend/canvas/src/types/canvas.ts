@@ -1,14 +1,14 @@
 export type ToolType =
-  | "select"
-  | "hand"
-  | "pen"
-  | "rectangle"
-  | "rounded_rectangle"
-  | "ellipse"
-  | "diamond"
-  | "sticky_note"
-  | "text"
-  | "connector";
+  | 'select'
+  | 'hand'
+  | 'pen'
+  | 'rectangle'
+  | 'rounded_rectangle'
+  | 'ellipse'
+  | 'diamond'
+  | 'sticky_note'
+  | 'text'
+  | 'connector';
 
 export interface Point {
   x: number;
@@ -23,7 +23,7 @@ export interface Viewport {
 
 export interface CanvasNode {
   id: string;
-  type: ToolType | "card";
+  type: ToolType | 'card';
   x: number;
   y: number;
   width: number;

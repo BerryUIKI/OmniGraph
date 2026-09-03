@@ -1,11 +1,11 @@
-import React, { useRef, useEffect, useState } from "react";
-import { useWorkspaceStore } from "../store/workspace-store";
-import { GraphLink } from "../core/wikilinks";
+import React, { useRef, useEffect, useState } from 'react';
+import { useWorkspaceStore } from '../store/workspace-store';
+import { GraphLink } from '../core/wikilinks';
 
 interface SimNode {
   id: string;
   title: string;
-  type: "doc" | "canvas_node";
+  type: 'doc' | 'canvas_node';
   x: number;
   y: number;
   vx: number;
@@ -24,7 +24,7 @@ export const GlobalGraphView: React.FC = () => {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const { documents, setActiveDoc, setMode, graphLinks } = useWorkspaceStore();
 
-  const [searchQuery, setSearchQuery] = useState("");
+  const [searchQuery, setSearchQuery] = useState('');
   const [hoveredNodeId, setHoveredNodeId] = useState<string | null>(null);
   const [repulsionStrength, setRepulsionStrength] = useState(250);
   const [showOrphans, setShowOrphans] = useState(true);
@@ -55,21 +55,21 @@ export const GlobalGraphView: React.FC = () => {
       return {
         id: doc.id,
         title: doc.title,
-        type: doc.mode === "edgeless" ? "canvas_node" : "doc",
+        type: doc.mode === 'edgeless' ? 'canvas_node' : 'doc',
         x: width / 2 + Math.cos(angle) * radius,
         y: height / 2 + Math.sin(angle) * radius,
         vx: 0,
         vy: 0,
         radius: Math.max(7, Math.min(22, 7 + degree * 3)),
-        color: doc.mode === "edgeless" ? "#818cf8" : "#38bdf8",
+        color: doc.mode === 'edgeless' ? '#818cf8' : '#38bdf8',
         degree,
       };
     });
 
     const simLinks: SimLink[] = [];
     for (const link of graphLinks) {
-      const src = simNodes.find((n) => n.id === link.sourceId);
-      const tgt = simNodes.find((n) => n.id === link.targetId);
+      const src = simNodes.find(n => n.id === link.sourceId);
+      const tgt = simNodes.find(n => n.id === link.targetId);
       if (src && tgt) {
         simLinks.push({ source: src, target: tgt });
       }
@@ -158,7 +158,7 @@ export const GlobalGraphView: React.FC = () => {
     const renderGraph = () => {
       const canvas = canvasRef.current;
       if (!canvas) return;
-      const ctx = canvas.getContext("2d");
+      const ctx = canvas.getContext('2d');
       if (!ctx) return;
 
       const { x: tx, y: ty, scale } = transformRef.current;
@@ -168,25 +168,28 @@ export const GlobalGraphView: React.FC = () => {
       ctx.clearRect(0, 0, width, height);
 
       // Background
-      ctx.fillStyle = "#121214";
+      ctx.fillStyle = '#121214';
       ctx.fillRect(0, 0, width, height);
 
       ctx.save();
       ctx.translate(tx, ty);
       ctx.scale(scale, scale);
 
-      const nodes = showOrphans ? nodesRef.current : nodesRef.current.filter((n) => n.degree > 0);
+      const nodes = showOrphans
+        ? nodesRef.current
+        : nodesRef.current.filter(n => n.degree > 0);
       const links = linksRef.current;
 
       // Draw links
       for (const link of links) {
         const isConnectedToHovered =
           hoveredNodeId &&
-          (link.source.id === hoveredNodeId || link.target.id === hoveredNodeId);
+          (link.source.id === hoveredNodeId ||
+            link.target.id === hoveredNodeId);
 
         ctx.strokeStyle = isConnectedToHovered
-          ? "rgba(96, 165, 250, 0.9)"
-          : "rgba(255, 255, 255, 0.15)";
+          ? 'rgba(96, 165, 250, 0.9)'
+          : 'rgba(255, 255, 255, 0.15)';
         ctx.lineWidth = isConnectedToHovered ? 2.5 : 1.2;
 
         ctx.beginPath();
@@ -199,7 +202,7 @@ export const GlobalGraphView: React.FC = () => {
       for (const node of nodes) {
         const isHovered = hoveredNodeId === node.id;
         const isMatchSearch =
-          searchQuery.trim() !== "" &&
+          searchQuery.trim() !== '' &&
           node.title.toLowerCase().includes(searchQuery.toLowerCase());
 
         ctx.save();
@@ -209,21 +212,27 @@ export const GlobalGraphView: React.FC = () => {
         }
 
         // Node circle
-        ctx.fillStyle = isMatchSearch ? "#f59e0b" : node.color;
+        ctx.fillStyle = isMatchSearch ? '#f59e0b' : node.color;
         ctx.beginPath();
-        ctx.arc(node.x, node.y, isHovered ? node.radius + 3 : node.radius, 0, Math.PI * 2);
+        ctx.arc(
+          node.x,
+          node.y,
+          isHovered ? node.radius + 3 : node.radius,
+          0,
+          Math.PI * 2
+        );
         ctx.fill();
-        ctx.shadowColor = "transparent";
+        ctx.shadowColor = 'transparent';
 
         // Stroke
-        ctx.strokeStyle = isHovered ? "#ffffff" : "rgba(255, 255, 255, 0.3)";
+        ctx.strokeStyle = isHovered ? '#ffffff' : 'rgba(255, 255, 255, 0.3)';
         ctx.lineWidth = isHovered ? 2 : 1;
         ctx.stroke();
 
         // Node label
-        ctx.fillStyle = isHovered || isMatchSearch ? "#ffffff" : "#a1a1aa";
-        ctx.font = `${isHovered ? "bold " : ""}12px sans-serif`;
-        ctx.textAlign = "center";
+        ctx.fillStyle = isHovered || isMatchSearch ? '#ffffff' : '#a1a1aa';
+        ctx.font = `${isHovered ? 'bold ' : ''}12px sans-serif`;
+        ctx.textAlign = 'center';
         ctx.fillText(node.title, node.x, node.y + node.radius + 14);
 
         ctx.restore();
@@ -245,8 +254,8 @@ export const GlobalGraphView: React.FC = () => {
       }
     };
     handleResize();
-    window.addEventListener("resize", handleResize);
-    return () => window.removeEventListener("resize", handleResize);
+    window.addEventListener('resize', handleResize);
+    return () => window.removeEventListener('resize', handleResize);
   }, []);
 
   const getScreenToSimPoint = (screenX: number, screenY: number) => {
@@ -259,9 +268,12 @@ export const GlobalGraphView: React.FC = () => {
 
   const handleMouseDown = (e: React.MouseEvent<HTMLCanvasElement>) => {
     const rect = e.currentTarget.getBoundingClientRect();
-    const pos = getScreenToSimPoint(e.clientX - rect.left, e.clientY - rect.top);
+    const pos = getScreenToSimPoint(
+      e.clientX - rect.left,
+      e.clientY - rect.top
+    );
 
-    const clicked = nodesRef.current.find((n) => {
+    const clicked = nodesRef.current.find(n => {
       const dx = pos.x - n.x;
       const dy = pos.y - n.y;
       return Math.sqrt(dx * dx + dy * dy) <= n.radius + 5;
@@ -277,7 +289,10 @@ export const GlobalGraphView: React.FC = () => {
 
   const handleMouseMove = (e: React.MouseEvent<HTMLCanvasElement>) => {
     const rect = e.currentTarget.getBoundingClientRect();
-    const pos = getScreenToSimPoint(e.clientX - rect.left, e.clientY - rect.top);
+    const pos = getScreenToSimPoint(
+      e.clientX - rect.left,
+      e.clientY - rect.top
+    );
 
     if (draggedNodeRef.current) {
       draggedNodeRef.current.x = pos.x;
@@ -291,7 +306,7 @@ export const GlobalGraphView: React.FC = () => {
       transformRef.current.y += dy;
       dragStartRef.current = { x: e.clientX, y: e.clientY };
     } else {
-      const hovered = nodesRef.current.find((n) => {
+      const hovered = nodesRef.current.find(n => {
         const dx = pos.x - n.x;
         const dy = pos.y - n.y;
         return Math.sqrt(dx * dx + dy * dy) <= n.radius + 5;
@@ -309,9 +324,12 @@ export const GlobalGraphView: React.FC = () => {
 
   const handleClick = (e: React.MouseEvent<HTMLCanvasElement>) => {
     const rect = e.currentTarget.getBoundingClientRect();
-    const pos = getScreenToSimPoint(e.clientX - rect.left, e.clientY - rect.top);
+    const pos = getScreenToSimPoint(
+      e.clientX - rect.left,
+      e.clientY - rect.top
+    );
 
-    const clicked = nodesRef.current.find((n) => {
+    const clicked = nodesRef.current.find(n => {
       const dx = pos.x - n.x;
       const dy = pos.y - n.y;
       return Math.sqrt(dx * dx + dy * dy) <= n.radius + 5;
@@ -319,18 +337,28 @@ export const GlobalGraphView: React.FC = () => {
 
     if (clicked) {
       setActiveDoc(clicked.id);
-      setMode(clicked.type === "canvas_node" ? "edgeless" : "doc");
+      setMode(clicked.type === 'canvas_node' ? 'edgeless' : 'doc');
     }
   };
 
   const handleWheel = (e: React.WheelEvent<HTMLCanvasElement>) => {
     e.preventDefault();
     const factor = e.deltaY < 0 ? 1.1 : 0.9;
-    transformRef.current.scale = Math.min(Math.max(0.2, transformRef.current.scale * factor), 4.0);
+    transformRef.current.scale = Math.min(
+      Math.max(0.2, transformRef.current.scale * factor),
+      4.0
+    );
   };
 
   return (
-    <div style={{ position: "relative", width: "100%", height: "100%", overflow: "hidden" }}>
+    <div
+      style={{
+        position: 'relative',
+        width: '100%',
+        height: '100%',
+        overflow: 'hidden',
+      }}
+    >
       <canvas
         ref={canvasRef}
         onMouseDown={handleMouseDown}
@@ -338,59 +366,85 @@ export const GlobalGraphView: React.FC = () => {
         onMouseUp={handleMouseUp}
         onClick={handleClick}
         onWheel={handleWheel}
-        style={{ display: "block", cursor: hoveredNodeId ? "pointer" : "grab" }}
+        style={{ display: 'block', cursor: hoveredNodeId ? 'pointer' : 'grab' }}
       />
 
       {/* Graph Control Panel */}
       <div
         style={{
-          position: "absolute",
-          top: "16px",
-          right: "16px",
-          width: "260px",
-          padding: "16px",
-          backgroundColor: "rgba(26, 26, 30, 0.9)",
-          border: "1px solid #3f3f46",
-          borderRadius: "12px",
-          backdropFilter: "blur(12px)",
-          boxShadow: "0 10px 30px rgba(0,0,0,0.5)",
-          display: "flex",
-          flexDirection: "column",
-          gap: "12px",
+          position: 'absolute',
+          top: '16px',
+          right: '16px',
+          width: '260px',
+          padding: '16px',
+          backgroundColor: 'rgba(26, 26, 30, 0.9)',
+          border: '1px solid #3f3f46',
+          borderRadius: '12px',
+          backdropFilter: 'blur(12px)',
+          boxShadow: '0 10px 30px rgba(0,0,0,0.5)',
+          display: 'flex',
+          flexDirection: 'column',
+          gap: '12px',
         }}
       >
-        <div style={{ fontSize: "13px", fontWeight: 700, color: "#f4f4f6", display: "flex", justifyContent: "space-between" }}>
+        <div
+          style={{
+            fontSize: '13px',
+            fontWeight: 700,
+            color: '#f4f4f6',
+            display: 'flex',
+            justifyContent: 'space-between',
+          }}
+        >
           <span>🌐 Global Knowledge Graph</span>
-          <span style={{ color: "#60a5fa" }}>{nodesRef.current.length} Nodes</span>
+          <span style={{ color: '#60a5fa' }}>
+            {nodesRef.current.length} Nodes
+          </span>
         </div>
 
         <input
           type="text"
           placeholder="Filter nodes..."
           value={searchQuery}
-          onChange={(e) => setSearchQuery(e.target.value)}
+          onChange={e => setSearchQuery(e.target.value)}
           style={{
-            padding: "6px 10px",
-            backgroundColor: "#18181b",
-            border: "1px solid #3f3f46",
-            borderRadius: "6px",
-            color: "#f4f4f6",
-            fontSize: "12px",
-            outline: "none",
+            padding: '6px 10px',
+            backgroundColor: '#18181b',
+            border: '1px solid #3f3f46',
+            borderRadius: '6px',
+            color: '#f4f4f6',
+            fontSize: '12px',
+            outline: 'none',
           }}
         />
 
-        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", fontSize: "12px", color: "#a1a1aa" }}>
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            fontSize: '12px',
+            color: '#a1a1aa',
+          }}
+        >
           <span>Show Orphans</span>
           <input
             type="checkbox"
             checked={showOrphans}
-            onChange={(e) => setShowOrphans(e.target.checked)}
+            onChange={e => setShowOrphans(e.target.checked)}
           />
         </div>
 
-        <div style={{ display: "flex", flexDirection: "column", gap: "4px", fontSize: "12px", color: "#a1a1aa" }}>
-          <div style={{ display: "flex", justifyContent: "space-between" }}>
+        <div
+          style={{
+            display: 'flex',
+            flexDirection: 'column',
+            gap: '4px',
+            fontSize: '12px',
+            color: '#a1a1aa',
+          }}
+        >
+          <div style={{ display: 'flex', justifyContent: 'space-between' }}>
             <span>Repulsion Force</span>
             <span>{repulsionStrength}</span>
           </div>
@@ -399,7 +453,7 @@ export const GlobalGraphView: React.FC = () => {
             min="50"
             max="600"
             value={repulsionStrength}
-            onChange={(e) => setRepulsionStrength(Number(e.target.value))}
+            onChange={e => setRepulsionStrength(Number(e.target.value))}
           />
         </div>
       </div>

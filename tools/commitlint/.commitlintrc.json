@@ -28,7 +28,14 @@
         "editor",
         "tools",
         "y-octo",
-        "client"
+        "client",
+        "canvas",
+        "graph",
+        "tauri",
+        "desktop",
+        "arch",
+        "mvp",
+        "engines"
       ]
     ]
   }

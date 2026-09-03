@@ -2,20 +2,24 @@ export interface GraphLink {
   sourceId: string;
   targetId: string;
   linkText?: string;
-  linkType: "wikilink" | "connector" | "reference";
+  linkType: 'wikilink' | 'connector' | 'reference';
 }
 
 export interface BacklinkInfo {
   sourceId: string;
   sourceTitle: string;
-  sourceType: "doc" | "canvas_node";
+  sourceType: 'doc' | 'canvas_node';
   contextSnippet: string;
 }
 
 const WIKILINK_REGEX = /\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g;
 
 export class WikilinkEngine {
-  static extractLinks(sourceId: string, content: string, availableDocs: { id: string; title: string }[]): GraphLink[] {
+  static extractLinks(
+    sourceId: string,
+    content: string,
+    availableDocs: { id: string; title: string }[]
+  ): GraphLink[] {
     const links: GraphLink[] = [];
     let match: RegExpExecArray | null;
 
@@ -25,7 +29,9 @@ export class WikilinkEngine {
 
       // Find doc by title or ID
       const targetDoc = availableDocs.find(
-        (d) => d.title.toLowerCase() === rawTarget.toLowerCase() || d.id === rawTarget
+        d =>
+          d.title.toLowerCase() === rawTarget.toLowerCase() ||
+          d.id === rawTarget
       );
 
       if (targetDoc) {
@@ -33,7 +39,7 @@ export class WikilinkEngine {
           sourceId,
           targetId: targetDoc.id,
           linkText,
-          linkType: "wikilink",
+          linkType: 'wikilink',
         });
       }
     }
@@ -46,14 +52,16 @@ export class WikilinkEngine {
     allLinks: GraphLink[],
     allDocs: { id: string; title: string; content?: string }[]
   ): BacklinkInfo[] {
-    const incoming = allLinks.filter((l) => l.targetId === docId);
-    return incoming.map((link) => {
-      const sourceDoc = allDocs.find((d) => d.id === link.sourceId);
+    const incoming = allLinks.filter(l => l.targetId === docId);
+    return incoming.map(link => {
+      const sourceDoc = allDocs.find(d => d.id === link.sourceId);
       return {
         sourceId: link.sourceId,
         sourceTitle: sourceDoc ? sourceDoc.title : link.sourceId,
-        sourceType: "doc",
-        contextSnippet: link.linkText ? `Referenced via "[[${link.linkText}]]"` : "Linked document",
+        sourceType: 'doc',
+        contextSnippet: link.linkText
+          ? `Referenced via "[[${link.linkText}]]"`
+          : 'Linked document',
       };
     });
   }

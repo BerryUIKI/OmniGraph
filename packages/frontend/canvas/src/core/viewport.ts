@@ -1,4 +1,4 @@
-import { Point, Viewport } from "../types/canvas";
+import { Point, Viewport } from '../types/canvas';
 
 export class ViewportTransform {
   static screenToCanvas(screenPoint: Point, viewport: Viewport): Point {

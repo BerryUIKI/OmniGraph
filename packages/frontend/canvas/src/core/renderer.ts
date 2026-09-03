@@ -1,4 +1,4 @@
-import { CanvasNode, Viewport } from "../types/canvas";
+import { CanvasNode, Viewport } from '../types/canvas';
 
 export class CanvasRenderer {
   static render(
@@ -24,14 +24,14 @@ export class CanvasRenderer {
 
     // First pass: render connectors
     for (const node of sortedNodes) {
-      if (node.type === "connector") {
+      if (node.type === 'connector') {
         this.drawConnector(ctx, node, nodes, selectedNodeIds.includes(node.id));
       }
     }
 
     // Second pass: render shapes & cards
     for (const node of sortedNodes) {
-      if (node.type !== "connector") {
+      if (node.type !== 'connector') {
         const isSelected = selectedNodeIds.includes(node.id);
         this.drawNode(ctx, node, isSelected);
       }
@@ -49,7 +49,7 @@ export class CanvasRenderer {
     const gridSize = 28 * viewport.zoom;
     if (gridSize < 10) return;
 
-    ctx.fillStyle = "rgba(255, 255, 255, 0.08)";
+    ctx.fillStyle = 'rgba(255, 255, 255, 0.08)';
     const startX = viewport.x % gridSize;
     const startY = viewport.y % gridSize;
 
@@ -75,7 +75,7 @@ export class CanvasRenderer {
 
     // If connected to source/target nodes, dynamically compute center/edge anchor points
     if (connector.sourceNodeId) {
-      const src = allNodes.find((n) => n.id === connector.sourceNodeId);
+      const src = allNodes.find(n => n.id === connector.sourceNodeId);
       if (src) {
         startX = src.x + src.width;
         startY = src.y + src.height / 2;
@@ -83,7 +83,7 @@ export class CanvasRenderer {
     }
 
     if (connector.targetNodeId) {
-      const tgt = allNodes.find((n) => n.id === connector.targetNodeId);
+      const tgt = allNodes.find(n => n.id === connector.targetNodeId);
       if (tgt) {
         endX = tgt.x;
         endY = tgt.y + tgt.height / 2;
@@ -91,8 +91,10 @@ export class CanvasRenderer {
     }
 
     ctx.save();
-    ctx.strokeStyle = isSelected ? "#60a5fa" : (connector.strokeColor || "#818cf8");
-    ctx.lineWidth = isSelected ? 3 : (connector.strokeWidth || 2);
+    ctx.strokeStyle = isSelected
+      ? '#60a5fa'
+      : connector.strokeColor || '#818cf8';
+    ctx.lineWidth = isSelected ? 3 : connector.strokeWidth || 2;
     ctx.fillStyle = ctx.strokeStyle;
 
     const dx = endX - startX;
@@ -128,12 +130,12 @@ export class CanvasRenderer {
     if (connector.text) {
       const midX = (startX + endX) / 2;
       const midY = (startY + endY) / 2;
-      ctx.fillStyle = "#1e1e24";
+      ctx.fillStyle = '#1e1e24';
       ctx.fillRect(midX - 30, midY - 12, 60, 24);
-      ctx.fillStyle = "#f4f4f6";
-      ctx.font = "12px sans-serif";
-      ctx.textAlign = "center";
-      ctx.textBaseline = "middle";
+      ctx.fillStyle = '#f4f4f6';
+      ctx.font = '12px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
       ctx.fillText(connector.text, midX, midY);
     }
 
@@ -147,26 +149,26 @@ export class CanvasRenderer {
   ) {
     ctx.save();
     ctx.globalAlpha = node.opacity ?? 1.0;
-    ctx.fillStyle = node.fillColor ?? "#27272a";
-    ctx.strokeStyle = node.strokeColor ?? (isSelected ? "#3b82f6" : "#52525b");
+    ctx.fillStyle = node.fillColor ?? '#27272a';
+    ctx.strokeStyle = node.strokeColor ?? (isSelected ? '#3b82f6' : '#52525b');
     ctx.lineWidth = node.strokeWidth ?? (isSelected ? 2 : 1.5);
 
     switch (node.type) {
-      case "rectangle":
+      case 'rectangle':
         ctx.beginPath();
         ctx.rect(node.x, node.y, node.width, node.height);
         ctx.fill();
         ctx.stroke();
         break;
 
-      case "rounded_rectangle":
-      case "card":
+      case 'rounded_rectangle':
+      case 'card':
         this.drawRoundedRect(ctx, node.x, node.y, node.width, node.height, 8);
         ctx.fill();
         ctx.stroke();
         break;
 
-      case "ellipse":
+      case 'ellipse':
         ctx.beginPath();
         ctx.ellipse(
           node.x + node.width / 2,
@@ -181,7 +183,7 @@ export class CanvasRenderer {
         ctx.stroke();
         break;
 
-      case "diamond":
+      case 'diamond':
         ctx.beginPath();
         ctx.moveTo(node.x + node.width / 2, node.y);
         ctx.lineTo(node.x + node.width, node.y + node.height / 2);
@@ -192,18 +194,18 @@ export class CanvasRenderer {
         ctx.stroke();
         break;
 
-      case "sticky_note":
-        ctx.fillStyle = node.fillColor ?? "#fef08a";
-        ctx.shadowColor = "rgba(0, 0, 0, 0.25)";
+      case 'sticky_note':
+        ctx.fillStyle = node.fillColor ?? '#fef08a';
+        ctx.shadowColor = 'rgba(0, 0, 0, 0.25)';
         ctx.shadowBlur = 10;
         ctx.shadowOffsetY = 4;
         this.drawRoundedRect(ctx, node.x, node.y, node.width, node.height, 4);
         ctx.fill();
-        ctx.shadowColor = "transparent";
+        ctx.shadowColor = 'transparent';
         ctx.stroke();
         break;
 
-      case "pen":
+      case 'pen':
         if (node.points && node.points.length > 1) {
           ctx.beginPath();
           ctx.moveTo(node.points[0].x, node.points[0].y);
@@ -217,11 +219,15 @@ export class CanvasRenderer {
 
     // Render node text label
     if (node.text) {
-      ctx.fillStyle = node.type === "sticky_note" ? "#854d0e" : "#f4f4f6";
-      ctx.font = "14px -apple-system, BlinkMacSystemFont, sans-serif";
-      ctx.textBaseline = "middle";
-      ctx.textAlign = "center";
-      ctx.fillText(node.text, node.x + node.width / 2, node.y + node.height / 2);
+      ctx.fillStyle = node.type === 'sticky_note' ? '#854d0e' : '#f4f4f6';
+      ctx.font = '14px -apple-system, BlinkMacSystemFont, sans-serif';
+      ctx.textBaseline = 'middle';
+      ctx.textAlign = 'center';
+      ctx.fillText(
+        node.text,
+        node.x + node.width / 2,
+        node.y + node.height / 2
+      );
     }
 
     // Draw selection handles if selected
@@ -248,14 +254,14 @@ export class CanvasRenderer {
     ctx: CanvasRenderingContext2D,
     node: CanvasNode
   ) {
-    ctx.strokeStyle = "#3b82f6";
+    ctx.strokeStyle = '#3b82f6';
     ctx.lineWidth = 1.5;
     ctx.setLineDash([4, 4]);
     ctx.strokeRect(node.x - 4, node.y - 4, node.width + 8, node.height + 8);
     ctx.setLineDash([]);
 
     // Corner handle dots
-    ctx.fillStyle = "#3b82f6";
+    ctx.fillStyle = '#3b82f6';
     const handles = [
       { x: node.x - 4, y: node.y - 4 },
       { x: node.x + node.width + 4, y: node.y - 4 },

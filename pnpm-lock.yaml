@@ -3549,7 +3549,7 @@ importers:
     dependencies:
       '@atlaskit/pragmatic-drag-and-drop':
         specifier: latest
-        version: 3.0.0
+        version: 3.1.0
       '@atlaskit/pragmatic-drag-and-drop-auto-scroll':
         specifier: ^3.0.0
         version: 3.1.0
@@ -5099,7 +5099,7 @@ importers:
   packages/frontend/apps/tauri:
     dependencies:
       '@omnigraph/canvas':
-        specifier: workspace:*
+        specifier: file:../../canvas
         version: link:../../canvas
       '@tauri-apps/api':
         specifier: ^2.2.0
@@ -5213,10 +5213,10 @@ importers:
         version: 5.0.15(@types/react@19.2.18)(immer@11.1.18)(react@19.2.8)(use-sync-external-store@1.6.0(react@19.2.8))
     devDependencies:
       '@types/react':
-        specifier: ^19.0.10
+        specifier: ^19.2.18
         version: 19.2.18
       '@types/react-dom':
-        specifier: ^19.0.4
+        specifier: ^19.2.5
         version: 19.2.5(@types/react@19.2.18)
       typescript:
         specifier: npm:@typescript/typescript6@6.0.2
@@ -5226,7 +5226,7 @@ importers:
     dependencies:
       '@atlaskit/pragmatic-drag-and-drop':
         specifier: latest
-        version: 3.0.0
+        version: 3.1.0
       '@atlaskit/pragmatic-drag-and-drop-hitbox':
         specifier: ^2.0.0
         version: 2.1.0
@@ -5413,7 +5413,7 @@ importers:
     dependencies:
       '@atlaskit/pragmatic-drag-and-drop':
         specifier: latest
-        version: 3.0.0
+        version: 3.1.0
       '@blocksuite/affine':
         specifier: workspace:*
         version: link:../../../blocksuite/affine/all
@@ -6345,8 +6345,8 @@ packages:
   '@atlaskit/pragmatic-drag-and-drop-hitbox@2.1.0':
     resolution: {integrity: sha512-88krJVd1OcPHy0EFcJx0CjT1AOTB/1AneVvDWOhU4FH6NYDgTNF69euj8GUE07r0KK3L+9V77MKQhaOtwq2mXA==}
 
-  '@atlaskit/pragmatic-drag-and-drop@3.0.0':
-    resolution: {integrity: sha512-EEKBELv757wrvhMHBAoFcXjfzGZ4Y2FJ2xnSsWovsOKywkN1Q4IWRH52hQpPmJnATLcmO9viVhoXWSXFBLKSLQ==}
+  '@atlaskit/pragmatic-drag-and-drop@3.1.0':
+    resolution: {integrity: sha512-VU+2Oh6OgvC6D1xiX3lfm1gZJsaSPD+ZKjAHodOQ9IO6RfOvAyReLlK5ut9gIUpPmbD8d09wlCs7y4A6/I8c5Q==}
 
   '@babel/code-frame@7.29.7':
     resolution: {integrity: sha512-Aup7aUOfpbAUg2ROOJN6Iw5f9DMBlzu0mIkm/malLQFN/YQgO48wCj0Kxa3sEHJvPVFg7siR+qRInwXd2qhQKw==}
@@ -16569,8 +16569,8 @@ packages:
   html-escaper@2.0.2:
     resolution: {integrity: sha512-H2iMtd0I4Mt5eYiapRdIDjp+XzelXQ0tFE4JS7YFwFevXXMmOp9myNrUvCg0D6ws8iqkRPBfKHgbwig1SmlLfg==}
 
-  html-parse-stringify2@git+https://git@github.com:locize/html-parse-stringify2.git#d463109433b2c49c74a081044f54b2a6a1ccad7c:
-    resolution: {commit: d463109433b2c49c74a081044f54b2a6a1ccad7c, repo: git@github.com:locize/html-parse-stringify2.git, type: git}
+  html-parse-stringify2@https://codeload.github.com/locize/html-parse-stringify2/tar.gz/d463109433b2c49c74a081044f54b2a6a1ccad7c:
+    resolution: {tarball: https://codeload.github.com/locize/html-parse-stringify2/tar.gz/d463109433b2c49c74a081044f54b2a6a1ccad7c}
     version: 2.0.1
 
   html-parse-stringify@3.1.0:
@@ -21982,25 +21982,25 @@ snapshots:
 
   '@atlaskit/pragmatic-drag-and-drop-auto-scroll@2.1.5':
     dependencies:
-      '@atlaskit/pragmatic-drag-and-drop': 3.0.0
+      '@atlaskit/pragmatic-drag-and-drop': 3.1.0
       '@babel/runtime': 7.29.7
 
   '@atlaskit/pragmatic-drag-and-drop-auto-scroll@3.1.0':
     dependencies:
-      '@atlaskit/pragmatic-drag-and-drop': 3.0.0
+      '@atlaskit/pragmatic-drag-and-drop': 3.1.0
       '@babel/runtime': 7.29.7
 
   '@atlaskit/pragmatic-drag-and-drop-hitbox@1.2.0':
     dependencies:
-      '@atlaskit/pragmatic-drag-and-drop': 3.0.0
+      '@atlaskit/pragmatic-drag-and-drop': 3.1.0
       '@babel/runtime': 7.29.7
 
   '@atlaskit/pragmatic-drag-and-drop-hitbox@2.1.0':
     dependencies:
-      '@atlaskit/pragmatic-drag-and-drop': 3.0.0
+      '@atlaskit/pragmatic-drag-and-drop': 3.1.0
       '@babel/runtime': 7.29.7
 
-  '@atlaskit/pragmatic-drag-and-drop@3.0.0':
+  '@atlaskit/pragmatic-drag-and-drop@3.1.0':
     dependencies:
       '@babel/runtime': 7.29.7
       bind-event-listener: 3.0.0
@@ -22795,7 +22795,7 @@ snapshots:
 
   '@blocksuite/affine-block-table@0.22.4(@types/debug@4.1.13)(@types/node@22.20.1)(@types/react@19.2.18)(@vitest/browser@4.1.11(msw@2.15.0(@types/node@22.20.1)(@typescript/typescript6@6.0.2))(vite@7.3.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.12)(yaml@2.9.0))(vitest@4.1.11))(@vitest/ui@4.1.11(vitest@4.1.11))(change-case@4.1.2)(happy-dom@20.11.12)(jiti@2.7.0)(lightningcss@1.33.0)(msw@2.15.0(@types/node@22.20.1)(@typescript/typescript6@6.0.2))(react@19.2.8)(terser@5.51.2)(tsx@4.23.12)(yaml@2.9.0)':
     dependencies:
-      '@atlaskit/pragmatic-drag-and-drop': 3.0.0
+      '@atlaskit/pragmatic-drag-and-drop': 3.1.0
       '@blocksuite/affine-components': 0.22.4(@types/react@19.2.18)(change-case@4.1.2)(react@19.2.8)
       '@blocksuite/affine-ext-loader': 0.22.4
       '@blocksuite/affine-inline-preset': 0.22.4(@types/react@19.2.18)(change-case@4.1.2)(react@19.2.8)
@@ -24246,7 +24246,7 @@ snapshots:
 
   '@blocksuite/std@0.22.4':
     dependencies:
-      '@atlaskit/pragmatic-drag-and-drop': 3.0.0
+      '@atlaskit/pragmatic-drag-and-drop': 3.1.0
       '@atlaskit/pragmatic-drag-and-drop-auto-scroll': 2.1.5
       '@atlaskit/pragmatic-drag-and-drop-hitbox': 1.2.0
       '@blocksuite/global': 0.22.4
@@ -34978,7 +34978,7 @@ snapshots:
 
   html-escaper@2.0.2: {}
 
-  html-parse-stringify2@git+https://git@github.com:locize/html-parse-stringify2.git#d463109433b2c49c74a081044f54b2a6a1ccad7c:
+  html-parse-stringify2@https://codeload.github.com/locize/html-parse-stringify2/tar.gz/d463109433b2c49c74a081044f54b2a6a1ccad7c:
     dependencies:
       void-elements: 2.0.1
 
@@ -35085,7 +35085,7 @@ snapshots:
 
   i18next-translation-parser@1.0.1:
     dependencies:
-      html-parse-stringify2: git+https://git@github.com:locize/html-parse-stringify2.git#d463109433b2c49c74a081044f54b2a6a1ccad7c
+      html-parse-stringify2: https://codeload.github.com/locize/html-parse-stringify2/tar.gz/d463109433b2c49c74a081044f54b2a6a1ccad7c
 
   i18next@25.10.10(@typescript/typescript6@6.0.2):
     dependencies:

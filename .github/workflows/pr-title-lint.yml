@@ -7,7 +7,8 @@ on:
       - edited
       - synchronize
     branches:
-      - canary
+      - main
+      - develop
 
 permissions:
   contents: read
@@ -22,11 +23,9 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
-          cache: 'yarn'
-          node-version-file: '.nvmrc'
-      - name: Install dependencies
-        run: yarn workspaces focus @affine/commitlint-config
+          node-version: 22
       - name: Check PR title
         env:
           TITLE: ${{ github.event.pull_request.title }}
-        run: echo "$TITLE" | yarn workspace @affine/commitlint-config commitlint -g ./.commitlintrc.json
+        run: |
+          echo "$TITLE" | npx --yes @commitlint/cli@19.8.1 @commitlint/config-conventional@19.8.1 --config ./tools/commitlint/.commitlintrc.json

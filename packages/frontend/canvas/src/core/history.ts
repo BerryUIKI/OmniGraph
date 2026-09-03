@@ -1,4 +1,4 @@
-import { CanvasNode } from "../types/canvas";
+import { CanvasNode } from '../types/canvas';
 
 export class HistoryManager {
   private undoStack: CanvasNode[][] = [];
